@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-route
 import Navbar from './components/layout/Navbar.jsx';
 import Footer from './components/layout/Footer.jsx';
 import GlobalSearchModal from './components/search/GlobalSearchModal.jsx';
+import InstallAppBanner from './components/common/InstallAppBanner.jsx';
 import { db } from './data/db.js';
 
 import HomePage from './pages/HomePage.jsx';
@@ -75,6 +76,7 @@ export default function App() {
         />
 
         <Footer />
+        <InstallAppBanner />
       </div>
     </BrowserRouter>
   );
