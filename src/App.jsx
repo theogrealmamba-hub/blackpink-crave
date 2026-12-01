@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-route
 import Navbar from './components/layout/Navbar.jsx';
 import Footer from './components/layout/Footer.jsx';
 import GlobalSearchModal from './components/search/GlobalSearchModal.jsx';
+import { db } from './data/db.js';
 
 // Pages
 import HomePage from './pages/HomePage.jsx';
@@ -32,11 +33,18 @@ function ScrollToTop() {
 
 export default function App() {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
+  const [dbVersion, setDbVersion] = useState(0);
+
+  useEffect(() => {
+    const unsub = db.subscribe(() => setDbVersion(v => v + 1));
+    db.initRemote();
+    return unsub;
+  }, []);
 
   return (
     <BrowserRouter>
       <ScrollToTop />
-      <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', backgroundColor: 'var(--bg-obsidian)' }}>
+      <div key={dbVersion} style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', backgroundColor: 'var(--bg-obsidian)' }}>
         {/* Global Navigation */}
         <Navbar onOpenSearch={() => setIsSearchOpen(true)} />
 

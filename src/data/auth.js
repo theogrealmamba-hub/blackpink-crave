@@ -37,6 +37,7 @@ export class AuthService {
       email: user.email,
       role: user.role,
       name: user.name,
+      adminKey: password,
       loggedInAt: new Date().toISOString()
     };
 

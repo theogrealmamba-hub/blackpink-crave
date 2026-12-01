@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import { db } from '../data/db.js';
 
 const QUERIES_STORAGE_KEY = 'crave_user_queries_v1';
 
@@ -20,27 +21,18 @@ export default function SubmitQueryPage() {
     }
   }, []);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (!message.trim()) return;
 
-    const newEntry = {
-      id: `q-${Date.now()}`,
+    const savedEntry = await db.submitPublicQuery({
       type: queryType,
-      name: name.trim() || 'Anonymous BLINK',
-      topic: topic.trim() || 'General',
-      message: message.trim(),
-      submittedAt: new Date().toISOString()
-    };
+      name,
+      topic,
+      message
+    });
 
-    const updated = [newEntry, ...submittedList];
-    setSubmittedList(updated);
-    try {
-      localStorage.setItem(QUERIES_STORAGE_KEY, JSON.stringify(updated));
-    } catch {
-      // ignore
-    }
-
+    setSubmittedList(prev => [savedEntry, ...prev.filter(q => q.id !== savedEntry.id)]);
     setName('');
     setTopic('');
     setMessage('');

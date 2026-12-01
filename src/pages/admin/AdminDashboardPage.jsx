@@ -55,8 +55,18 @@ export default function AdminDashboardPage() {
       navigate('/admin/login');
     } else {
       setSession(s);
+      db.fetchRemoteQueries().then(() => setRefreshTick(t => t + 1));
     }
   }, [navigate]);
+
+  const remoteStatus = db.getRemoteStatus();
+
+  const handleManualCloudSync = async () => {
+    const ok = await db.syncStateToRemote();
+    await db.fetchRemoteQueries();
+    reload();
+    showMsg(ok ? 'Synced all changes to global database.' : 'Global database not bound yet — saved locally.', !ok);
+  };
 
   const reload = () => setRefreshTick(t => t + 1);
   const showMsg = (text, isError = false) => {
@@ -118,7 +128,20 @@ export default function AdminDashboardPage() {
           </span>
         </div>
 
-        <div style={{ display: 'flex', gap: '10px' }}>
+        <div style={{ display: 'flex', gap: '10px', alignItems: 'center', flexWrap: 'wrap' }}>
+          <button
+            onClick={handleManualCloudSync}
+            className="button button-outline"
+            style={{
+              padding: '8px 14px',
+              fontSize: '11px',
+              borderColor: remoteStatus.connected ? '#1ed760' : '#4a3d49',
+              color: remoteStatus.connected ? '#1ed760' : '#c9bfc6'
+            }}
+            title="Sync Admin changes with global Cloudflare D1 database"
+          >
+            {remoteStatus.connected ? 'Cloud Sync: Connected' : 'Cloud Sync: Local'}
+          </button>
           <Link to="/" className="button button-outline" style={{ padding: '8px 14px', fontSize: '11px' }}>
             View Site <span>↗</span>
           </Link>

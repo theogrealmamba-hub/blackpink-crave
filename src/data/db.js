@@ -16,10 +16,99 @@ import {
 
 const STORAGE_KEY = 'crave_db_store_v5';
 const AUDIT_STORAGE_KEY = 'crave_audit_logs_v5';
+const QUERIES_STORAGE_KEY = 'crave_user_queries_v1';
+
+function getStoredAdminKey() {
+  if (typeof window === 'undefined') return '';
+  try {
+    const raw = sessionStorage.getItem('crave_auth_session_v1');
+    const parsed = raw ? JSON.parse(raw) : null;
+    return parsed?.adminKey || '';
+  } catch {
+    return '';
+  }
+}
 
 class CraveDatabase {
   constructor() {
+    this.subscribers = new Set();
+    this.remoteStatus = { connected: false, lastSyncedAt: null, lastError: null };
     this.data = this.loadState();
+  }
+
+  subscribe(listener) {
+    this.subscribers.add(listener);
+    return () => this.subscribers.delete(listener);
+  }
+
+  notify() {
+    this.subscribers.forEach(fn => {
+      try { fn(this.data, this.remoteStatus); } catch { /* ignore */ }
+    });
+  }
+
+  getRemoteStatus() {
+    return this.remoteStatus;
+  }
+
+  async initRemote() {
+    if (typeof window === 'undefined' || typeof fetch === 'undefined') return false;
+    try {
+      const res = await fetch('/api/state', { cache: 'no-store' });
+      if (!res.ok) return false;
+      const payload = await res.json();
+      this.remoteStatus = {
+        connected: Boolean(payload.connected),
+        lastSyncedAt: payload.updatedAt || null,
+        lastError: null
+      };
+      if (payload.state && typeof payload.state === 'object' && Array.isArray(payload.state.artists)) {
+        this.data = payload.state;
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(payload.state));
+          if (Array.isArray(payload.auditLogs)) {
+            localStorage.setItem(AUDIT_STORAGE_KEY, JSON.stringify(payload.auditLogs));
+          }
+        } catch { /* ignore */ }
+      }
+      this.notify();
+      return Boolean(payload.connected);
+    } catch {
+      return false;
+    }
+  }
+
+  async syncStateToRemote(state = this.data) {
+    if (typeof window === 'undefined' || typeof fetch === 'undefined') return false;
+    const adminKey = getStoredAdminKey();
+    if (!adminKey) return false;
+    try {
+      const res = await fetch('/api/state', {
+        method: 'PUT',
+        headers: {
+          'Content-Type': 'application/json',
+          'X-Admin-Key': adminKey
+        },
+        body: JSON.stringify({ state, auditLogs: this.getAuditLogs() })
+      });
+      const payload = await res.json().catch(() => ({}));
+      if (res.ok && payload.ok) {
+        this.remoteStatus = {
+          connected: true,
+          lastSyncedAt: payload.updatedAt || new Date().toISOString(),
+          lastError: null
+        };
+        this.notify();
+        return true;
+      }
+      if (res.status !== 503) {
+        this.remoteStatus = { ...this.remoteStatus, lastError: payload.error || 'Sync failed' };
+        this.notify();
+      }
+    } catch (err) {
+      this.remoteStatus = { ...this.remoteStatus, lastError: err.message };
+    }
+    return false;
   }
 
   loadState() {
@@ -82,6 +171,9 @@ class CraveDatabase {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
       } catch (e) {
         console.error('Failed persisting CRAVE DB:', e);
+      }
+      if (getStoredAdminKey()) {
+        this.syncStateToRemote(state);
       }
     }
   }
@@ -445,18 +537,89 @@ class CraveDatabase {
   getQueries() {
     if (typeof localStorage === 'undefined') return [];
     try {
-      return JSON.parse(localStorage.getItem('crave_user_queries_v1') || '[]');
+      return JSON.parse(localStorage.getItem(QUERIES_STORAGE_KEY) || '[]');
     } catch {
       return [];
     }
+  }
+
+  async submitPublicQuery(payload) {
+    const fallbackEntry = {
+      id: payload.id || `q-${Date.now()}`,
+      type: payload.type || 'General Query',
+      name: (payload.name || '').trim() || 'Anonymous BLINK',
+      topic: (payload.topic || '').trim() || 'General',
+      message: (payload.message || '').trim(),
+      resolved: false,
+      submittedAt: new Date().toISOString()
+    };
+
+    let savedEntry = fallbackEntry;
+    if (typeof window !== 'undefined' && typeof fetch !== 'undefined') {
+      try {
+        const res = await fetch('/api/queries', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(fallbackEntry)
+        });
+        if (res.ok) {
+          const data = await res.json();
+          if (data?.query) savedEntry = data.query;
+        }
+      } catch {
+        // Offline / local Vite dev fallback to localStorage
+      }
+    }
+
+    if (typeof localStorage !== 'undefined') {
+      try {
+        const current = this.getQueries();
+        const updated = [savedEntry, ...current.filter(q => q.id !== savedEntry.id)];
+        localStorage.setItem(QUERIES_STORAGE_KEY, JSON.stringify(updated));
+      } catch { /* ignore */ }
+    }
+
+    return savedEntry;
+  }
+
+  async fetchRemoteQueries() {
+    if (typeof window === 'undefined' || typeof fetch === 'undefined') return this.getQueries();
+    const adminKey = getStoredAdminKey();
+    if (!adminKey) return this.getQueries();
+    try {
+      const res = await fetch('/api/queries', {
+        headers: { 'X-Admin-Key': adminKey },
+        cache: 'no-store'
+      });
+      if (!res.ok) return this.getQueries();
+      const data = await res.json();
+      if (data?.connected && Array.isArray(data.queries)) {
+        try {
+          localStorage.setItem(QUERIES_STORAGE_KEY, JSON.stringify(data.queries));
+        } catch { /* ignore */ }
+        this.notify();
+        return data.queries;
+      }
+    } catch {
+      // Fallback to local cache
+    }
+    return this.getQueries();
   }
 
   toggleQueryStatus(id, user) {
     this.assertPermission(user, 'editor');
     if (typeof localStorage === 'undefined') return [];
     const list = this.getQueries().map(q => q.id === id ? { ...q, resolved: !q.resolved } : q);
-    localStorage.setItem('crave_user_queries_v1', JSON.stringify(list));
+    localStorage.setItem(QUERIES_STORAGE_KEY, JSON.stringify(list));
     this.recordAudit(user, 'UPDATE', 'queries', id, null);
+    const adminKey = getStoredAdminKey();
+    if (adminKey && typeof fetch !== 'undefined') {
+      fetch('/api/queries', {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json', 'X-Admin-Key': adminKey },
+        body: JSON.stringify({ id })
+      }).catch(() => {});
+    }
     return list;
   }
 
@@ -464,8 +627,16 @@ class CraveDatabase {
     this.assertPermission(user, 'editor');
     if (typeof localStorage === 'undefined') return [];
     const list = this.getQueries().filter(q => q.id !== id);
-    localStorage.setItem('crave_user_queries_v1', JSON.stringify(list));
+    localStorage.setItem(QUERIES_STORAGE_KEY, JSON.stringify(list));
     this.recordAudit(user, 'DELETE', 'queries', id, null);
+    const adminKey = getStoredAdminKey();
+    if (adminKey && typeof fetch !== 'undefined') {
+      fetch('/api/queries', {
+        method: 'DELETE',
+        headers: { 'Content-Type': 'application/json', 'X-Admin-Key': adminKey },
+        body: JSON.stringify({ id })
+      }).catch(() => {});
+    }
     return list;
   }
 
