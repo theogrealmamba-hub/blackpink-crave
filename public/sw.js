@@ -1,9 +1,9 @@
-const CACHE_NAME = 'blackpink-crave-v1';
+const CACHE_NAME = 'blackpink-crave-v2';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(['/', '/manifest.webmanifest', '/favicon.svg', '/icon-192.png']))
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(['/', '/manifest.webmanifest', '/favicon.png', '/icon-192.png']))
   );
 });
 
