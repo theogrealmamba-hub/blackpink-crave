@@ -1,12 +1,3 @@
-// ==========================================================================
-// BLACKPINK CRAVE — Live Apple Music (Country-Wise) & Melon Top 100 Sync
-// Pulls:
-//   1. Live Apple Music & iTunes Country-Wise chart placements per artist
-//      (BLACKPINK, JISOO, JENNIE, ROSÉ, LISA)
-//   2. Live Melon Top 100 (South Korea) real-time chart positions
-// Preserves previous verified data on transient fetch failures.
-// ==========================================================================
-
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -56,7 +47,7 @@ function parseKworbAppleCell(cellHtml) {
 
   const parseSection = (cls) => {
     const secMatch = cellHtml.match(new RegExp(`<div class="${cls}">([\\s\\S]*?)<\\/div><br><\\/div>|<div class="${cls}">([\\s\\S]*?)<\\/td>`, 'i'));
-    // Extract all <div class="..."><a ...>#Rank Country</a> <span class="change24">(+10)</span></div>
+
     const blockStart = cellHtml.indexOf(`<div class="${cls}">`);
     if (blockStart === -1) return [];
     const otherStart = cellHtml.indexOf(`<div class="${cls === 'app' ? 'itu' : 'app'}">`, blockStart);
@@ -111,7 +102,6 @@ async function syncAppleMusic() {
         if (parsed) items.push(parsed);
       }
 
-      // Focus on Apple Music entries first, fall back to iTunes if none currently in Apple Music top 200
       const appleItems = items.filter(i => i.appleMusicCountries.length > 0);
       const totalAppleCountries = appleItems.reduce((acc, i) => acc + i.appleMusicCountries.length, 0);
       const totalItunesCountries = items.reduce((acc, i) => acc + i.itunesCountries.length, 0);
@@ -131,7 +121,6 @@ async function syncAppleMusic() {
         for (const c of it.itunesCountries) allCountriesSet.add(c.country);
       }
 
-      // Build flat country-wise rows & ranked song rows
       const dailySongs = items.map((it, idx) => {
         const countries = it.appleMusicCountries.length > 0 ? it.appleMusicCountries : it.itunesCountries;
         const sourceLabel = it.appleMusicCountries.length > 0 ? 'Apple Music' : 'iTunes';
@@ -240,7 +229,7 @@ async function syncMelon() {
     const melonDailyCharts = {};
     for (const artist of ARTISTS) {
       const matched = artist.key === 'group'
-        ? allMatches // Group view shows all BLACKPINK & member songs currently in Melon Top 100
+        ? allMatches
         : allMatches.filter(m => m.artistKey === artist.key);
 
       const best = matched[0];

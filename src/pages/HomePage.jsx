@@ -32,10 +32,9 @@ export default function HomePage() {
 
   return (
     <main id="home">
-      {/* CRAVE FIRST: Premiere Announcement Banner (Tasteful & Dismissible) */}
+
       <CraveFirstAnnouncement />
 
-      {/* HERO SECTION: Responsive Split Showcase (All 4 Members Visible on Desktop & Mobile) */}
       <section className="hero">
         <div className="hero-content">
           <h1>
@@ -63,7 +62,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* DISCOVER MEMBERS */}
       <section className="section discover-section" id="explore">
         <div className="section-heading">
           <div>
@@ -147,7 +145,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* FEATURE BAND: ERA */}
       <section className="feature-band">
         <div className="feature-photo">
           <img
@@ -171,7 +168,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* MEDIA LIBRARY */}
       <section className="section media-section" id="media">
         <div className="section-heading">
           <div>
@@ -265,7 +261,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* THE MUSIC & SPOTIFY EMBED */}
       <section className="release-section" id="music">
         <div className="release-layout">
           <div className="release-intro">
@@ -277,7 +272,6 @@ export default function HomePage() {
               A connected catalogue of group releases, solo albums, tracks, and historic collaborations.
             </p>
 
-            {/* Spotify Official BLACKPINK Playlist Box */}
             <div style={{ marginBottom: '1.5rem', maxWidth: '380px' }}>
               <span style={{ fontSize: '9px', letterSpacing: '.14em', color: '#1ed760', textTransform: 'uppercase', display: 'block', marginBottom: '8px', fontWeight: 700 }}>
                 OFFICIAL BLACKPINK PLAYLIST
@@ -348,7 +342,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* THE NUMBERS */}
       <section className="stats-section" id="charts">
         <div className="stats-top">
           <div>
@@ -390,7 +383,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* FAN PROJECTS */}
       <section className="projects-section" id="projects">
         <div className="projects-image">
           <img
@@ -414,7 +406,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* CLOSING BANNER */}
       <section className="closing">
         <p className="eyebrow">THIS IS YOUR SPACE TO DISCOVER</p>
         <h2>

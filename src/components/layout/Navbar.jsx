@@ -6,12 +6,11 @@ export default function Navbar({ onOpenSearch }) {
 
   return (
     <header className="site-header">
-      {/* Brand: BLACKPINK CRAVE */}
+
       <Link className="wordmark" to="/" aria-label="BLACKPINK CRAVE home">
         BLACKPINK CRAVE
       </Link>
 
-      {/* Desktop Navigation */}
       <nav className={`desktop-nav ${mobileOpen ? 'mobile-open' : ''}`} aria-label="Main navigation">
         <NavLink to="/" className={({ isActive }) => (isActive ? 'active' : '')} onClick={() => setMobileOpen(false)}>Home</NavLink>
         <NavLink to="/explore" className={({ isActive }) => (isActive ? 'active' : '')} onClick={() => setMobileOpen(false)}>Explore</NavLink>
@@ -23,7 +22,6 @@ export default function Navbar({ onOpenSearch }) {
         <NavLink to="/about" className={({ isActive }) => (isActive ? 'active' : '')} onClick={() => setMobileOpen(false)}>About</NavLink>
       </nav>
 
-      {/* Header Actions: Cleanly Aligned Search */}
       <div className="header-actions">
         <button className="search-trigger" onClick={onOpenSearch} aria-label="Open search">
           <svg viewBox="0 0 24 24" aria-hidden="true" style={{ width: '14px', height: '14px', display: 'block' }}>

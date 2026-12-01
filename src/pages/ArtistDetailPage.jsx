@@ -14,12 +14,11 @@ export default function ArtistDetailPage() {
 
   return (
     <div style={{ padding: '50px 8.5% 100px', maxWidth: '1240px', margin: '0 auto' }}>
-      {/* Breadcrumb Navigation */}
+
       <Link to="/explore" className="text-link" style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', marginBottom: '32px', fontSize: '11px', color: '#c9bfc6' }}>
         <span>←</span> Back to Artist Directory
       </Link>
 
-      {/* Hero Header Card */}
       <div style={{
         backgroundColor: '#141115',
         border: '1px solid var(--line)',
@@ -29,7 +28,7 @@ export default function ArtistDetailPage() {
         gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))',
         marginBottom: '44px'
       }}>
-        {/* Photo Column */}
+
         <div style={{ height: '440px', position: 'relative', overflow: 'hidden' }}>
           <img
             src={artist.profileImage}
@@ -52,7 +51,6 @@ export default function ArtistDetailPage() {
           </div>
         </div>
 
-        {/* Info Column */}
         <div style={{ padding: '36px 32px', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
           <div>
             <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '16px' }}>
@@ -73,7 +71,6 @@ export default function ArtistDetailPage() {
               {artist.bio}
             </p>
 
-            {/* Quick Profile Specs */}
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))', gap: '10px', marginBottom: '24px' }}>
               {artist.stageName && (
                 <div style={{ padding: '8px 12px', backgroundColor: '#1c171c', border: '1px solid var(--line)', borderRadius: '4px' }}>
@@ -150,7 +147,6 @@ export default function ArtistDetailPage() {
             </div>
           </div>
 
-          {/* Official Social Links */}
           <div>
             <span style={{ fontSize: '10px', letterSpacing: '.14em', color: 'var(--pink)', textTransform: 'uppercase', fontWeight: 700, display: 'block', marginBottom: '10px' }}>
               OFFICIAL SNS & CHANNELS
@@ -173,7 +169,6 @@ export default function ArtistDetailPage() {
         </div>
       </div>
 
-      {/* Official Spotify Playlist Embed */}
       <div style={{ backgroundColor: '#141115', border: '1px solid var(--line)', borderRadius: '6px', padding: '24px', marginBottom: '44px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '14px', flexWrap: 'wrap', gap: '10px' }}>
           <div>
@@ -205,7 +200,6 @@ export default function ArtistDetailPage() {
         ></iframe>
       </div>
 
-      {/* Facts & Trivia Section */}
       {artist.facts && artist.facts.length > 0 && (
         <div style={{ backgroundColor: '#141115', border: '1px solid var(--line)', borderRadius: '6px', padding: '32px', marginBottom: '44px' }}>
           <p className="eyebrow" style={{ marginBottom: '8px' }}>ARCHIVAL NOTES & TRIVIA</p>
@@ -237,7 +231,6 @@ export default function ArtistDetailPage() {
         </div>
       )}
 
-      {/* Attribution Footer via Kprofiles */}
       <div style={{
         marginTop: '50px',
         padding: '20px 24px',

@@ -1,9 +1,3 @@
-// ==========================================================================
-// BLACKPINK CRAVE — Authentication & Session Service
-// Multi-admin role management (Owner, Editor, Analyst)
-// Zero public registration; server-enforced access controls
-// ==========================================================================
-
 import { INITIAL_ADMIN_USERS } from './canonicalData.js';
 
 const SESSION_KEY = 'crave_auth_session_v1';
@@ -27,7 +21,6 @@ export class AuthService {
       throw new Error('Access denied: Unrecognized administrator email.');
     }
 
-    // Default password for pre-configured admin accounts: crave2026
     if (password !== 'crave2026') {
       throw new Error('Invalid credentials.');
     }

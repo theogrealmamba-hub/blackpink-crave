@@ -1,13 +1,3 @@
-// ==========================================================================
-// BLACKPINK CRAVE — Official YouTube Data API v3 Sync Script
-// Pulls:
-//   1. User-specified Official MV Playlists (BLACKPINK, JISOO, ROSÉ, LISA)
-//   2. All uploads from all 5 official channels (@BLACKPINK, @sooyaaa__,
-//      @jennierubyjane, @roses_are_rosie, @wearelloud) including Jennie's MVs
-//   3. Dance practices, live stages, behind the scenes & interviews across
-//      YouTube channels featuring BLACKPINK or any member.
-// ==========================================================================
-
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -54,7 +44,6 @@ const OFFICIAL_CHANNELS = [
   { artistId: 'lisa', artistName: 'LISA', handle: '@wearelloud', maxPages: 5 }
 ];
 
-// Targeted cross-channel queries for live stages, dance practices, interviews, and BTS
 const CROSS_CHANNEL_QUERIES = [
   { q: 'BLACKPINK dance practice', artistId: 'group', artistName: 'BLACKPINK', forceCategory: 'Dance Practice', maxResults: 15 },
   { q: 'BLACKPINK live stage performance Coachella', artistId: 'group', artistName: 'BLACKPINK', forceCategory: 'Live Performance', maxResults: 15 },
@@ -119,7 +108,6 @@ function classifyVideo(title, durationSeconds, channelKey) {
   const isInterview = /interview|q&a|ask\s+anything|vogue|elle|bazaar|gq|rolling\s+stone|billboard|vanity\s+fair|wired|hot\s+ones|chicken\s+shop|puppy\s+interview/i.test(t);
   const isOfficialMv = /(\bm\/v\b|\bmv\b|official\s+(music\s+|short\s+film\s+)?video)/i.test(t) && !isTeaserOrPromo && !isBehind && !isShortClip;
 
-  // Jennie's channel official MVs (e.g., "JENNIE - Mantra (Official Video)")
   if (channelKey === 'jennie' && isOfficialMv) return 'Music Video';
   if (isOfficialMv) return 'Music Video';
   if (isDance) return 'Dance Practice';
@@ -200,7 +188,7 @@ async function main() {
     for (const pv of prevSnapshot.mediaItems) prevVideosMap.set(pv.youtubeId, pv);
   }
 
-  const videoMetaOverride = new Map(); // youtubeId -> { artistId, artistName, forceCategory, relatedArtists }
+  const videoMetaOverride = new Map();
   const orderedIds = [];
   const seenIds = new Set();
 
@@ -219,7 +207,6 @@ async function main() {
     });
   };
 
-  // 1. Official MV Playlists provided by user
   for (const pl of OFFICIAL_MV_PLAYLISTS) {
     try {
       const ids = await fetchPlaylistVideoIds(pl.playlistId, 4);
@@ -238,7 +225,6 @@ async function main() {
     }
   }
 
-  // 2. All 5 Official Channels
   const channels = {};
   for (const ch of OFFICIAL_CHANNELS) {
     try {
@@ -268,7 +254,7 @@ async function main() {
             relatedArtists: [ch.artistId]
           });
         } else {
-          // Ensure channelKey is recorded
+
           const cur = videoMetaOverride.get(id);
           cur.channelKey = ch.artistId;
         }
@@ -300,7 +286,6 @@ async function main() {
     }
   }
 
-  // 3. Cross-channel discovery for Live Stages, Dance Practices, Interviews, Behind the Scenes
   for (const cq of CROSS_CHANNEL_QUERIES) {
     try {
       const sData = await ytFetch('search', {
@@ -314,7 +299,7 @@ async function main() {
       for (const item of sData.items || []) {
         const vid = item.id?.videoId;
         const title = item.snippet?.title || '';
-        // Skip obvious fan-edits / reaction / unrelated spam if title doesn't even mention artist
+
         if (!vid || !/(blackpink|jisoo|jennie|ros[eé]|lisa)/i.test(title)) continue;
         if (!seenIds.has(vid)) {
           registerId(vid, {
@@ -332,7 +317,6 @@ async function main() {
     }
   }
 
-  // 4. Hydrate full video details & stats in batches of 50
   console.log(`📦 Fetching full metadata & view counts for ${orderedIds.length} unique videos...`);
   const rawVideos = await fetchVideosDetails(orderedIds);
 
@@ -340,7 +324,7 @@ async function main() {
   for (const v of rawVideos) {
     const title = v.snippet?.title || '';
     const { formatted: duration, seconds: durationSeconds } = parseIsoDuration(v.contentDetails?.duration);
-    // Filter out YouTube Shorts (< 61s) from cross-channel search noise unless it's from official MV playlist
+
     const override = videoMetaOverride.get(v.id) || {};
     if (!override.isPlaylistMv && !override.channelKey && durationSeconds > 0 && durationSeconds < 65) {
       continue;
@@ -353,7 +337,7 @@ async function main() {
     const relatedArtists = Array.from(new Set([...(override.relatedArtists || []), ...inferred.relatedArtists]));
 
     let category = override.forceCategory || classifyVideo(title, durationSeconds, override.channelKey);
-    // If from official playlist, always keep as Music Video
+
     if (override.isPlaylistMv) category = 'Music Video';
 
     const thumbs = v.snippet?.thumbnails || {};
@@ -388,10 +372,8 @@ async function main() {
     });
   }
 
-  // Sort: Official playlist MVs & newest uploads first within categories, or by published date desc
   allVideos.sort((a, b) => new Date(b.publishedTimestamp || b.publishedAt) - new Date(a.publishedTimestamp || a.publishedAt));
 
-  // Build YouTube Charts per artist
   const youtubeCharts = {};
   for (const artistKey of ['group', 'jisoo', 'jennie', 'rose', 'lisa']) {
     const ch = channels[artistKey];
@@ -426,7 +408,6 @@ async function main() {
     };
   }
 
-  // Keep all Music Videos, Dance Practices, Live Performances, Interviews, Behind the Scenes (skip low-view promo teasers)
   const curatedMedia = allVideos.filter(
     v => v.category !== 'Teaser & Clips' || v.viewCount >= 1000000
   );

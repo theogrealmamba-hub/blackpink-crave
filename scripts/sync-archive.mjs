@@ -1,9 +1,3 @@
-// ==========================================================================
-// BLACKPINK CRAVE — Photo & Era Archive Sync Script
-// Pulls all 114 BLACKPINK archive posts (2016-2024) from dbkpop.com WP API
-// and combines them with 2024-2026 official era milestones up to today.
-// ==========================================================================
-
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -201,7 +195,6 @@ async function fetchDbkpopPosts() {
         art.match(/<h2[^>]*class="[^"]*entry-title[^"]*"[^>]*>[\s\S]*?<a[^>]*>([\s\S]*?)<\/a>/i);
       const title = decodeHtml(titleMatch?.[1] || '');
 
-      // Prefer data-src (since dbkpop lazy-loads) or non-svg src
       const imgMatch =
         art.match(/data-src="(https:\/\/dbkpop\.com\/wp-content\/uploads\/[^"]+)"/i) ||
         art.match(/src="(https:\/\/dbkpop\.com\/wp-content\/uploads\/[^"]+)"/i);

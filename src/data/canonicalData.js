@@ -1,9 +1,3 @@
-// ==========================================================================
-// BLACKPINK CRAVE — Canonical Platform Seed & Data Models
-// Group & Solo Discographies, Verified Media, Traceable Charts & Fan Goals
-// Disclosures: Independently operated; not affiliated with YG, TBL, OA, LLOUD, BLISSOO.
-// ==========================================================================
-
 export const INITIAL_ARTISTS = [
   {
     "id": "group",

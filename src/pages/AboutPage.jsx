@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 export default function AboutPage() {
   return (
     <div style={{ padding: '60px 8.5% 100px', maxWidth: '960px', margin: '0 auto' }}>
-      {/* Page Heading */}
+
       <div className="section-heading" style={{ marginBottom: '40px' }}>
         <div>
           <p className="eyebrow"><span className="eyebrow-line"></span> WELCOME TO CRAVE</p>
@@ -17,7 +17,6 @@ export default function AboutPage() {
         </div>
       </div>
 
-      {/* Independent Platform Disclosure */}
       <div style={{
         backgroundColor: '#171217',
         padding: '32px',
@@ -38,7 +37,6 @@ export default function AboutPage() {
         </p>
       </div>
 
-      {/* What Fans Can Explore & Do */}
       <div style={{ marginBottom: '48px' }}>
         <p className="eyebrow" style={{ marginBottom: '12px' }}>WHAT YOU CAN DISCOVER</p>
         <h2 style={{ fontFamily: 'var(--serif)', fontSize: '28px', color: '#ffffff', margin: '0 0 24px' }}>
@@ -80,7 +78,6 @@ export default function AboutPage() {
         </div>
       </div>
 
-      {/* Community Contact */}
       <div style={{ backgroundColor: '#141115', border: '1px solid var(--line)', padding: '28px', borderRadius: '4px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '16px' }}>
         <div>
           <h3 style={{ fontSize: '16px', color: '#ffffff', margin: '0 0 6px' }}>Have a problem, correction, or feature request?</h3>

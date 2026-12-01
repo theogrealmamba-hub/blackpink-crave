@@ -17,7 +17,7 @@ export default function SubmitQueryPage() {
       const saved = JSON.parse(localStorage.getItem(QUERIES_STORAGE_KEY) || '[]');
       if (Array.isArray(saved)) setSubmittedList(saved);
     } catch {
-      // ignore
+
     }
   }, []);
 

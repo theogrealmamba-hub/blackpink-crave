@@ -13,7 +13,6 @@ export default function ReleaseDetailPage() {
         ← Back to discography
       </Link>
 
-      {/* Main Release Hero */}
       <div style={{
         backgroundColor: '#141115',
         border: '1px solid var(--line)',
@@ -24,7 +23,7 @@ export default function ReleaseDetailPage() {
         gap: '36px',
         alignItems: 'center'
       }}>
-        {/* Cover Art Frame */}
+
         <div style={{
           maxWidth: '340px',
           overflow: 'hidden',
@@ -38,7 +37,6 @@ export default function ReleaseDetailPage() {
           />
         </div>
 
-        {/* Release Metadata & Actions */}
         <div>
           <span style={{ fontSize: '9px', letterSpacing: '.18em', color: 'var(--pink)', textTransform: 'uppercase', fontWeight: 700, display: 'block', marginBottom: '8px' }}>
             {release.artistName} · {release.releaseType} · {release.releaseDate}
@@ -50,7 +48,6 @@ export default function ReleaseDetailPage() {
             {release.description}
           </p>
 
-          {/* Verified External Streaming Destinations */}
           <div style={{ marginBottom: '24px' }}>
             <span style={{ fontSize: '8px', letterSpacing: '.14em', color: '#938790', display: 'block', marginBottom: '10px', textTransform: 'uppercase' }}>
               VERIFIED STREAMING DESTINATIONS
@@ -79,7 +76,6 @@ export default function ReleaseDetailPage() {
             </div>
           </div>
 
-          {/* In-Page Spotify Embed Player */}
           <div style={{ maxWidth: '440px' }}>
             <div className="spotify-player-frame">
               <iframe
@@ -94,7 +90,6 @@ export default function ReleaseDetailPage() {
         </div>
       </div>
 
-      {/* Tabs */}
       <div className="filter-tabs" style={{ marginBottom: '24px', borderBottom: '1px solid var(--line)', paddingBottom: '12px' }}>
         <button className={`filter-tab ${activeTab === 'tracklist' ? 'selected' : ''}`} onClick={() => setActiveTab('tracklist')}>
           Canonical Tracklist
@@ -107,7 +102,6 @@ export default function ReleaseDetailPage() {
         </button>
       </div>
 
-      {/* Tab 1: Tracklist */}
       {activeTab === 'tracklist' && (
         <div style={{ backgroundColor: '#141115', border: '1px solid var(--line)', padding: '24px' }}>
           {(release.tracklist || []).map(t => (
@@ -145,7 +139,6 @@ export default function ReleaseDetailPage() {
         </div>
       )}
 
-      {/* Tab 2: Video Embed */}
       {activeTab === 'video' && (
         <div style={{ backgroundColor: '#141115', border: '1px solid var(--line)', padding: '24px' }}>
           <p className="eyebrow">OFFICIAL YOUTUBE PREMIERE</p>
@@ -164,7 +157,6 @@ export default function ReleaseDetailPage() {
         </div>
       )}
 
-      {/* Tab 3: Credits */}
       {activeTab === 'credits' && (
         <div style={{ backgroundColor: '#141115', border: '1px solid var(--line)', padding: '28px' }}>
           <h3 style={{ fontFamily: 'var(--serif)', fontSize: '24px', margin: '0 0 16px', color: '#eee9eb' }}>

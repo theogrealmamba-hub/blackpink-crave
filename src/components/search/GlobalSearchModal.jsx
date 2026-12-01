@@ -17,7 +17,6 @@ export default function GlobalSearchModal({ isOpen, onClose }) {
     }
   }, [isOpen]);
 
-  // Keyboard shortcut listener: ESC to close, ⌘K to open/close
   useEffect(() => {
     const handleKey = (e) => {
       if (e.key === 'Escape' && isOpen) onClose();
@@ -44,7 +43,6 @@ export default function GlobalSearchModal({ isOpen, onClose }) {
       { name: 'Fan Goals & Milestones', type: 'Projects', url: '/projects', keywords: 'goals blinks streaming targets' }
     ];
 
-    // Add individual releases to index
     db.getReleases().forEach(r => {
       items.push({
         name: `${r.title} — ${r.artistName}`,

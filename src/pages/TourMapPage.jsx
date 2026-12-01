@@ -18,7 +18,6 @@ export default function TourMapPage() {
 
   const ytLive = useYoutubeLiveData();
 
-  // Build static SVG country paths once
   const { countries, projection } = useMemo(() => {
     const geo = feature(worldAtlas, worldAtlas.objects.countries);
     const proj = geoNaturalEarth1().fitExtent([[18, 18], [MAP_WIDTH - 18, MAP_HEIGHT - 18]], geo);
@@ -52,7 +51,6 @@ export default function TourMapPage() {
     );
   }, [filteredStops, selectedStopId, allStops]);
 
-  // Match real Live Performance / Tour videos from youtube-live.json for the selected city
   const matchedVideos = useMemo(() => {
     const allVids = ytLive?.mediaItems || [];
     if (!activeStop || allVids.length === 0) return [];
@@ -70,7 +68,6 @@ export default function TourMapPage() {
     const sorted = directMatches.sort((a, b) => (b.viewCount || 0) - (a.viewCount || 0));
     if (sorted.length > 0) return sorted.slice(0, 6);
 
-    // Fallback to top Live Performance videos for the selected artist
     return allVids
       .filter(v => v.category === 'Live Performance')
       .slice(0, 4);
@@ -80,7 +77,7 @@ export default function TourMapPage() {
 
   return (
     <div style={{ padding: '50px 6.5% 100px', maxWidth: '1320px', margin: '0 auto' }}>
-      {/* Header & Artist Filters */}
+
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: '20px', marginBottom: '28px' }}>
         <div>
           <h1 style={{ fontFamily: 'var(--serif)', fontSize: 'clamp(34px, 4.5vw, 50px)', margin: '0 0 8px', color: '#ffffff' }}>
@@ -114,14 +111,13 @@ export default function TourMapPage() {
         </div>
       </div>
 
-      {/* Main Split Layout: Interactive SVG Map + Selected City Drawer */}
       <div style={{
         display: 'grid',
         gridTemplateColumns: 'repeat(auto-fit, minmax(340px, 1fr))',
         gap: '24px',
         alignItems: 'start'
       }}>
-        {/* Left: Dark Editorial SVG World Map */}
+
         <div style={{
           gridColumn: 'span 1',
           backgroundColor: '#0e0c0f',
@@ -144,7 +140,7 @@ export default function TourMapPage() {
             viewBox={`0 0 ${MAP_WIDTH} ${MAP_HEIGHT}`}
             style={{ width: '100%', height: 'auto', display: 'block', backgroundColor: '#090809', borderRadius: '6px' }}
           >
-            {/* Countries */}
+
             <g>
               {countries.map(c => (
                 <path
@@ -157,7 +153,6 @@ export default function TourMapPage() {
               ))}
             </g>
 
-            {/* City Pins */}
             <g>
               {filteredStops.map(stop => {
                 const pos = projection(stop.coords);
@@ -178,7 +173,7 @@ export default function TourMapPage() {
                     onMouseEnter={() => setHoveredStopId(stop.id)}
                     onMouseLeave={() => setHoveredStopId(null)}
                   >
-                    {/* Outer Glow Ring for Active / Hovered Pin */}
+
                     {(isSelected || isHovered) && (
                       <circle
                         r={isSelected ? 13 : 10}
@@ -187,14 +182,14 @@ export default function TourMapPage() {
                         strokeWidth={1}
                       />
                     )}
-                    {/* Core Pin */}
+
                     <circle
                       r={isSelected ? 5.5 : 4.2}
                       fill={isSelected ? '#ffffff' : '#F1B6CC'}
                       stroke="#090809"
                       strokeWidth={1.2}
                     />
-                    {/* City Label for Active Pin */}
+
                     {isSelected && (
                       <text
                         y={-12}
@@ -213,7 +208,6 @@ export default function TourMapPage() {
             </g>
           </svg>
 
-          {/* Hover Tooltip Bar */}
           {hoveredStop && (
             <div style={{
               marginTop: '10px',
@@ -232,7 +226,6 @@ export default function TourMapPage() {
             </div>
           )}
 
-          {/* Quick City Pills */}
           <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap', marginTop: '14px' }}>
             {filteredStops.map(stop => (
               <button
@@ -257,7 +250,6 @@ export default function TourMapPage() {
           </div>
         </div>
 
-        {/* Right: Selected City Details & Stage Videos */}
         {activeStop && (
           <div style={{
             backgroundColor: '#141115',
@@ -275,7 +267,6 @@ export default function TourMapPage() {
               Venue(s): <strong style={{ color: '#ffffff' }}>{activeStop.venue}</strong>
             </p>
 
-            {/* Landmark Shows List */}
             <div style={{ marginBottom: '24px' }}>
               <span style={{ fontSize: '10px', fontWeight: 700, letterSpacing: '.12em', color: '#8e818a', textTransform: 'uppercase', display: 'block', marginBottom: '10px' }}>
                 Landmark Performances
@@ -302,7 +293,6 @@ export default function TourMapPage() {
               </div>
             </div>
 
-            {/* Inline Stage Videos from Official Channels */}
             <div>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
                 <span style={{ fontSize: '10px', fontWeight: 700, letterSpacing: '.12em', color: 'var(--pink)', textTransform: 'uppercase' }}>

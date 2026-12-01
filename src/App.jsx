@@ -5,7 +5,6 @@ import Footer from './components/layout/Footer.jsx';
 import GlobalSearchModal from './components/search/GlobalSearchModal.jsx';
 import { db } from './data/db.js';
 
-// Pages
 import HomePage from './pages/HomePage.jsx';
 import ExplorePage from './pages/ExplorePage.jsx';
 import ArtistDetailPage from './pages/ArtistDetailPage.jsx';
@@ -19,7 +18,6 @@ import ArchivePage from './pages/ArchivePage.jsx';
 import SubmitQueryPage from './pages/SubmitQueryPage.jsx';
 import TourMapPage from './pages/TourMapPage.jsx';
 
-// Admin Pages
 import AdminLoginPage from './pages/admin/AdminLoginPage.jsx';
 import AdminDashboardPage from './pages/admin/AdminDashboardPage.jsx';
 
@@ -45,10 +43,9 @@ export default function App() {
     <BrowserRouter>
       <ScrollToTop />
       <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', backgroundColor: 'var(--bg-obsidian)' }}>
-        {/* Global Navigation */}
+
         <Navbar onOpenSearch={() => setIsSearchOpen(true)} />
 
-        {/* Core Main View */}
         <main style={{ flex: 1 }}>
           <Routes>
             <Route path="/" element={<HomePage />} />
@@ -64,23 +61,19 @@ export default function App() {
             <Route path="/tour" element={<TourMapPage />} />
             <Route path="/query" element={<SubmitQueryPage />} />
 
-            {/* Private CMS Administration */}
             <Route path="/admin" element={<Navigate to="/admin/dashboard" replace />} />
             <Route path="/admin/login" element={<AdminLoginPage />} />
             <Route path="/admin/dashboard" element={<AdminDashboardPage />} />
 
-            {/* Fallback to Home */}
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </main>
 
-        {/* Global Search Dialog */}
         <GlobalSearchModal
           isOpen={isSearchOpen}
           onClose={() => setIsSearchOpen(false)}
         />
 
-        {/* Global Footer with Strict Non-Affiliation Statement */}
         <Footer />
       </div>
     </BrowserRouter>

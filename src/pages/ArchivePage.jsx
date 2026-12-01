@@ -51,7 +51,6 @@ export default function ArchivePage() {
         </Link>
       </div>
 
-      {/* Artist Filter Pills */}
       <div style={{
         display: 'flex',
         flexWrap: 'wrap',
@@ -90,7 +89,6 @@ export default function ArchivePage() {
         />
       </div>
 
-      {/* Year Filter Pills */}
       <div className="filter-tabs" style={{ marginBottom: '28px', borderBottom: '1px solid var(--line)', paddingBottom: '14px' }}>
         <button
           className={`filter-tab ${selectedYear === 'all' ? 'selected' : ''}`}
@@ -109,12 +107,10 @@ export default function ArchivePage() {
         ))}
       </div>
 
-      {/* Count */}
       <div style={{ marginBottom: '20px', fontSize: '12px', color: '#c9bfc6' }}>
         Showing <strong style={{ color: '#ffffff' }}>{visibleItems.length}</strong> of <strong style={{ color: 'var(--pink)' }}>{filteredItems.length}</strong> archive entries
       </div>
 
-      {/* Photo & Era Grid */}
       <div style={{
         display: 'grid',
         gridTemplateColumns: 'repeat(auto-fill, minmax(290px, 1fr))',
@@ -177,7 +173,6 @@ export default function ArchivePage() {
         ))}
       </div>
 
-      {/* Pagination */}
       {visibleCount < filteredItems.length && (
         <div style={{ textAlign: 'center', marginTop: '36px' }}>
           <button
@@ -189,7 +184,6 @@ export default function ArchivePage() {
         </div>
       )}
 
-      {/* Single Attribution Footer in Bottom Corner */}
       <div style={{
         marginTop: '48px',
         paddingTop: '18px',

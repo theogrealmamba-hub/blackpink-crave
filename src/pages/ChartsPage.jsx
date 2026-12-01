@@ -3,8 +3,8 @@ import { db } from '../data/db.js';
 import { useYoutubeLiveData, useSpotifyLiveData, useAppleLiveData, useMelonLiveData } from '../data/liveData.js';
 
 export default function ChartsPage() {
-  const [platform, setPlatform] = useState('spotify'); // 'spotify', 'apple', 'youtube', 'melon'
-  const [artistKey, setArtistKey] = useState('group'); // 'group', 'jisoo', 'jennie', 'rose', 'lisa'
+  const [platform, setPlatform] = useState('spotify');
+  const [artistKey, setArtistKey] = useState('group');
   const [selectedCountry, setSelectedCountry] = useState('all');
   const [previewTrackId, setPreviewTrackId] = useState(null);
 
@@ -74,7 +74,6 @@ export default function ChartsPage() {
     streamsToday: 'Live'
   };
 
-  // Country-wise filtering for Spotify (76 countries) and Apple Music
   const regionNames = useMemo(() => {
     try {
       return new Intl.DisplayNames(['en'], { type: 'region' });
@@ -140,9 +139,9 @@ export default function ChartsPage() {
 
   return (
     <div style={{ padding: '50px 8.5% 100px', maxWidth: '1200px', margin: '0 auto' }}>
-      {/* Platform & Artist Controls Bar */}
+
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '16px', marginBottom: '32px' }}>
-        {/* Platform Tabs */}
+
         <div style={{ display: 'flex', gap: '8px', backgroundColor: '#141115', padding: '6px', borderRadius: '8px', border: '1px solid var(--line)', flexWrap: 'wrap' }}>
           <button
             onClick={() => { setPlatform('spotify'); setSelectedCountry('all'); }}
@@ -210,7 +209,6 @@ export default function ChartsPage() {
           </button>
         </div>
 
-        {/* Member Selector Pills */}
         <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap' }}>
           {[
             { key: 'group', label: 'BLACKPINK' },
@@ -238,7 +236,6 @@ export default function ChartsPage() {
         </div>
       </div>
 
-      {/* Main Heading + Selected Artist Portrait */}
       <div style={{ marginBottom: '28px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '18px', flexWrap: 'wrap' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '18px', flexWrap: 'wrap' }}>
           <img
@@ -281,7 +278,6 @@ export default function ChartsPage() {
           </div>
         </div>
 
-        {/* Country Selector for Spotify & Apple Music */}
         {(platform === 'spotify' || platform === 'apple') && artistCountries.length > 0 && (
           <div>
             <label style={{ fontSize: '10px', color: '#a7a7a7', textTransform: 'uppercase', letterSpacing: '.08em', display: 'block', marginBottom: '6px' }}>
@@ -309,7 +305,6 @@ export default function ChartsPage() {
         )}
       </div>
 
-      {/* Top 3 Metric Cards */}
       <div style={{
         display: 'grid',
         gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
@@ -353,7 +348,6 @@ export default function ChartsPage() {
         </div>
       </div>
 
-      {/* Section 2: Daily Songs Chart */}
       <div>
         <h2 style={{
           color: '#ffffff',

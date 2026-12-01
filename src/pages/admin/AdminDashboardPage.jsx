@@ -80,7 +80,7 @@ export default function AdminDashboardPage() {
   const isEditor = isOwner || session.role === 'editor';
 
   const TABS = [
-    { id: 'banner', label: 'Comeback Banner' },
+    { id: 'banner', label: 'Premiere Pop-up' },
     { id: 'artists', label: 'Artists & Profiles' },
     { id: 'songs', label: 'Music & Songs' },
     { id: 'media', label: 'Media Videos' },
@@ -94,7 +94,7 @@ export default function AdminDashboardPage() {
 
   return (
     <div style={{ padding: '36px 6% 80px', maxWidth: '1320px', margin: '0 auto' }} key={refreshTick}>
-      {/* Top Bar */}
+
       <div style={{
         backgroundColor: '#141115',
         border: '1px solid var(--line)',
@@ -170,9 +170,8 @@ export default function AdminDashboardPage() {
         </div>
       )}
 
-      {/* Main Split Grid */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '24px', alignItems: 'start' }}>
-        {/* Left Sidebar Tabs */}
+
         <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', maxWidth: '280px' }}>
           {TABS.map(tab => (
             <button
@@ -195,7 +194,6 @@ export default function AdminDashboardPage() {
           ))}
         </div>
 
-        {/* Right Workspace Panel */}
         <div style={{ gridColumn: 'span 3', backgroundColor: '#141115', border: '1px solid var(--line)', borderRadius: '8px', padding: '28px', minWidth: '0' }}>
           {activeTab === 'banner' && <BannerTab session={session} isEditor={isEditor} showMsg={showMsg} reload={reload} />}
           {activeTab === 'artists' && <ArtistsTab session={session} isEditor={isEditor} showMsg={showMsg} reload={reload} />}
@@ -213,36 +211,46 @@ export default function AdminDashboardPage() {
   );
 }
 
-/* --------------------------------------------------------------------------
-   1. COMEBACK BANNER TAB
--------------------------------------------------------------------------- */
 function BannerTab({ session, isEditor, showMsg, reload }) {
   const active = db.getActiveAnnouncement() || db.getAllAnnouncements()[0] || {};
   const [headline, setHeadline] = useState(active.headline || '');
   const [summary, setSummary] = useState(active.summary || '');
-  const [spotifyEmbedId, setSpotifyEmbedId] = useState(active.spotifyEmbedId || '');
+  const [spotifyEmbedId, setSpotifyEmbedId] = useState(active.spotifyUrl || active.spotifyEmbedId || '');
+  const [appleMusicUrl, setAppleMusicUrl] = useState(active.appleMusicUrl || '');
   const [mvUrl, setMvUrl] = useState(active.mvUrl || '');
   const [status, setStatus] = useState(active.status || 'active');
 
   const handleSave = (e) => {
     e.preventDefault();
     try {
-      const cleanSpotify = extractSpotifyTrackId(spotifyEmbedId);
+      const rawSpotify = (spotifyEmbedId || '').trim();
+      const cleanSpotifyId = extractSpotifyTrackId(rawSpotify);
+      const cleanSpotifyUrl = rawSpotify.startsWith('http')
+        ? rawSpotify
+        : (cleanSpotifyId ? `https://open.spotify.com/track/${cleanSpotifyId}` : '');
+      const cleanAppleUrl = (appleMusicUrl || '').trim();
       const cleanMvUrl = (mvUrl || '').trim();
       db.saveAnnouncement(
         {
           ...active,
           headline,
           summary,
-          spotifyEmbedId: cleanSpotify,
+          spotifyEmbedId: cleanSpotifyId,
+          spotifyUrl: cleanSpotifyUrl,
+          appleMusicUrl: cleanAppleUrl,
           mvUrl: cleanMvUrl,
           primaryActionUrl: cleanMvUrl || active.primaryActionUrl,
-          status
+          status,
+          displayRules: {
+            ...(active.displayRules || {}),
+            showHeroBanner: false,
+            showModalPopup: status === 'active'
+          }
         },
         session
       );
       reload();
-      showMsg('Comeback banner updated & synced globally!');
+      showMsg('Premiere pop-up updated & synced globally!');
     } catch (err) {
       showMsg(err.message, true);
     }
@@ -250,7 +258,7 @@ function BannerTab({ session, isEditor, showMsg, reload }) {
 
   return (
     <form onSubmit={handleSave} style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
-      <h2 style={{ fontFamily: 'var(--serif)', fontSize: '24px', color: '#ffffff', margin: 0 }}>Comeback Banner (CRAVE FIRST)</h2>
+      <h2 style={{ fontFamily: 'var(--serif)', fontSize: '24px', color: '#ffffff', margin: 0 }}>Premiere Pop-up (CRAVE FIRST)</h2>
       <div>
         <label style={labelStyle}>Headline</label>
         <input style={inputStyle} value={headline} onChange={e => setHeadline(e.target.value)} required />
@@ -261,29 +269,30 @@ function BannerTab({ session, isEditor, showMsg, reload }) {
       </div>
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '14px' }}>
         <div>
-          <label style={labelStyle}>Spotify Track ID</label>
-          <input style={inputStyle} value={spotifyEmbedId} onChange={e => setSpotifyEmbedId(e.target.value)} />
+          <label style={labelStyle}>YouTube Video / MV URL</label>
+          <input style={inputStyle} value={mvUrl} onChange={e => setMvUrl(e.target.value)} placeholder="https://www.youtube.com/watch?v=..." />
         </div>
         <div>
-          <label style={labelStyle}>YouTube MV URL</label>
-          <input style={inputStyle} value={mvUrl} onChange={e => setMvUrl(e.target.value)} />
+          <label style={labelStyle}>Spotify Track Link or ID</label>
+          <input style={inputStyle} value={spotifyEmbedId} onChange={e => setSpotifyEmbedId(e.target.value)} placeholder="https://open.spotify.com/track/..." />
+        </div>
+        <div>
+          <label style={labelStyle}>Apple Music Link</label>
+          <input style={inputStyle} value={appleMusicUrl} onChange={e => setAppleMusicUrl(e.target.value)} placeholder="https://music.apple.com/..." />
         </div>
         <div>
           <label style={labelStyle}>Visibility</label>
           <select style={inputStyle} value={status} onChange={e => setStatus(e.target.value)}>
-            <option value="active">Active (Shown on Home)</option>
+            <option value="active">Active (Pop-up on Home)</option>
             <option value="archived">Hidden</option>
           </select>
         </div>
       </div>
-      {isEditor && <button type="submit" className="button button-pink" style={{ alignSelf: 'flex-start' }}>Save Banner</button>}
+      {isEditor && <button type="submit" className="button button-pink" style={{ alignSelf: 'flex-start' }}>Save Pop-up</button>}
     </form>
   );
 }
 
-/* --------------------------------------------------------------------------
-   2. ARTISTS & PROFILES TAB
--------------------------------------------------------------------------- */
 function ArtistsTab({ session, isEditor, showMsg, reload }) {
   const artists = db.getArtists();
   const [selectedId, setSelectedId] = useState(artists[0]?.id || 'group');
@@ -359,9 +368,6 @@ function ArtistsTab({ session, isEditor, showMsg, reload }) {
   );
 }
 
-/* --------------------------------------------------------------------------
-   3. MUSIC & SONGS TAB (ADD / EDIT / DELETE)
--------------------------------------------------------------------------- */
 function SongsTab({ session, isEditor, spLive, showMsg, reload }) {
   const [editId, setEditId] = useState(null);
   const [title, setTitle] = useState('');
@@ -440,7 +446,6 @@ function SongsTab({ session, isEditor, spLive, showMsg, reload }) {
         </form>
       )}
 
-      {/* Artist Filter Pills */}
       <div className="filter-tabs" style={{ marginBottom: '18px' }}>
         {[
           { id: 'group', label: 'BLACKPINK' },
@@ -506,9 +511,6 @@ function SongsTab({ session, isEditor, spLive, showMsg, reload }) {
   );
 }
 
-/* --------------------------------------------------------------------------
-   4. MEDIA VIDEOS TAB (ADD / EDIT / DELETE)
--------------------------------------------------------------------------- */
 function MediaTab({ session, isEditor, ytLive, showMsg, reload }) {
   const [editId, setEditId] = useState(null);
   const [title, setTitle] = useState('');
@@ -614,9 +616,6 @@ function MediaTab({ session, isEditor, ytLive, showMsg, reload }) {
   );
 }
 
-/* --------------------------------------------------------------------------
-   5. PHOTO & ERA ARCHIVE TAB (ADD / EDIT / DELETE)
--------------------------------------------------------------------------- */
 function ArchiveTab({ session, isEditor, arLive, showMsg, reload }) {
   const [editId, setEditId] = useState(null);
   const [title, setTitle] = useState('');
@@ -715,9 +714,6 @@ function ArchiveTab({ session, isEditor, arLive, showMsg, reload }) {
   );
 }
 
-/* --------------------------------------------------------------------------
-   6. TOUR MAP CITIES TAB (ADD / EDIT / DELETE)
--------------------------------------------------------------------------- */
 function TourTab({ session, isEditor, showMsg, reload }) {
   const [editId, setEditId] = useState(null);
   const [city, setCity] = useState('');
@@ -791,9 +787,6 @@ function TourTab({ session, isEditor, showMsg, reload }) {
   );
 }
 
-/* --------------------------------------------------------------------------
-   7. CHARTS & STATS TAB
--------------------------------------------------------------------------- */
 function ChartsTab({ session, isEditor, showMsg, reload }) {
   const charts = db.getCharts();
   const [totalSpotifyStreams, setTotalSpotifyStreams] = useState(charts.summary.totalSpotifyStreams || '');
@@ -824,9 +817,6 @@ function ChartsTab({ session, isEditor, showMsg, reload }) {
   );
 }
 
-/* --------------------------------------------------------------------------
-   8. FAN PROJECTS TAB
--------------------------------------------------------------------------- */
 function ProjectsTab({ session, isEditor, showMsg, reload }) {
   const comingSoon = db.getProjectsComingSoon();
   const projects = db.getProjects();
@@ -902,9 +892,6 @@ function ProjectsTab({ session, isEditor, showMsg, reload }) {
   );
 }
 
-/* --------------------------------------------------------------------------
-   9. USER QUERIES TAB (/query SUBMISSIONS)
--------------------------------------------------------------------------- */
 function QueriesTab({ session, isEditor, showMsg, reload }) {
   const queries = db.getQueries();
 
@@ -945,9 +932,6 @@ function QueriesTab({ session, isEditor, showMsg, reload }) {
   );
 }
 
-/* --------------------------------------------------------------------------
-   10. BACKUP & AUDIT TAB
--------------------------------------------------------------------------- */
 function BackupTab({ session, isOwner, showMsg, reload }) {
   const logs = db.getAuditLogs();
 

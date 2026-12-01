@@ -20,7 +20,6 @@ export default function MusicCataloguePage() {
 
   const activePlaylist = OFFICIAL_SPOTIFY_PLAYLISTS.find(p => p.key === activePlaylistKey) || OFFICIAL_SPOTIFY_PLAYLISTS[0];
 
-  // Combine all songs across BLACKPINK & all 4 soloists from their Spotify pages + Admin custom songs
   const allDiscographySongs = useMemo(() => {
     const charts = spLive?.spotifyDailyCharts || {};
     const hiddenSongs = new Set(db.getHiddenIds().songs || []);
@@ -78,7 +77,6 @@ export default function MusicCataloguePage() {
         </div>
       </div>
 
-      {/* Official Spotify Playlists Bar */}
       <div style={{
         backgroundColor: '#141115',
         border: '1px solid var(--line)',
@@ -151,7 +149,6 @@ export default function MusicCataloguePage() {
         ></iframe>
       </div>
 
-      {/* Filter Tabs & Search */}
       <div style={{
         display: 'flex',
         flexWrap: 'wrap',
@@ -199,7 +196,6 @@ export default function MusicCataloguePage() {
         />
       </div>
 
-      {/* Inline Track Player when previewing a song */}
       {previewTrackId && (
         <div style={{ marginBottom: '22px', backgroundColor: '#161416', border: '1px solid #2a222a', borderRadius: '10px', padding: '14px' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '10px' }}>
@@ -218,7 +214,6 @@ export default function MusicCataloguePage() {
         </div>
       )}
 
-      {/* Song Count + Artist Page Links */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px', marginBottom: '18px' }}>
         <span style={{ fontSize: '13px', color: '#c9bfc6' }}>
           Showing <strong style={{ color: '#ffffff' }}>{filteredSongs.length}</strong> songs
@@ -238,7 +233,6 @@ export default function MusicCataloguePage() {
         </div>
       </div>
 
-      {/* Clean Text-Only Discography List (Song Titles & Links Only — No Pics or Captions) */}
       <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
         {filteredSongs.map((song, idx) => (
           <div

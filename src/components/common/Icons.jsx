@@ -1,10 +1,5 @@
 import React from 'react';
 
-// ==========================================================================
-// BLACKPINK CRAVE — Zero-Dependency Precision SVG Icons
-// Feather / Lucide standard 24x24 viewBox stroke icons
-// ==========================================================================
-
 const createIcon = (svgContent) => ({ size = 20, color = 'currentColor', fill = 'none', strokeWidth = 2, style = {}, className = '', ...props }) => (
   <svg
     width={size}

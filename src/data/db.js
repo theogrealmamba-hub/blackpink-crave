@@ -1,9 +1,3 @@
-// ==========================================================================
-// BLACKPINK CRAVE — Database & Data Access Layer
-// Implements complete CRUD, Server-Side Role Enforcement, Audit Logs,
-// and One-Click Export / Restore Procedures.
-// ==========================================================================
-
 import {
   INITIAL_ARTISTS,
   INITIAL_RELEASES,
@@ -43,7 +37,7 @@ class CraveDatabase {
 
   notify() {
     this.subscribers.forEach(fn => {
-      try { fn(this.data, this.remoteStatus); } catch { /* ignore */ }
+      try { fn(this.data, this.remoteStatus); } catch {  }
     });
   }
 
@@ -69,7 +63,7 @@ class CraveDatabase {
           if (Array.isArray(payload.auditLogs)) {
             localStorage.setItem(AUDIT_STORAGE_KEY, JSON.stringify(payload.auditLogs));
           }
-        } catch { /* ignore */ }
+        } catch {  }
       }
       this.notify();
       return Boolean(payload.connected);
@@ -116,7 +110,7 @@ class CraveDatabase {
       return this.getDefaultState();
     }
     try {
-      // Clear out obsolete store versions if present
+
       localStorage.removeItem('crave_db_store_v1');
       localStorage.removeItem('crave_db_store_v2');
       localStorage.removeItem('crave_db_store_v3');
@@ -124,7 +118,7 @@ class CraveDatabase {
       const stored = localStorage.getItem(STORAGE_KEY);
       if (stored) {
         const parsed = JSON.parse(stored);
-        // Ensure artists have updated JUMP photos, facts, snsLinks, and projects have numeric metrics
+
         const hasValidArtists =
           parsed.artists &&
           parsed.artists[0]?.profileImage === '/assets/bp_jump.jpg' &&
@@ -178,7 +172,6 @@ class CraveDatabase {
     }
   }
 
-  // --- Audit Trail ---
   recordAudit(actor, action, entityTable, entityId, diffPayload = null) {
     if (typeof window === 'undefined') return;
     try {
@@ -194,7 +187,7 @@ class CraveDatabase {
         timestamp: new Date().toISOString()
       };
       existing.unshift(newEntry);
-      // Keep last 200 audit events to preserve free-tier storage limits
+
       const trimmed = existing.slice(0, 200);
       localStorage.setItem(AUDIT_STORAGE_KEY, JSON.stringify(trimmed));
     } catch (e) {
@@ -211,7 +204,6 @@ class CraveDatabase {
     }
   }
 
-  // --- Admin Auth Guard ---
   assertPermission(user, requiredRole) {
     if (!user) throw new Error('Authentication required.');
     if (user.role === 'admin') return;
@@ -223,7 +215,6 @@ class CraveDatabase {
     }
   }
 
-  // --- Artists ---
   getArtists() {
     return this.data.artists;
   }
@@ -243,7 +234,6 @@ class CraveDatabase {
     return true;
   }
 
-  // --- Releases ---
   getReleases() {
     return this.data.releases;
   }
@@ -273,7 +263,6 @@ class CraveDatabase {
     return true;
   }
 
-  // --- CRAVE FIRST: Release Announcements ---
   getActiveAnnouncement() {
     const now = new Date();
     return this.data.announcements.find(ann => {
@@ -309,7 +298,6 @@ class CraveDatabase {
     return true;
   }
 
-  // --- Media Items ---
   getMediaItems(filters = {}) {
     let items = [...this.data.media];
     if (filters.artist && filters.artist !== 'all') {
@@ -353,7 +341,6 @@ class CraveDatabase {
     return true;
   }
 
-  // --- Charts & Snapshots ---
   getCharts() {
     return this.data.charts;
   }
@@ -375,7 +362,6 @@ class CraveDatabase {
     return true;
   }
 
-  // --- Fan Projects ---
   getProjects() {
     return this.data.projects;
   }
@@ -430,7 +416,6 @@ class CraveDatabase {
     return true;
   }
 
-  // --- Custom Songs (Discography Overrides) ---
   getCustomSongs() {
     return this.data.customSongs || [];
   }
@@ -463,7 +448,6 @@ class CraveDatabase {
     return true;
   }
 
-  // --- Custom Archive Entries ---
   getCustomArchive() {
     return this.data.customArchive || [];
   }
@@ -496,7 +480,6 @@ class CraveDatabase {
     return true;
   }
 
-  // --- Custom Tour Map Stops ---
   getCustomTourStops() {
     return this.data.customTourStops || [];
   }
@@ -533,7 +516,6 @@ class CraveDatabase {
     return this.data.hiddenIds || { songs: [], media: [], archive: [], tour: [] };
   }
 
-  // --- User Queries (/query) ---
   getQueries() {
     if (typeof localStorage === 'undefined') return [];
     try {
@@ -567,7 +549,7 @@ class CraveDatabase {
           if (data?.query) savedEntry = data.query;
         }
       } catch {
-        // Offline / local Vite dev fallback to localStorage
+
       }
     }
 
@@ -576,7 +558,7 @@ class CraveDatabase {
         const current = this.getQueries();
         const updated = [savedEntry, ...current.filter(q => q.id !== savedEntry.id)];
         localStorage.setItem(QUERIES_STORAGE_KEY, JSON.stringify(updated));
-      } catch { /* ignore */ }
+      } catch {  }
     }
 
     return savedEntry;
@@ -596,11 +578,11 @@ class CraveDatabase {
       if (data?.connected && Array.isArray(data.queries)) {
         try {
           localStorage.setItem(QUERIES_STORAGE_KEY, JSON.stringify(data.queries));
-        } catch { /* ignore */ }
+        } catch {  }
         return data.queries;
       }
     } catch {
-      // Fallback to local cache
+
     }
     return this.getQueries();
   }
@@ -639,7 +621,6 @@ class CraveDatabase {
     return list;
   }
 
-  // --- Backup & Restore (Zero-vendor Lock-in) ---
   exportBackup(user) {
     this.assertPermission(user, 'owner');
     this.recordAudit(user, 'EXPORT', 'system', 'database_backup', null);

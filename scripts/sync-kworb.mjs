@@ -1,10 +1,3 @@
-// ==========================================================================
-// BLACKPINK CRAVE — Kworb Spotify Live Sync Script
-// Pulls real Total Streams, Daily Streams, Monthly Listeners, and Top Songs
-// for BLACKPINK, JISOO, JENNIE, ROSÉ, and LISA.
-// Preserves previous verified values on transient failures (never writes 0).
-// ==========================================================================
-
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -175,7 +168,7 @@ async function fetchArtistCountryPeaks(spotifyId) {
     while ((m = thRegex.exec(thMatch[1])) !== null) {
       headers.push(decodeHtmlEntities(m[1]));
     }
-    // headers: ['Peak Date', 'Title', 'Streams', 'Global', 'PH', 'ID', ...]
+
     const countryCols = headers.slice(3);
 
     const tbodyMatch = html.match(/<tbody>([\s\S]*?)<\/tbody>/i);
@@ -232,7 +225,6 @@ async function fetchArtistKworb(artist, listenersMap, followersMap, prevArtistDa
   const updatedMatch = html.match(/Last updated:\s*(\d{4}\/\d{2}\/\d{2})/i);
   const lastUpdated = updatedMatch ? updatedMatch[1].replace(/\//g, '-') : new Date().toISOString().slice(0, 10);
 
-  // Summary table: Streams row & Daily row
   const streamsRowMatch = html.match(/<tr><td[^>]*>Streams<\/td><td>([\d,]+)<\/td>/i);
   const dailyRowMatch = html.match(/<tr><td[^>]*>Daily<\/td><td>([\d,]+)<\/td>/i);
 
@@ -243,7 +235,6 @@ async function fetchArtistKworb(artist, listenersMap, followersMap, prevArtistDa
     throw new Error('Parsed 0 total streams from Kworb HTML');
   }
 
-  // Songs table rows
   const songsTableMatch = html.match(/<table[^>]*class="addpos sortable"[^>]*>([\s\S]*?)<\/table>/i);
   const songs = [];
   if (songsTableMatch) {
@@ -268,7 +259,6 @@ async function fetchArtistKworb(artist, listenersMap, followersMap, prevArtistDa
     }
   }
 
-  // Sort by Daily Streams descending (falling back to Total Streams) for the Daily Songs Chart
   songs.sort((a, b) => (b.dailyNum - a.dailyNum) || (b.totalNum - a.totalNum));
 
   const listenerInfo = listenersMap.get(artist.spotifyId);

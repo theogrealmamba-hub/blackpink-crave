@@ -9,7 +9,7 @@ export default function ExplorePage() {
 
   return (
     <div style={{ padding: '60px 8.5% 100px', maxWidth: '1240px', margin: '0 auto' }}>
-      {/* Heading */}
+
       <div className="section-heading" style={{ marginBottom: '40px' }}>
         <div>
           <p className="eyebrow"><span className="eyebrow-line"></span> ARTIST DIRECTORY & ARCHIVE</p>
@@ -22,7 +22,6 @@ export default function ExplorePage() {
         </div>
       </div>
 
-      {/* Group Card */}
       {group && (
         <div style={{
           backgroundColor: '#141115',
@@ -64,7 +63,6 @@ export default function ExplorePage() {
         </div>
       )}
 
-      {/* Member Cards Grid */}
       <div style={{ marginBottom: '20px' }}>
         <p className="eyebrow" style={{ marginBottom: '16px' }}>SOLO ARTISTS & INDEPENDENT LABELS</p>
         <div className="member-grid">

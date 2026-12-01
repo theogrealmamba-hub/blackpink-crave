@@ -1,6 +1,3 @@
-// Cloudflare Pages Function: /api/queries
-// Public POST for /query submissions; Admin GET/PATCH/DELETE for /admin review.
-
 const JSON_HEADERS = {
   'Content-Type': 'application/json',
   'Cache-Control': 'no-store'

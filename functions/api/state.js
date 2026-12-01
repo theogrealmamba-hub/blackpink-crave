@@ -1,6 +1,3 @@
-// Cloudflare Pages Function: /api/state
-// Stores and serves the global BLACKPINK CRAVE CMS state in Cloudflare D1.
-
 const JSON_HEADERS = {
   'Content-Type': 'application/json',
   'Cache-Control': 'no-store'

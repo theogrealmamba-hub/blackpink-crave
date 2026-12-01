@@ -1,9 +1,3 @@
-// ==========================================================================
-// BLACKPINK CRAVE — World Tour & Festival Map Dataset
-// Verified global tour stops and landmark festival stages for BLACKPINK
-// and solo members (JISOO, JENNIE, ROSÉ, LISA).
-// ==========================================================================
-
 export const TOUR_MAP_STOPS = [
   {
     id: 'stop-seoul',

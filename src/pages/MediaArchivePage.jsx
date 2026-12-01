@@ -19,7 +19,7 @@ export default function MediaArchivePage() {
     const customMedia = (db.getMediaItems() || []).filter(m => !hiddenMedia.has(m.id));
     const liveMedia = (ytLive?.mediaItems || []).filter(m => !hiddenMedia.has(m.id) && !hiddenMedia.has(m.youtubeId));
     if (liveMedia.length === 0) return customMedia;
-    // Merge any admin-added custom videos (not in liveMedia) at the top
+
     const liveIds = new Set(liveMedia.map(m => m.youtubeId));
     const extras = customMedia.filter(m => !liveIds.has(m.youtubeId || m.youtubeEmbedId));
     return [...extras, ...liveMedia];
@@ -68,7 +68,6 @@ export default function MediaArchivePage() {
         </div>
       </div>
 
-      {/* Artist & Category Filter Tabs */}
       <div style={{
         display: 'flex',
         flexWrap: 'wrap',
@@ -118,7 +117,6 @@ export default function MediaArchivePage() {
         </div>
       </div>
 
-      {/* Search Bar & Count */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px', marginBottom: '24px' }}>
         <input
           type="text"
@@ -141,7 +139,6 @@ export default function MediaArchivePage() {
         </span>
       </div>
 
-      {/* Grid of Videos — Inline Player Directly Inside the Clicked Card */}
       <div className="media-grid">
         {visibleMedia.map((m, idx) => {
           const vidKey = m.youtubeId || m.id;
@@ -214,7 +211,6 @@ export default function MediaArchivePage() {
         })}
       </div>
 
-      {/* Pagination Load More */}
       {visibleCount < filteredMedia.length && (
         <div style={{ textAlign: 'center', marginTop: '36px' }}>
           <button
