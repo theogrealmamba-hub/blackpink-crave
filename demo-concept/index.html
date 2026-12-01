@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>BLACKPINK CRAVE — Home | Streaming, Charts & Videos</title>
+  <meta name="description" content="Global fan platform for BLACKPINK. Track daily Spotify & YouTube streams for 'GO' and solo releases, stream goals, and watch official videos.">
+  <meta name="theme-color" content="#08080a">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="public/favicon.svg">
+
+  <!-- Clean, Modern Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Ambient Background Lighting -->
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <!-- Main Top Bar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-brand-row">
+        <a href="index.html" class="brand">
+          <span class="brand-name">BLACKPINK</span>
+          <span class="brand-tag">CRAVE</span>
+        </a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+
+      <!-- Navigation Links -->
+      <nav class="navlinks" id="main-nav" aria-label="Main Navigation">
+        <a href="index.html" class="nav-item active"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="charts.html" class="nav-item"><i class="fa-solid fa-chart-simple"></i> Charts</a>
+        <a href="videos.html" class="nav-item"><i class="fa-solid fa-play"></i> Videos</a>
+        <a href="goals.html" class="nav-item"><i class="fa-solid fa-bullseye"></i> Goals</a>
+      </nav>
+
+      <!-- Member Filter Chips -->
+      <div class="member-scroll-wrap">
+        <div class="member-filter-bar">
+          <button class="member-chip active" data-artist="ALL">ALL</button>
+          <button class="member-chip" data-artist="BLACKPINK">BLACKPINK</button>
+          <button class="member-chip" data-artist="JISOO">JISOO</button>
+          <button class="member-chip" data-artist="JENNIE">JENNIE</button>
+          <button class="member-chip" data-artist="ROSÉ">ROSÉ</button>
+          <button class="member-chip" data-artist="LISA">LISA</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION: "GO" Era Spotlight -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title" id="hero-title">GO</h1>
+          <p class="hero-subtitle" id="hero-desc">
+            The new single by BLACKPINK. Stream the track on Spotify and Apple Music, watch the official video, and help reach 500M streams.
+          </p>
+
+          <!-- Direct Listen / Watch Buttons -->
+          <div class="hero-actions">
+            <a href="https://open.spotify.com/artist/41MozSoPIVZ0vdZaJG09EN" target="_blank" rel="noopener" class="btn btn-primary" id="hero-btn-spotify">
+              <i class="fa-brands fa-spotify"></i> Listen on Spotify
+            </a>
+            <a href="https://www.youtube.com/@BLACKPINK" target="_blank" rel="noopener" class="btn btn-secondary" id="hero-btn-youtube">
+              <i class="fa-brands fa-youtube"></i> Watch Video
+            </a>
+          </div>
+
+          <!-- Streaming Goal Box -->
+          <div class="goal-widget" id="goals">
+            <div class="goal-header">
+              <div class="goal-title">
+                <i class="fa-solid fa-bullseye"></i>
+                <span>Spotify Goal: 500 Million Streams</span>
+              </div>
+              <span class="goal-percentage" id="hero-goal-pct">57.1%</span>
+            </div>
+
+            <div class="goal-progress-bar">
+              <div class="goal-progress-fill" id="hero-goal-fill" style="width: 57.1%;"></div>
+            </div>
+
+            <div class="goal-stats">
+              <div class="stat-col">
+                <span class="stat-number" id="hero-current-streams">285,400,000</span>
+                <span class="stat-label">Current Streams</span>
+              </div>
+              <div class="stat-col align-right">
+                <span class="stat-number" id="hero-target-streams">500,000,000</span>
+                <span class="stat-label" id="hero-pace">+4.95M / day (~43 days left)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Frame with GO MV Moodboard Image -->
+        <div class="hero-media-wrap">
+          <div class="media-card">
+            <img src="assets/go_mood.png" alt="BLACKPINK GO MV Aesthetic" id="hero-cover-art" class="media-image">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHARTS SECTION: Live Streaming Numbers -->
+    <section class="section-block" id="charts">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-tag">STREAMING CHARTS</span>
+          <h2 class="section-heading">Daily Numbers</h2>
+          <p class="section-subheading">Updated daily across global streaming platforms.</p>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <span class="metric-val" id="num-streams">18.09 B</span>
+            <span class="metric-name">Total Spotify Streams</span>
+            <span class="metric-note">Full catalogue (Kworb)</span>
+          </div>
+          <div class="metric-card highlight">
+            <span class="metric-val text-green" id="num-daily">+3.88 M</span>
+            <span class="metric-name">Daily Spotify Streams</span>
+            <span class="metric-note">Last 24 hours</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-val" id="num-yt-views">32.27 B</span>
+            <span class="metric-name">Total YouTube Views</span>
+            <span class="metric-note">+4.98M daily average</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-val" id="num-monthly">62.45 M</span>
+            <span class="metric-name">Monthly Listeners</span>
+            <span class="metric-note">Peak #1 Global</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEOS SECTION: Asymmetric Editorial Video Showcase -->
+    <section class="section-block" id="videos">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-tag">OFFICIAL CLIPS</span>
+          <h2 class="section-heading">Videos</h2>
+          <p class="section-subheading">Music videos, dance performance, and behind the scenes.</p>
+        </div>
+
+        <div class="videos-showcase-grid">
+          <!-- Featured Big Video -->
+          <div class="video-card featured">
+            <a href="https://www.youtube.com/@BLACKPINK" target="_blank" rel="noopener" class="video-thumb-link">
+              <div class="thumb-frame">
+                <img src="https://img.youtube.com/vi/gQlMMD8uX-A/maxresdefault.jpg" alt="BLACKPINK - GO Official Music Video">
+                <div class="play-overlay"><i class="fa-solid fa-play"></i></div>
+              </div>
+            </a>
+            <div class="video-info">
+              <span class="video-tag">OFFICIAL MUSIC VIDEO</span>
+              <h3 class="video-title">BLACKPINK — 'GO' M/V</h3>
+              <p class="video-desc">Watch the official music video in 4K resolution.</p>
+            </div>
+          </div>
+
+          <!-- Secondary Videos Column -->
+          <div class="secondary-videos-col">
+            <div class="video-card compact">
+              <a href="https://www.youtube.com/watch?v=ekr2nIex040" target="_blank" rel="noopener" class="video-thumb-link">
+                <div class="thumb-frame">
+                  <img src="https://img.youtube.com/vi/ekr2nIex040/hqdefault.jpg" alt="ROSÉ & Bruno Mars - APT. Official Music Video">
+                  <div class="play-overlay"><i class="fa-solid fa-play"></i></div>
+                </div>
+              </a>
+              <div class="video-info">
+                <span class="video-tag">ROSÉ & BRUNO MARS</span>
+                <h4 class="video-title-small">ROSÉ & Bruno Mars — APT. (Official Video)</h4>
+              </div>
+            </div>
+
+            <div class="video-card compact">
+              <a href="https://www.youtube.com/watch?v=bB3-CUMERIU" target="_blank" rel="noopener" class="video-thumb-link">
+                <div class="thumb-frame">
+                  <img src="https://img.youtube.com/vi/bB3-CUMERIU/hqdefault.jpg" alt="JENNIE - Mantra Official Music Video">
+                  <div class="play-overlay"><i class="fa-solid fa-play"></i></div>
+                </div>
+              </a>
+              <div class="video-info">
+                <span class="video-tag">JENNIE</span>
+                <h4 class="video-title-small">JENNIE — Mantra (Official Music Video)</h4>
+              </div>
+            </div>
+
+            <div class="video-card compact">
+              <a href="https://www.youtube.com/watch?v=hbcGx4MGUMg" target="_blank" rel="noopener" class="video-thumb-link">
+                <div class="thumb-frame">
+                  <img src="https://img.youtube.com/vi/hbcGx4MGUMg/hqdefault.jpg" alt="LISA - ROCKSTAR Official Music Video">
+                  <div class="play-overlay"><i class="fa-solid fa-play"></i></div>
+                </div>
+              </a>
+              <div class="video-info">
+                <span class="video-tag">LISA</span>
+                <h4 class="video-title-small">LISA — ROCKSTAR (Official Music Video)</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MUSIC & DISCOGRAPHY SECTION -->
+    <section class="section-block" id="music">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-tag">DISCOGRAPHY</span>
+          <h2 class="section-heading">Music</h2>
+          <p class="section-subheading">All tracks, singles, and member releases with direct links.</p>
+        </div>
+
+        <div class="music-cards-grid" id="releases-grid">
+          <!-- Dynamically populated from js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- STREAMING GUIDES SECTION -->
+    <section class="section-block" id="guides">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-tag">HOW TO STREAM</span>
+          <h2 class="section-heading">Streaming Guidelines</h2>
+          <p class="section-subheading">Tips to ensure your streams count on Billboard, Circle Chart, and Spotify Global.</p>
+        </div>
+
+        <div class="guides-grid">
+          <div class="guide-card">
+            <div class="guide-card-head">
+              <i class="fa-brands fa-spotify guide-icon spotify-green"></i>
+              <h3>Spotify Tips</h3>
+            </div>
+            <ul class="guide-list">
+              <li>Use playlists with 2–3 songs between replays of 'GO'.</li>
+              <li>Keep the in-app Spotify volume above 50% (you can lower device volume).</li>
+              <li>Do not use VPNs while streaming; platforms filter out foreign IPs.</li>
+              <li>Download tracks only for offline listening; online plays update charts in real time.</li>
+            </ul>
+          </div>
+
+          <div class="guide-card">
+            <div class="guide-card-head">
+              <i class="fa-brands fa-youtube guide-icon youtube-red"></i>
+              <h3>YouTube Tips</h3>
+            </div>
+            <ul class="guide-list">
+              <li>Search for the video manually in YouTube rather than only clicking one direct link repeatedly.</li>
+              <li>Watch in 720p or 1080p from start to finish without skipping.</li>
+              <li>Do not mute the YouTube video player itself (keep player volume at 50%+).</li>
+              <li>Like, comment, and share the video naturally using a signed-in account.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-name">BLACKPINK CRAVE</span>
+          <span class="brand-tag">FAN ARCHIVE</span>
+        </div>
+        <p class="footer-about">
+          Fan-made milestone tracking and streaming resource. Not affiliated with YG Entertainment, THEBLACKLABEL, OA, LLOUD, BLISSOO, or Atlantic Records.
+        </p>
+      </div>
+
+      <div class="footer-nav">
+        <a href="#charts">Charts</a>
+        <a href="#goals">Goals</a>
+        <a href="#videos">Videos</a>
+        <a href="#music">Music</a>
+        <a href="#guides">Streaming Guide</a>
+        <a href="admin.html" class="admin-link"><i class="fa-solid fa-gear"></i> Admin</a>
+        <a href="https://x.com/BLACKPINK" target="_blank" rel="noopener">Official X</a>
+        <a href="https://www.youtube.com/@BLACKPINK" target="_blank" rel="noopener">Official YouTube</a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Made with love by fans worldwide</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
