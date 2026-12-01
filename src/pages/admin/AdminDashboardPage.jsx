@@ -43,11 +43,25 @@ export default function AdminDashboardPage() {
   const [activeTab, setActiveTab] = useState('banner');
   const [notification, setNotification] = useState(null);
   const [refreshTick, setRefreshTick] = useState(0);
+  const [metrics, setMetrics] = useState(null);
   const navigate = useNavigate();
 
   const ytLive = useYoutubeLiveData();
   const spLive = useSpotifyLiveData();
   const arLive = useArchiveLiveData();
+
+  const loadMetrics = async (s) => {
+    try {
+      const res = await fetch('/api/metrics', {
+        headers: { 'X-Admin-Key': s?.adminKey || 'crave2026' },
+        cache: 'no-store'
+      });
+      if (res.ok) {
+        const data = await res.json();
+        setMetrics(data);
+      }
+    } catch {}
+  };
 
   useEffect(() => {
     const s = AuthService.getSession();
@@ -56,6 +70,7 @@ export default function AdminDashboardPage() {
     } else {
       setSession(s);
       db.fetchRemoteQueries().then(() => setRefreshTick(t => t + 1));
+      loadMetrics(s);
     }
   }, [navigate]);
 
@@ -64,6 +79,7 @@ export default function AdminDashboardPage() {
   const handleManualCloudSync = async () => {
     const ok = await db.syncStateToRemote();
     await db.fetchRemoteQueries();
+    await loadMetrics(session);
     reload();
     showMsg(ok ? 'Synced all changes to global database.' : 'Global database not bound yet — saved locally.', !ok);
   };
@@ -154,6 +170,36 @@ export default function AdminDashboardPage() {
           </button>
         </div>
       </div>
+
+      {metrics && (
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))',
+          gap: '12px',
+          marginBottom: '24px'
+        }}>
+          {[
+            { label: 'Total Site Visits', value: metrics.totalVisits ?? 0 },
+            { label: "Today's Visits", value: metrics.todayVisits ?? 0 },
+            { label: 'App Installs', value: metrics.appInstalls ?? 0 },
+            { label: 'App Opens (Installed)', value: metrics.standaloneOpens ?? 0 }
+          ].map(card => (
+            <div key={card.label} style={{
+              backgroundColor: '#141115',
+              border: '1px solid var(--line)',
+              borderRadius: '8px',
+              padding: '14px 18px'
+            }}>
+              <span style={{ fontSize: '10px', letterSpacing: '.1em', color: '#9a8e96', textTransform: 'uppercase', display: 'block', marginBottom: '4px' }}>
+                {card.label}
+              </span>
+              <span style={{ fontFamily: 'var(--serif)', fontSize: '26px', color: '#ffffff', fontWeight: 600 }}>
+                {Number(card.value).toLocaleString()}
+              </span>
+            </div>
+          ))}
+        </div>
+      )}
 
       {notification && (
         <div style={{

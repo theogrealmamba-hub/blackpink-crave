@@ -5,6 +5,7 @@ import Footer from './components/layout/Footer.jsx';
 import GlobalSearchModal from './components/search/GlobalSearchModal.jsx';
 import InstallAppBanner from './components/common/InstallAppBanner.jsx';
 import { db } from './data/db.js';
+import { isStandaloneApp } from './data/useInstallPrompt.js';
 
 import HomePage from './pages/HomePage.jsx';
 import ExplorePage from './pages/ExplorePage.jsx';
@@ -37,6 +38,23 @@ export default function App() {
   useEffect(() => {
     const unsub = db.subscribe(() => setDbVersion(v => v + 1));
     db.initRemote();
+    try {
+      if (!sessionStorage.getItem('crave_visit_pinged')) {
+        sessionStorage.setItem('crave_visit_pinged', '1');
+        fetch('/api/metrics', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ event: 'visit' })
+        }).catch(() => {});
+        if (isStandaloneApp()) {
+          fetch('/api/metrics', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ event: 'standalone_open' })
+          }).catch(() => {});
+        }
+      }
+    } catch {}
     return unsub;
   }, []);
 

@@ -19,6 +19,13 @@ if (typeof window !== 'undefined') {
   window.addEventListener('appinstalled', () => {
     deferredPrompt = null;
     notify();
+    if (typeof fetch !== 'undefined') {
+      fetch('/api/metrics', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ event: 'install' })
+      }).catch(() => {});
+    }
   });
 }
 
