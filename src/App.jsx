@@ -33,7 +33,7 @@ function ScrollToTop() {
 
 export default function App() {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
-  const [dbVersion, setDbVersion] = useState(0);
+  const [, setDbVersion] = useState(0);
 
   useEffect(() => {
     const unsub = db.subscribe(() => setDbVersion(v => v + 1));
@@ -44,7 +44,7 @@ export default function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
-      <div key={dbVersion} style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', backgroundColor: 'var(--bg-obsidian)' }}>
+      <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', backgroundColor: 'var(--bg-obsidian)' }}>
         {/* Global Navigation */}
         <Navbar onOpenSearch={() => setIsSearchOpen(true)} />
 

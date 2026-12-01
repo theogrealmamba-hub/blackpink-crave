@@ -597,7 +597,6 @@ class CraveDatabase {
         try {
           localStorage.setItem(QUERIES_STORAGE_KEY, JSON.stringify(data.queries));
         } catch { /* ignore */ }
-        this.notify();
         return data.queries;
       }
     } catch {
