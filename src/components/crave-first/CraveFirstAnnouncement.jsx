@@ -2,32 +2,46 @@ import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { db } from '../../data/db.js';
 
+function cleanSpotifyId(val) {
+  const s = (val || '').trim();
+  const m = s.match(/track\/([a-zA-Z0-9]+)/);
+  return m ? m[1] : s;
+}
+
 export default function CraveFirstAnnouncement() {
-  const [announcement, setAnnouncement] = useState(null);
-  const [release, setRelease] = useState(null);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [showPlayer, setShowPlayer] = useState(false);
+  const [, setTick] = useState(0);
 
   useEffect(() => {
-    const activeAnn = db.getActiveAnnouncement();
-    if (!activeAnn) return;
+    return db.subscribe(() => setTick(t => t + 1));
+  }, []);
 
-    const rel = db.getReleaseBySlug(activeAnn.releaseId) || db.getReleases()[0];
-    setAnnouncement(activeAnn);
-    setRelease(rel);
+  const announcement = db.getActiveAnnouncement();
+  const release = announcement
+    ? (db.getReleaseBySlug(announcement.releaseId) || db.getReleases()[0])
+    : null;
 
-    const storageKey = activeAnn.displayRules?.storageKey || `crave_dismissed_${activeAnn.id}`;
+  useEffect(() => {
+    if (!announcement) return;
+    const storageKey = announcement.displayRules?.storageKey || `crave_dismissed_${announcement.id}`;
     const dismissedAt = localStorage.getItem(storageKey);
 
-    if (!dismissedAt && activeAnn.displayRules?.showModalPopup) {
+    if (!dismissedAt && announcement.displayRules?.showModalPopup) {
       const timer = setTimeout(() => {
         setIsModalOpen(true);
       }, 1000);
       return () => clearTimeout(timer);
     }
-  }, []);
+  }, [announcement?.id]);
 
   if (!announcement || !release) return null;
+
+  const headlineText = announcement.headline?.trim() || `${release.artistName} — '${release.title}' OUT NOW`;
+  const summaryText = announcement.summary?.trim() || release.description;
+  const videoUrl = announcement.mvUrl?.trim() || announcement.primaryActionUrl?.trim() || release.canonicalVideoUrl;
+  const spotifyTrackId = cleanSpotifyId(announcement.spotifyEmbedId) || release.spotifyEmbedId || '41MozSoPIsD1dJM0CLPjZF';
+  const showBanner = announcement.displayRules?.showHeroBanner !== false;
 
   const handleDismiss = (dontShowAgain = false) => {
     setIsModalOpen(false);
@@ -40,7 +54,7 @@ export default function CraveFirstAnnouncement() {
   return (
     <>
       {/* 1. CRAVE FIRST Banner on Homepage */}
-      {announcement.displayRules?.showHeroBanner && (
+      {showBanner && (
         <aside style={{
           backgroundColor: '#141015',
           borderBottom: '1px solid #2d242c',
@@ -66,7 +80,7 @@ export default function CraveFirstAnnouncement() {
             </span>
 
             <span style={{ fontSize: '11px', color: '#eee9eb', fontWeight: 600 }}>
-              {release.artistName} — '{release.title}' OUT NOW
+              {headlineText}
             </span>
           </div>
 
@@ -80,7 +94,7 @@ export default function CraveFirstAnnouncement() {
             </button>
 
             <a
-              href={announcement.primaryActionUrl || release.canonicalVideoUrl}
+              href={videoUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="button button-pink"
@@ -103,8 +117,8 @@ export default function CraveFirstAnnouncement() {
             <div style={{ width: '100%', marginTop: '8px', maxWidth: '420px' }}>
               <div className="spotify-player-frame">
                 <iframe
-                  title={`Spotify preview for ${release.title}`}
-                  src={`https://open.spotify.com/embed/track/${release.spotifyEmbedId || '41MozSoPIsD1dJM0CLPjZF'}?utm_source=generator&theme=0`}
+                  title={`Spotify preview for ${headlineText}`}
+                  src={`https://open.spotify.com/embed/track/${spotifyTrackId}?utm_source=generator&theme=0`}
                   height="152"
                   allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
                   loading="lazy"
@@ -138,11 +152,11 @@ export default function CraveFirstAnnouncement() {
             </div>
 
             <h2 style={{ fontFamily: 'var(--serif)', fontSize: '26px', margin: '0 0 10px', color: '#eee9eb' }}>
-              {release.artistName} — <em>{release.title}</em>
+              {headlineText}
             </h2>
 
             <p style={{ fontSize: '12px', color: '#b9aeb5', margin: '0 0 18px', lineHeight: '1.6' }}>
-              {release.description}
+              {summaryText}
             </p>
 
             {/* Spotify Audio Box */}
@@ -153,7 +167,7 @@ export default function CraveFirstAnnouncement() {
               <div className="spotify-player-frame">
                 <iframe
                   title="Spotify preview"
-                  src={`https://open.spotify.com/embed/track/${release.spotifyEmbedId || '41MozSoPIsD1dJM0CLPjZF'}?utm_source=generator&theme=0`}
+                  src={`https://open.spotify.com/embed/track/${spotifyTrackId}?utm_source=generator&theme=0`}
                   height="152"
                   allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
                   loading="lazy"
@@ -164,7 +178,7 @@ export default function CraveFirstAnnouncement() {
             {/* Actions */}
             <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', marginBottom: '14px' }}>
               <a
-                href={announcement.primaryActionUrl || release.canonicalVideoUrl}
+                href={videoUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="button button-pink"

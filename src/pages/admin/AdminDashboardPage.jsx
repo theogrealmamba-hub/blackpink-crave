@@ -227,9 +227,22 @@ function BannerTab({ session, isEditor, showMsg, reload }) {
   const handleSave = (e) => {
     e.preventDefault();
     try {
-      db.saveAnnouncement({ ...active, headline, summary, spotifyEmbedId, mvUrl, status }, session);
+      const cleanSpotify = extractSpotifyTrackId(spotifyEmbedId);
+      const cleanMvUrl = (mvUrl || '').trim();
+      db.saveAnnouncement(
+        {
+          ...active,
+          headline,
+          summary,
+          spotifyEmbedId: cleanSpotify,
+          mvUrl: cleanMvUrl,
+          primaryActionUrl: cleanMvUrl || active.primaryActionUrl,
+          status
+        },
+        session
+      );
       reload();
-      showMsg('Comeback banner updated!');
+      showMsg('Comeback banner updated & synced globally!');
     } catch (err) {
       showMsg(err.message, true);
     }
