@@ -553,8 +553,8 @@ export const INITIAL_RELEASES = [
 export const INITIAL_ANNOUNCEMENTS = [
   {
     "id": "ann-crave-01",
-    "headline": "BLACKPINK CRAVE: Official Independent Digital Platform Launched",
-    "title": "BLACKPINK CRAVE: Official Independent Digital Platform Launched",
+    "headline": "BLACKPINK CRAVE: Launched",
+    "title": "BLACKPINK CRAVE: Launched",
     "summary": "A curated digital home for BLACKPINK discography, verified media archives, and streaming analytics.",
     "category": "Platform",
     "status": "active",
