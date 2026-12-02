@@ -875,6 +875,16 @@ function ArchiveTab({ session, isEditor, arLive, showMsg, reload }) {
           </div>
         ))}
       </div>
+      {allArchive.length > visibleLimit && (
+        <button
+          type="button"
+          onClick={() => setVisibleLimit(v => v + 60)}
+          className="button button-outline"
+          style={{ marginTop: '12px', fontSize: '11px', padding: '7px 14px' }}
+        >
+          Show More ({allArchive.length - visibleLimit} remaining)
+        </button>
+      )}
     </div>
   );
 }
