@@ -216,9 +216,9 @@ export default function AdminDashboardPage() {
         </div>
       )}
 
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '24px', alignItems: 'start' }}>
+      <div className="admin-split">
 
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', maxWidth: '280px' }}>
+        <div className="admin-sidebar">
           {TABS.map(tab => (
             <button
               key={tab.id}
@@ -240,7 +240,7 @@ export default function AdminDashboardPage() {
           ))}
         </div>
 
-        <div style={{ gridColumn: 'span 3', backgroundColor: '#141115', border: '1px solid var(--line)', borderRadius: '8px', padding: '28px', minWidth: '0' }}>
+        <div style={{ backgroundColor: '#141115', border: '1px solid var(--line)', borderRadius: '8px', padding: '24px', minWidth: '0' }}>
           {activeTab === 'banner' && <BannerTab session={session} isEditor={isEditor} showMsg={showMsg} reload={reload} />}
           {activeTab === 'artists' && <ArtistsTab session={session} isEditor={isEditor} showMsg={showMsg} reload={reload} />}
           {activeTab === 'songs' && <SongsTab session={session} isEditor={isEditor} spLive={spLive} showMsg={showMsg} reload={reload} />}
