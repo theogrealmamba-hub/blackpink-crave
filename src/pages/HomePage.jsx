@@ -12,7 +12,10 @@ export default function HomePage() {
   const spLive = useSpotifyLiveData();
   const apLive = useAppleLiveData();
   const meLive = useMelonLiveData();
-  const mediaItems = ytLive?.mediaItems?.length ? ytLive.mediaItems : db.getMediaItems();
+  const hiddenMedia = new Set(db.getHiddenIds().media || []);
+  const customMedia = db.getMediaItems().filter(m => !hiddenMedia.has(m.id) && !hiddenMedia.has(m.youtubeId));
+  const liveMedia = (ytLive?.mediaItems || []).filter(m => !hiddenMedia.has(m.id) && !hiddenMedia.has(m.youtubeId));
+  const mediaItems = liveMedia.length ? liveMedia : customMedia;
   const charts = db.getCharts();
   const liveYoutubeViews = ytLive?.channels?.group?.totalViewCount
     ? `${(ytLive.channels.group.totalViewCount / 1e9).toFixed(2)} B`

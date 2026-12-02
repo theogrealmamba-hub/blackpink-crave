@@ -45,10 +45,8 @@ const OFFICIAL_CHANNELS = [
 ];
 
 const CROSS_CHANNEL_QUERIES = [
-  { q: 'BLACKPINK dance practice', artistId: 'group', artistName: 'BLACKPINK', forceCategory: 'Dance Practice', maxResults: 15 },
   { q: 'BLACKPINK live stage performance Coachella', artistId: 'group', artistName: 'BLACKPINK', forceCategory: 'Live Performance', maxResults: 15 },
   { q: 'BLACKPINK official interview', artistId: 'group', artistName: 'BLACKPINK', forceCategory: 'Interview', maxResults: 15 },
-  { q: 'BLACKPINK behind the scenes making film', artistId: 'group', artistName: 'BLACKPINK', forceCategory: 'Behind the Scenes', maxResults: 12 },
   { q: 'JISOO live performance stage', artistId: 'jisoo', artistName: 'JISOO', forceCategory: 'Live Performance', maxResults: 10 },
   { q: 'JISOO interview', artistId: 'jisoo', artistName: 'JISOO', forceCategory: 'Interview', maxResults: 10 },
   { q: 'JENNIE live performance stage Coachella', artistId: 'jennie', artistName: 'JENNIE', forceCategory: 'Live Performance', maxResults: 12 },
@@ -56,9 +54,26 @@ const CROSS_CHANNEL_QUERIES = [
   { q: 'ROSÉ live performance stage', artistId: 'rose', artistName: 'ROSÉ', forceCategory: 'Live Performance', maxResults: 12 },
   { q: 'ROSÉ interview', artistId: 'rose', artistName: 'ROSÉ', forceCategory: 'Interview', maxResults: 10 },
   { q: 'LISA live performance stage', artistId: 'lisa', artistName: 'LISA', forceCategory: 'Live Performance', maxResults: 12 },
-  { q: 'LISA dance practice choreography', artistId: 'lisa', artistName: 'LISA', forceCategory: 'Dance Practice', maxResults: 10 },
   { q: 'LISA interview', artistId: 'lisa', artistName: 'LISA', forceCategory: 'Interview', maxResults: 10 }
 ];
+
+const TRUSTED_CROSS_CHANNELS = new Set([
+  'BLACKPINK', 'JISOO', 'JENNIE', 'ROSÉ', 'LISA',
+  'LLOUD Official', 'JennieRubyJaneVEVO', 'LISAOfficialVEVO', 'BLACKPINK - Topic', 'AnymaVEVO',
+  'YG ENTERTAINMENT', 'THEBLACKLABEL', 'OA', 'BLISSOO', 'RCA Records', 'Columbia Records', 'Warner Records', 'Interscope Records',
+  'Coachella', 'SBSKPOP X INKIGAYO', 'MBCkpop', 'KBS Kpop', 'KBS WORLD TV', 'Mnet K-POP', 'M2', 'STUDIO CHOOM', 'Golden Disc', 'KOCOWA TV',
+  'Apple Music', 'Spotify', 'Vogue', 'Vanity Fair', 'Rolling Stone', 'Billboard', 'Genius', 'ELLE', 'Cosmopolitan',
+  'BuzzFeed Celeb', 'WIRED', 'Tasty', 'Page Six', 'MTV', 'LADbible Entertainment',
+  'The Tonight Show Starring Jimmy Fallon', 'Jimmy Kimmel Live', 'The Late Late Show with James Corden',
+  'Good Morning America', 'Jennifer Hudson Show', 'In Your Dreams With Owen Thiele', 'THE STANDARD knd (คำนี้ดี)', 'RÉCORD 레코드',
+  'officialpsy', 'Alex Warren', 'ELLA OFFICIAL'
+]);
+
+function isTrustedCrossVideo(channelTitle, title) {
+  if (!TRUSTED_CROSS_CHANNELS.has((channelTitle || '').trim())) return false;
+  if (/(dance\s*cover|cover\s*by|mirrored|tutorial|reaction|fanmade|fan\s*edit)/i.test(title || '')) return false;
+  return true;
+}
 
 let quotaUnitsUsed = 0;
 
@@ -333,6 +348,9 @@ async function main() {
     const viewCount = Number(v.statistics?.viewCount || 0);
     const likeCount = Number(v.statistics?.likeCount || 0);
     const channelTitle = v.snippet?.channelTitle || '';
+    if (!override.isPlaylistMv && !override.channelKey && !isTrustedCrossVideo(channelTitle, title)) {
+      continue;
+    }
     const inferred = inferArtist(title, override.artistId || 'group', override.artistName || 'BLACKPINK');
     const relatedArtists = Array.from(new Set([...(override.relatedArtists || []), ...inferred.relatedArtists]));
 

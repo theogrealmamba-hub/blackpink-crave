@@ -419,6 +419,7 @@ function SongsTab({ session, isEditor, spLive, showMsg, reload }) {
   const [title, setTitle] = useState('');
   const [artistId, setArtistId] = useState('group');
   const [filterArtist, setFilterArtist] = useState('group');
+  const [searchQuery, setSearchQuery] = useState('');
   const [spotifyInput, setSpotifyInput] = useState('');
 
   const customSongs = db.getCustomSongs();
@@ -449,7 +450,11 @@ function SongsTab({ session, isEditor, spLive, showMsg, reload }) {
     }
   };
 
-  const filteredCustomSongs = customSongs.filter(s => filterArtist === 'all' || s.artistId === filterArtist);
+  const q = searchQuery.trim().toLowerCase();
+  const filteredCustomSongs = customSongs.filter(s =>
+    (filterArtist === 'all' || s.artistId === filterArtist) &&
+    (!q || s.title.toLowerCase().includes(q) || (s.artistName || '').toLowerCase().includes(q))
+  );
 
   const liveSongs = [];
   const keysToLoad = filterArtist === 'all' ? ['group', 'jisoo', 'jennie', 'rose', 'lisa'] : [filterArtist];
@@ -457,7 +462,9 @@ function SongsTab({ session, isEditor, spLive, showMsg, reload }) {
     for (const s of (spLive?.spotifyDailyCharts?.[key]?.allSongs || [])) {
       const id = `${key}-${s.trackId}`;
       if (!hiddenIds.has(id) && !hiddenIds.has(s.trackId)) {
-        liveSongs.push({ id, artistId: key, artistName: artistNames[key], title: s.title, spotifyUrl: s.spotifyUrl });
+        if (!q || s.title.toLowerCase().includes(q) || (artistNames[key] || '').toLowerCase().includes(q)) {
+          liveSongs.push({ id, artistId: key, artistName: artistNames[key], title: s.title, spotifyUrl: s.spotifyUrl });
+        }
       }
     }
   }
@@ -537,9 +544,17 @@ function SongsTab({ session, isEditor, spLive, showMsg, reload }) {
         </div>
       )}
 
-      <h3 style={{ fontSize: '14px', color: '#c9bfc6', margin: '0 0 10px' }}>
-        {filterArtist === 'all' ? 'All Songs' : `${artistNames[filterArtist]} Songs`} ({liveSongs.length})
-      </h3>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '12px', flexWrap: 'wrap', marginBottom: '10px' }}>
+        <h3 style={{ fontSize: '14px', color: '#c9bfc6', margin: 0 }}>
+          {filterArtist === 'all' ? 'All Songs' : `${artistNames[filterArtist]} Songs`} ({liveSongs.length})
+        </h3>
+        <input
+          style={{ ...inputStyle, maxWidth: '260px', padding: '7px 12px', fontSize: '12px' }}
+          value={searchQuery}
+          onChange={e => setSearchQuery(e.target.value)}
+          placeholder="Search songs..."
+        />
+      </div>
       <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', maxHeight: '420px', overflowY: 'auto' }}>
         {liveSongs.map(s => (
           <div key={s.id} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '10px 14px', backgroundColor: '#161217', border: '1px solid #282128', borderRadius: '6px' }}>
@@ -564,6 +579,10 @@ function MediaTab({ session, isEditor, ytLive, showMsg, reload }) {
   const [category, setCategory] = useState('Music Video');
   const [youtubeInput, setYoutubeInput] = useState('');
   const [duration, setDuration] = useState('3:00');
+  const [searchQuery, setSearchQuery] = useState('');
+  const [filterArtist, setFilterArtist] = useState('all');
+  const [filterCategory, setFilterCategory] = useState('all');
+  const [visibleLimit, setVisibleLimit] = useState(40);
 
   const hiddenIds = new Set(db.getHiddenIds().media || []);
   const customMedia = db.getMediaItems().filter(m => !hiddenIds.has(m.id));
@@ -596,7 +615,49 @@ function MediaTab({ session, isEditor, ytLive, showMsg, reload }) {
     }
   };
 
-  const liveSample = (ytLive?.mediaItems || []).filter(m => !hiddenIds.has(m.id) && !hiddenIds.has(m.youtubeId)).slice(0, 12);
+  const liveMedia = (ytLive?.mediaItems || []).filter(m => !hiddenIds.has(m.id) && !hiddenIds.has(m.youtubeId));
+  const customByKey = new Map();
+  for (const cm of customMedia) {
+    customByKey.set(cm.id, cm);
+    if (cm.youtubeId) customByKey.set(cm.youtubeId, cm);
+  }
+  const seenKeys = new Set();
+  const mergedMedia = [];
+  for (const cm of customMedia) {
+    const k = cm.youtubeId || cm.id;
+    if (!seenKeys.has(k)) {
+      seenKeys.add(k);
+      mergedMedia.push(cm);
+    }
+  }
+  for (const lm of liveMedia) {
+    const k = lm.youtubeId || lm.id;
+    if (!seenKeys.has(k) && !customByKey.has(lm.id) && !customByKey.has(lm.youtubeId)) {
+      seenKeys.add(k);
+      mergedMedia.push(lm);
+    }
+  }
+
+  const q = searchQuery.trim().toLowerCase();
+  const filteredMedia = mergedMedia.filter(m => {
+    if (filterArtist !== 'all') {
+      const matchesArtist = m.artistId === filterArtist || (Array.isArray(m.relatedArtists) && m.relatedArtists.includes(filterArtist));
+      if (!matchesArtist) return false;
+    }
+    if (filterCategory !== 'all' && !(m.category || '').toLowerCase().includes(filterCategory.toLowerCase())) {
+      return false;
+    }
+    if (q && !(
+      (m.title || '').toLowerCase().includes(q) ||
+      (m.sourceChannel || '').toLowerCase().includes(q) ||
+      (m.artistName || '').toLowerCase().includes(q)
+    )) {
+      return false;
+    }
+    return true;
+  });
+
+  const shownMedia = filteredMedia.slice(0, visibleLimit);
 
   return (
     <div>
@@ -642,22 +703,63 @@ function MediaTab({ session, isEditor, ytLive, showMsg, reload }) {
         </form>
       )}
 
-      <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-        {[...customMedia, ...liveSample].slice(0, 18).map(m => (
+      <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', alignItems: 'center', marginBottom: '14px' }}>
+        <input
+          style={{ ...inputStyle, flex: '1 1 220px', padding: '8px 12px', fontSize: '12px' }}
+          value={searchQuery}
+          onChange={e => { setSearchQuery(e.target.value); setVisibleLimit(40); }}
+          placeholder="Search all videos by title or channel..."
+        />
+        <select style={{ ...inputStyle, width: 'auto', padding: '8px 12px', fontSize: '12px' }} value={filterArtist} onChange={e => { setFilterArtist(e.target.value); setVisibleLimit(40); }}>
+          <option value="all">All Artists</option>
+          <option value="group">BLACKPINK</option>
+          <option value="jisoo">JISOO</option>
+          <option value="jennie">JENNIE</option>
+          <option value="rose">ROSÉ</option>
+          <option value="lisa">LISA</option>
+        </select>
+        <select style={{ ...inputStyle, width: 'auto', padding: '8px 12px', fontSize: '12px' }} value={filterCategory} onChange={e => { setFilterCategory(e.target.value); setVisibleLimit(40); }}>
+          <option value="all">All Categories</option>
+          <option value="Music Video">Music Video</option>
+          <option value="Dance Practice">Dance Practice</option>
+          <option value="Live Performance">Live Performance</option>
+          <option value="Behind the Scenes">Behind the Scenes</option>
+          <option value="Interview">Interview</option>
+        </select>
+        <span style={{ fontSize: '11px', color: '#a79ca3' }}>
+          {filteredMedia.length} videos
+        </span>
+      </div>
+
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', maxHeight: '480px', overflowY: 'auto' }}>
+        {shownMedia.map(m => (
           <div key={m.id} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '10px 14px', backgroundColor: '#161217', border: '1px solid #282128', borderRadius: '6px', gap: '12px', flexWrap: 'wrap' }}>
-            <div>
+            <div style={{ minWidth: 0, flex: '1 1 260px' }}>
               <strong style={{ color: '#ffffff', fontSize: '13px' }}>{m.title}</strong>
               <span style={{ color: 'var(--pink)', fontSize: '11px', marginLeft: '10px' }}>{m.category}</span>
+              {m.sourceChannel && (
+                <span style={{ color: '#8f838b', fontSize: '11px', marginLeft: '8px' }}>· {m.sourceChannel}</span>
+              )}
             </div>
             {isEditor && (
               <div style={{ display: 'flex', gap: '8px' }}>
                 <button type="button" onClick={() => { setEditId(m.id); setTitle(m.title); setArtistId(m.artistId || 'group'); setCategory(m.category); setYoutubeInput(m.youtubeId || m.youtubeEmbedId || ''); setDuration(m.duration || '3:00'); }} style={{ fontSize: '11px', color: '#ffffff', border: '1px solid #3a2e38', padding: '4px 10px', borderRadius: '4px' }}>Edit</button>
-                <button type="button" onClick={() => { db.deleteMediaItem(m.id, session); reload(); showMsg('Video removed.'); }} style={{ fontSize: '11px', color: '#f87171', border: '1px solid #592626', padding: '4px 10px', borderRadius: '4px' }}>Delete</button>
+                <button type="button" onClick={() => { db.deleteMediaItem(m.youtubeId || m.id, session); if (m.youtubeId && m.id !== m.youtubeId) db.deleteMediaItem(m.id, session); reload(); showMsg('Video removed.'); }} style={{ fontSize: '11px', color: '#f87171', border: '1px solid #592626', padding: '4px 10px', borderRadius: '4px' }}>Delete</button>
               </div>
             )}
           </div>
         ))}
       </div>
+      {filteredMedia.length > visibleLimit && (
+        <button
+          type="button"
+          onClick={() => setVisibleLimit(v => v + 60)}
+          className="button button-outline"
+          style={{ marginTop: '12px', fontSize: '11px', padding: '7px 14px' }}
+        >
+          Show More ({filteredMedia.length - visibleLimit} remaining)
+        </button>
+      )}
     </div>
   );
 }
@@ -670,10 +772,17 @@ function ArchiveTab({ session, isEditor, arLive, showMsg, reload }) {
   const [imageUrl, setImageUrl] = useState('');
   const [excerpt, setExcerpt] = useState('');
   const [sourceUrl, setSourceUrl] = useState('');
+  const [searchQuery, setSearchQuery] = useState('');
+  const [visibleLimit, setVisibleLimit] = useState(40);
 
   const hiddenIds = new Set(db.getHiddenIds().archive || []);
   const customArchive = db.getCustomArchive().filter(i => !hiddenIds.has(i.id));
-  const liveArchive = (arLive?.items || []).filter(i => !hiddenIds.has(i.id)).slice(0, 12);
+  const customIds = new Set(customArchive.map(i => i.id));
+  const liveArchive = (arLive?.items || []).filter(i => !hiddenIds.has(i.id) && !customIds.has(i.id));
+  const q = searchQuery.trim().toLowerCase();
+  const allArchive = [...customArchive, ...liveArchive].filter(item =>
+    !q || (item.title || '').toLowerCase().includes(q) || (item.artistTag || '').toLowerCase().includes(q)
+  );
 
   const handleSave = (e) => {
     e.preventDefault();
@@ -740,8 +849,18 @@ function ArchiveTab({ session, isEditor, arLive, showMsg, reload }) {
         </form>
       )}
 
-      <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-        {[...customArchive, ...liveArchive].slice(0, 15).map(item => (
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '12px', flexWrap: 'wrap', marginBottom: '12px' }}>
+        <span style={{ fontSize: '12px', color: '#c9bfc6' }}>{allArchive.length} archive entries</span>
+        <input
+          style={{ ...inputStyle, maxWidth: '260px', padding: '7px 12px', fontSize: '12px' }}
+          value={searchQuery}
+          onChange={e => { setSearchQuery(e.target.value); setVisibleLimit(40); }}
+          placeholder="Search archive entries..."
+        />
+      </div>
+
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', maxHeight: '460px', overflowY: 'auto' }}>
+        {allArchive.slice(0, visibleLimit).map(item => (
           <div key={item.id} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '10px 14px', backgroundColor: '#161217', border: '1px solid #282128', borderRadius: '6px', gap: '12px', flexWrap: 'wrap' }}>
             <div>
               <strong style={{ color: '#ffffff', fontSize: '13px' }}>{item.title}</strong>

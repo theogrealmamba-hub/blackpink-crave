@@ -16,13 +16,29 @@ export default function MediaArchivePage() {
   const ytLive = useYoutubeLiveData();
   const mediaItems = useMemo(() => {
     const hiddenMedia = new Set(db.getHiddenIds().media || []);
-    const customMedia = (db.getMediaItems() || []).filter(m => !hiddenMedia.has(m.id));
+    const customMedia = (db.getMediaItems() || []).filter(m => !hiddenMedia.has(m.id) && !hiddenMedia.has(m.youtubeId));
     const liveMedia = (ytLive?.mediaItems || []).filter(m => !hiddenMedia.has(m.id) && !hiddenMedia.has(m.youtubeId));
     if (liveMedia.length === 0) return customMedia;
 
-    const liveIds = new Set(liveMedia.map(m => m.youtubeId));
-    const extras = customMedia.filter(m => !liveIds.has(m.youtubeId || m.youtubeEmbedId));
-    return [...extras, ...liveMedia];
+    const customByYoutubeId = new Map();
+    for (const cm of customMedia) {
+      if (cm.youtubeId) customByYoutubeId.set(cm.youtubeId, cm);
+      if (cm.youtubeEmbedId) customByYoutubeId.set(cm.youtubeEmbedId, cm);
+    }
+
+    const seenYoutubeIds = new Set();
+    const merged = [];
+    for (const lm of liveMedia) {
+      const override = customByYoutubeId.get(lm.youtubeId) || customMedia.find(c => c.id === lm.id);
+      const item = override ? { ...lm, ...override } : lm;
+      const ytKey = item.youtubeId || item.id;
+      if (!seenYoutubeIds.has(ytKey)) {
+        seenYoutubeIds.add(ytKey);
+        merged.push(item);
+      }
+    }
+    const extras = customMedia.filter(cm => !seenYoutubeIds.has(cm.youtubeId || cm.youtubeEmbedId || cm.id));
+    return [...extras, ...merged];
   }, [ytLive]);
 
   useEffect(() => {
