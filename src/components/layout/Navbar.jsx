@@ -17,6 +17,8 @@ export default function Navbar({ onOpenSearch }) {
         <NavLink to="/music" className={({ isActive }) => (isActive ? 'active' : '')} onClick={() => setMobileOpen(false)}>Music</NavLink>
         <NavLink to="/media" className={({ isActive }) => (isActive ? 'active' : '')} onClick={() => setMobileOpen(false)}>Media</NavLink>
         <NavLink to="/charts" className={({ isActive }) => (isActive ? 'active' : '')} onClick={() => setMobileOpen(false)}>Charts</NavLink>
+        <NavLink to="/records" className={({ isActive }) => (isActive ? 'active' : '')} onClick={() => setMobileOpen(false)}>Records</NavLink>
+        <NavLink to="/magazines" className={({ isActive }) => (isActive ? 'active' : '')} onClick={() => setMobileOpen(false)}>Magazines &amp; Brands</NavLink>
         <NavLink to="/tour" className={({ isActive }) => (isActive ? 'active' : '')} onClick={() => setMobileOpen(false)}>Tour Map</NavLink>
         <NavLink to="/projects" className={({ isActive }) => (isActive ? 'active' : '')} onClick={() => setMobileOpen(false)}>Projects</NavLink>
         <NavLink to="/about" className={({ isActive }) => (isActive ? 'active' : '')} onClick={() => setMobileOpen(false)}>About</NavLink>

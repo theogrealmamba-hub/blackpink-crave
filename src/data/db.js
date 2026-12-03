@@ -153,7 +153,9 @@ class CraveDatabase {
       customSongs: [],
       customArchive: [],
       customTourStops: [],
-      hiddenIds: { songs: [], media: [], archive: [], tour: [] },
+      customRecords: [],
+      customMagazines: [],
+      hiddenIds: { songs: [], media: [], archive: [], tour: [], records: [], magazines: [] },
       projectsComingSoon: true
     };
   }
@@ -513,7 +515,71 @@ class CraveDatabase {
   }
 
   getHiddenIds() {
-    return this.data.hiddenIds || { songs: [], media: [], archive: [], tour: [] };
+    return this.data.hiddenIds || { songs: [], media: [], archive: [], tour: [], records: [], magazines: [] };
+  }
+
+  getCustomRecords() {
+    return this.data.customRecords || [];
+  }
+
+  saveRecord(record, user) {
+    this.assertPermission(user, 'editor');
+    const list = this.data.customRecords || [];
+    const idx = list.findIndex(r => r.id === record.id);
+    let updated;
+    if (idx >= 0) {
+      updated = [...list];
+      updated[idx] = { ...record, updatedAt: new Date().toISOString() };
+      this.recordAudit(user, 'UPDATE', 'records', record.id, { title: record.title });
+    } else {
+      const newRec = { ...record, id: record.id || `rec-${Date.now()}` };
+      updated = [newRec, ...list];
+      this.recordAudit(user, 'CREATE', 'records', newRec.id, { title: newRec.title });
+    }
+    this.persist({ ...this.data, customRecords: updated });
+    return true;
+  }
+
+  deleteRecord(id, user) {
+    this.assertPermission(user, 'editor');
+    const updated = (this.data.customRecords || []).filter(r => r.id !== id);
+    const hidden = this.getHiddenIds();
+    const nextHidden = Array.from(new Set([...(hidden.records || []), id]));
+    this.recordAudit(user, 'DELETE', 'records', id, null);
+    this.persist({ ...this.data, customRecords: updated, hiddenIds: { ...hidden, records: nextHidden } });
+    return true;
+  }
+
+  getCustomMagazines() {
+    return this.data.customMagazines || [];
+  }
+
+  saveMagazineItem(item, user) {
+    this.assertPermission(user, 'editor');
+    const list = this.data.customMagazines || [];
+    const idx = list.findIndex(m => m.id === item.id);
+    let updated;
+    if (idx >= 0) {
+      updated = [...list];
+      updated[idx] = { ...item, updatedAt: new Date().toISOString() };
+      this.recordAudit(user, 'UPDATE', 'magazines', item.id, { title: item.title });
+    } else {
+      const newItem = { ...item, id: item.id || `mag-${Date.now()}` };
+      updated = [newItem, ...list];
+      this.recordAudit(user, 'CREATE', 'magazines', newItem.id, { title: newItem.title });
+    }
+    this.persist({ ...this.data, customMagazines: updated });
+    return true;
+  }
+
+  deleteMagazineItem(id, user) {
+    this.assertPermission(user, 'editor');
+    const updated = (this.data.customMagazines || []).filter(m => m.id !== id);
+    const hidden = this.getHiddenIds();
+    const nextHidden = Array.from(new Set([...(hidden.magazines || []), id]));
+    this.recordAudit(user, 'DELETE', 'magazines', id, null);
+    this.persist({ ...this.data, customMagazines: updated, hiddenIds: { ...hidden, magazines: nextHidden } });
+    return true;
   }
 
   getQueries() {

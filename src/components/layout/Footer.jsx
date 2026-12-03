@@ -21,6 +21,8 @@ export default function Footer() {
           <Link to="/music">Music</Link>
           <Link to="/media">Media</Link>
           <Link to="/charts">Charts</Link>
+          <Link to="/records">Records</Link>
+          <Link to="/magazines">Magazines &amp; Brands</Link>
           <Link to="/tour">Tour Map</Link>
           <Link to="/projects">Projects</Link>
           <Link to="/about">About</Link>

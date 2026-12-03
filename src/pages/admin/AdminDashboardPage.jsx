@@ -3,7 +3,8 @@ import { useNavigate, Link } from 'react-router-dom';
 import { AuthService } from '../../data/auth.js';
 import { db } from '../../data/db.js';
 import { TOUR_MAP_STOPS } from '../../data/tourMapData.js';
-import { useYoutubeLiveData, useSpotifyLiveData, useArchiveLiveData } from '../../data/liveData.js';
+import { VERIFIED_RECORDS } from '../../data/recordsData.js';
+import { useYoutubeLiveData, useSpotifyLiveData, useArchiveLiveData, useMagazinesLiveData } from '../../data/liveData.js';
 
 const inputStyle = {
   width: '100%',
@@ -49,6 +50,7 @@ export default function AdminDashboardPage() {
   const ytLive = useYoutubeLiveData();
   const spLive = useSpotifyLiveData();
   const arLive = useArchiveLiveData();
+  const magLive = useMagazinesLiveData();
 
   const loadMetrics = async (s) => {
     try {
@@ -101,6 +103,8 @@ export default function AdminDashboardPage() {
     { id: 'songs', label: 'Music & Songs' },
     { id: 'media', label: 'Media Videos' },
     { id: 'archive', label: 'Photo & Era Archive' },
+    { id: 'magazines', label: 'Magazines & Brands' },
+    { id: 'records', label: 'Records & Awards' },
     { id: 'tour', label: 'Tour Map Cities' },
     { id: 'charts', label: 'Charts & Stats' },
     { id: 'projects', label: 'Fan Projects' },
@@ -246,6 +250,8 @@ export default function AdminDashboardPage() {
           {activeTab === 'songs' && <SongsTab session={session} isEditor={isEditor} spLive={spLive} showMsg={showMsg} reload={reload} />}
           {activeTab === 'media' && <MediaTab session={session} isEditor={isEditor} ytLive={ytLive} showMsg={showMsg} reload={reload} />}
           {activeTab === 'archive' && <ArchiveTab session={session} isEditor={isEditor} arLive={arLive} showMsg={showMsg} reload={reload} />}
+          {activeTab === 'magazines' && <MagazinesTab session={session} isEditor={isEditor} magLive={magLive} showMsg={showMsg} reload={reload} />}
+          {activeTab === 'records' && <RecordsTab session={session} isEditor={isEditor} showMsg={showMsg} reload={reload} />}
           {activeTab === 'tour' && <TourTab session={session} isEditor={isEditor} showMsg={showMsg} reload={reload} />}
           {activeTab === 'charts' && <ChartsTab session={session} isEditor={isEditor} showMsg={showMsg} reload={reload} />}
           {activeTab === 'projects' && <ProjectsTab session={session} isEditor={isEditor} showMsg={showMsg} reload={reload} />}
@@ -1167,6 +1173,255 @@ function BackupTab({ session, isOwner, showMsg, reload }) {
           </div>
         ))}
       </div>
+    </div>
+  );
+}
+
+function RecordsTab({ session, isEditor, showMsg, reload }) {
+  const [editId, setEditId] = useState(null);
+  const [artistId, setArtistId] = useState('group');
+  const [category, setCategory] = useState('Billboard & UK');
+  const [year, setYear] = useState('2026');
+  const [metric, setMetric] = useState('');
+  const [title, setTitle] = useState('');
+  const [detail, setDetail] = useState('');
+  const [searchQuery, setSearchQuery] = useState('');
+
+  const artistNames = { group: 'BLACKPINK', jisoo: 'JISOO', jennie: 'JENNIE', rose: 'ROSÉ', lisa: 'LISA' };
+  const hidden = new Set(db.getHiddenIds().records || []);
+  const custom = db.getCustomRecords().filter(r => !hidden.has(r.id));
+  const customById = new Map(custom.map(c => [c.id, c]));
+  const base = VERIFIED_RECORDS.filter(r => !hidden.has(r.id)).map(r => customById.get(r.id) || r);
+  const extras = custom.filter(c => !VERIFIED_RECORDS.some(r => r.id === c.id));
+  const q = searchQuery.trim().toLowerCase();
+  const allRecords = [...extras, ...base].filter(r =>
+    !q || (r.title || '').toLowerCase().includes(q) || (r.artistName || '').toLowerCase().includes(q) || (r.metric || '').toLowerCase().includes(q)
+  );
+
+  const handleSave = (e) => {
+    e.preventDefault();
+    try {
+      db.saveRecord({
+        id: editId,
+        artistId,
+        artistName: artistNames[artistId] || 'BLACKPINK',
+        category,
+        year,
+        metric,
+        title,
+        detail
+      }, session);
+      setEditId(null); setMetric(''); setTitle(''); setDetail('');
+      reload();
+      showMsg('Record saved & synced!');
+    } catch (err) {
+      showMsg(err.message, true);
+    }
+  };
+
+  return (
+    <div>
+      <h2 style={{ fontFamily: 'var(--serif)', fontSize: '24px', color: '#ffffff', margin: '0 0 16px' }}>Records &amp; Awards Manager</h2>
+      {isEditor && (
+        <form onSubmit={handleSave} style={{ backgroundColor: '#1a151b', border: '1px solid #30262e', padding: '18px', borderRadius: '6px', marginBottom: '24px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '12px' }}>
+          <div>
+            <label style={labelStyle}>Artist</label>
+            <select style={inputStyle} value={artistId} onChange={e => setArtistId(e.target.value)}>
+              <option value="group">BLACKPINK</option>
+              <option value="jisoo">JISOO</option>
+              <option value="jennie">JENNIE</option>
+              <option value="rose">ROSÉ</option>
+              <option value="lisa">LISA</option>
+            </select>
+          </div>
+          <div>
+            <label style={labelStyle}>Category</label>
+            <select style={inputStyle} value={category} onChange={e => setCategory(e.target.value)}>
+              <option value="Billboard & UK">Billboard &amp; UK</option>
+              <option value="Awards & Trophies">Awards &amp; Trophies</option>
+              <option value="Apple Music & iTunes">Apple Music &amp; iTunes</option>
+              <option value="YouTube & Guinness">YouTube &amp; Guinness</option>
+              <option value="Spotify & Streaming">Spotify &amp; Streaming</option>
+              <option value="Historic Firsts">Historic Firsts</option>
+            </select>
+          </div>
+          <div>
+            <label style={labelStyle}>Year</label>
+            <input style={inputStyle} value={year} onChange={e => setYear(e.target.value)} required />
+          </div>
+          <div>
+            <label style={labelStyle}>Metric / Peak</label>
+            <input style={inputStyle} value={metric} onChange={e => setMetric(e.target.value)} placeholder="#1 Billboard 200" required />
+          </div>
+          <div style={{ gridColumn: '1 / -1' }}>
+            <label style={labelStyle}>Headline Title</label>
+            <input style={inputStyle} value={title} onChange={e => setTitle(e.target.value)} required />
+          </div>
+          <div style={{ gridColumn: '1 / -1' }}>
+            <label style={labelStyle}>Description</label>
+            <input style={inputStyle} value={detail} onChange={e => setDetail(e.target.value)} required />
+          </div>
+          <div style={{ display: 'flex', gap: '8px' }}>
+            <button type="submit" className="button button-pink">{editId ? 'Update Record' : '+ Add Record'}</button>
+            {editId && <button type="button" className="button button-outline" onClick={() => { setEditId(null); setMetric(''); setTitle(''); setDetail(''); }}>Cancel</button>}
+          </div>
+        </form>
+      )}
+
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '12px', flexWrap: 'wrap', marginBottom: '12px' }}>
+        <span style={{ fontSize: '12px', color: '#c9bfc6' }}>{allRecords.length} records</span>
+        <input style={{ ...inputStyle, maxWidth: '260px', padding: '7px 12px', fontSize: '12px' }} value={searchQuery} onChange={e => setSearchQuery(e.target.value)} placeholder="Search records..." />
+      </div>
+
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', maxHeight: '460px', overflowY: 'auto' }}>
+        {allRecords.map(rec => (
+          <div key={rec.id} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '10px 14px', backgroundColor: '#161217', border: '1px solid #282128', borderRadius: '6px', gap: '12px', flexWrap: 'wrap' }}>
+            <div>
+              <strong style={{ color: '#ffffff', fontSize: '13px' }}>{rec.title}</strong>
+              <span style={{ color: 'var(--pink)', fontSize: '11px', marginLeft: '10px' }}>{rec.artistName} · {rec.metric}</span>
+            </div>
+            {isEditor && (
+              <div style={{ display: 'flex', gap: '8px' }}>
+                <button type="button" onClick={() => { setEditId(rec.id); setArtistId(rec.artistId); setCategory(rec.category); setYear(rec.year); setMetric(rec.metric); setTitle(rec.title); setDetail(rec.detail); }} style={{ fontSize: '11px', color: '#ffffff', border: '1px solid #3a2e38', padding: '4px 10px', borderRadius: '4px' }}>Edit</button>
+                <button type="button" onClick={() => { db.deleteRecord(rec.id, session); reload(); showMsg('Record removed.'); }} style={{ fontSize: '11px', color: '#f87171', border: '1px solid #592626', padding: '4px 10px', borderRadius: '4px' }}>Delete</button>
+              </div>
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function MagazinesTab({ session, isEditor, magLive, showMsg, reload }) {
+  const [editId, setEditId] = useState(null);
+  const [type, setType] = useState('Magazine');
+  const [artistTag, setArtistTag] = useState('BLACKPINK');
+  const [publication, setPublication] = useState('Vogue');
+  const [title, setTitle] = useState('');
+  const [date, setDate] = useState(new Date().toISOString().slice(0, 10));
+  const [imageUrl, setImageUrl] = useState('');
+  const [sourceUrl, setSourceUrl] = useState('');
+  const [searchQuery, setSearchQuery] = useState('');
+  const [filterType, setFilterType] = useState('ALL');
+  const [visibleLimit, setVisibleLimit] = useState(40);
+
+  const hidden = new Set(db.getHiddenIds().magazines || []);
+  const custom = db.getCustomMagazines().filter(m => !hidden.has(m.id));
+  const customById = new Map(custom.map(c => [c.id, c]));
+  const live = (magLive?.items || []).filter(m => !hidden.has(m.id)).map(m => customById.get(m.id) || m);
+  const extras = custom.filter(c => !(magLive?.items || []).some(m => m.id === c.id));
+  const q = searchQuery.trim().toLowerCase();
+  const allItems = [...extras, ...live].filter(item =>
+    (filterType === 'ALL' || (item.type || 'Magazine') === filterType) &&
+    (!q || (item.title || '').toLowerCase().includes(q) || (item.publication || '').toLowerCase().includes(q) || (item.artistTag || '').toLowerCase().includes(q))
+  );
+
+  const handleSave = (e) => {
+    e.preventDefault();
+    try {
+      db.saveMagazineItem({
+        id: editId,
+        type,
+        artistTag,
+        publication,
+        title,
+        date,
+        year: date.slice(0, 4),
+        imageUrl,
+        sourceUrl: sourceUrl || '#',
+        sourceLabel: 'Editorial'
+      }, session);
+      setEditId(null); setTitle(''); setImageUrl(''); setSourceUrl('');
+      reload();
+      showMsg('Magazine / Brand item saved!');
+    } catch (err) {
+      showMsg(err.message, true);
+    }
+  };
+
+  return (
+    <div>
+      <h2 style={{ fontFamily: 'var(--serif)', fontSize: '24px', color: '#ffffff', margin: '0 0 16px' }}>Magazines &amp; Endorsements Manager</h2>
+      {isEditor && (
+        <form onSubmit={handleSave} style={{ backgroundColor: '#1a151b', border: '1px solid #30262e', padding: '18px', borderRadius: '6px', marginBottom: '24px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', gap: '12px' }}>
+          <div>
+            <label style={labelStyle}>Type</label>
+            <select style={inputStyle} value={type} onChange={e => setType(e.target.value)}>
+              <option value="Magazine">Magazine Cover</option>
+              <option value="Endorsement">Endorsement / Brand</option>
+            </select>
+          </div>
+          <div>
+            <label style={labelStyle}>Member / Group</label>
+            <select style={inputStyle} value={artistTag} onChange={e => setArtistTag(e.target.value)}>
+              <option value="BLACKPINK">BLACKPINK</option>
+              <option value="JISOO">JISOO</option>
+              <option value="JENNIE">JENNIE</option>
+              <option value="ROSÉ">ROSÉ</option>
+              <option value="LISA">LISA</option>
+            </select>
+          </div>
+          <div>
+            <label style={labelStyle}>Publication / Brand</label>
+            <input style={inputStyle} value={publication} onChange={e => setPublication(e.target.value)} placeholder="Vogue, Chanel, Dior..." required />
+          </div>
+          <div>
+            <label style={labelStyle}>Date (YYYY-MM-DD)</label>
+            <input style={inputStyle} value={date} onChange={e => setDate(e.target.value)} required />
+          </div>
+          <div style={{ gridColumn: '1 / -1' }}>
+            <label style={labelStyle}>Title</label>
+            <input style={inputStyle} value={title} onChange={e => setTitle(e.target.value)} required />
+          </div>
+          <div>
+            <label style={labelStyle}>Cover Image URL</label>
+            <input style={inputStyle} value={imageUrl} onChange={e => setImageUrl(e.target.value)} placeholder="https://..." required />
+          </div>
+          <div>
+            <label style={labelStyle}>Source Link URL</label>
+            <input style={inputStyle} value={sourceUrl} onChange={e => setSourceUrl(e.target.value)} placeholder="https://..." />
+          </div>
+          <div style={{ display: 'flex', gap: '8px', alignItems: 'end' }}>
+            <button type="submit" className="button button-pink">{editId ? 'Update Item' : '+ Add Cover / Campaign'}</button>
+            {editId && <button type="button" className="button button-outline" onClick={() => { setEditId(null); setTitle(''); setImageUrl(''); setSourceUrl(''); }}>Cancel</button>}
+          </div>
+        </form>
+      )}
+
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '12px', flexWrap: 'wrap', marginBottom: '12px' }}>
+        <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
+          <select style={{ ...inputStyle, width: 'auto', padding: '7px 12px', fontSize: '12px' }} value={filterType} onChange={e => { setFilterType(e.target.value); setVisibleLimit(40); }}>
+            <option value="ALL">All Types</option>
+            <option value="Magazine">Magazine Covers</option>
+            <option value="Endorsement">Endorsements &amp; Brands</option>
+          </select>
+          <span style={{ fontSize: '12px', color: '#c9bfc6' }}>{allItems.length} items</span>
+        </div>
+        <input style={{ ...inputStyle, maxWidth: '260px', padding: '7px 12px', fontSize: '12px' }} value={searchQuery} onChange={e => { setSearchQuery(e.target.value); setVisibleLimit(40); }} placeholder="Search covers or brands..." />
+      </div>
+
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '8px', maxHeight: '460px', overflowY: 'auto' }}>
+        {allItems.slice(0, visibleLimit).map(item => (
+          <div key={item.id} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '10px 14px', backgroundColor: '#161217', border: '1px solid #282128', borderRadius: '6px', gap: '12px', flexWrap: 'wrap' }}>
+            <div style={{ minWidth: 0, flex: '1 1 260px' }}>
+              <strong style={{ color: '#ffffff', fontSize: '13px' }}>{item.title}</strong>
+              <span style={{ color: 'var(--pink)', fontSize: '11px', marginLeft: '10px' }}>{item.artistTag} · {item.publication}</span>
+            </div>
+            {isEditor && (
+              <div style={{ display: 'flex', gap: '8px' }}>
+                <button type="button" onClick={() => { setEditId(item.id); setType(item.type || 'Magazine'); setArtistTag(item.artistTag || 'BLACKPINK'); setPublication(item.publication || 'Editorial'); setTitle(item.title); setDate(item.date || '2026-01-01'); setImageUrl(item.imageUrl || ''); setSourceUrl(item.sourceUrl || ''); }} style={{ fontSize: '11px', color: '#ffffff', border: '1px solid #3a2e38', padding: '4px 10px', borderRadius: '4px' }}>Edit</button>
+                <button type="button" onClick={() => { db.deleteMagazineItem(item.id, session); reload(); showMsg('Item removed.'); }} style={{ fontSize: '11px', color: '#f87171', border: '1px solid #592626', padding: '4px 10px', borderRadius: '4px' }}>Delete</button>
+              </div>
+            )}
+          </div>
+        ))}
+      </div>
+      {allItems.length > visibleLimit && (
+        <button type="button" onClick={() => setVisibleLimit(v => v + 60)} className="button button-outline" style={{ marginTop: '12px', fontSize: '11px', padding: '7px 14px' }}>
+          Show More ({allItems.length - visibleLimit} remaining)
+        </button>
+      )}
     </div>
   );
 }

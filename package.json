@@ -13,7 +13,8 @@
     "sync:kworb": "node scripts/sync-kworb.mjs",
     "sync:apple-melon": "node scripts/sync-apple-melon.mjs",
     "sync:archive": "node scripts/sync-archive.mjs",
-    "sync:all": "node scripts/sync-youtube.mjs && node scripts/sync-kworb.mjs && node scripts/sync-apple-melon.mjs && node scripts/sync-archive.mjs"
+    "sync:magazines": "node scripts/sync-magazines.mjs",
+    "sync:all": "node scripts/sync-youtube.mjs && node scripts/sync-kworb.mjs && node scripts/sync-apple-melon.mjs && node scripts/sync-archive.mjs && node scripts/sync-magazines.mjs"
   },
   "dependencies": {
     "chart.js": "^4.5.1",
