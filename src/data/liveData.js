@@ -15,6 +15,9 @@ let pendingMePromise = null;
 let cachedArchiveLive = null;
 let pendingArPromise = null;
 
+let cachedMagazinesLive = null;
+let pendingMagPromise = null;
+
 export const OFFICIAL_SPOTIFY_PLAYLISTS = [
   { key: 'group', name: 'BLACKPINK', subtitle: 'This Is BLACKPINK', playlistId: '37i9dQZF1DX8kP0ioXjxIA', image: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c3/ee/be/c3eebebf-5dd1-b96c-b586-32df3ae454a3/8809519881153.jpg/600x600bb.jpg' },
   { key: 'jisoo', name: 'JISOO', subtitle: 'JISOO Official Playlist', playlistId: '4klBnQcZlJ0vzDuGdbbQ5K', image: 'https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/5e/4a/1c5e4a1b-96bf-9df9-d468-aeccc45e2e3e/093624833550.jpg/600x600bb.jpg' },
@@ -129,6 +132,26 @@ export function useArchiveLiveData() {
           .catch(() => null);
       }
       pendingArPromise.then(res => {
+        if (active && res) setData(res);
+      });
+    }
+    return () => { active = false; };
+  }, []);
+  return data;
+}
+
+export function useMagazinesLiveData() {
+  const [data, setData] = useState(cachedMagazinesLive);
+  useEffect(() => {
+    let active = true;
+    if (!cachedMagazinesLive) {
+      if (!pendingMagPromise) {
+        pendingMagPromise = fetch('/data/magazines-live.json')
+          .then(res => (res.ok ? res.json() : null))
+          .then(d => { cachedMagazinesLive = d; return d; })
+          .catch(() => null);
+      }
+      pendingMagPromise.then(res => {
         if (active && res) setData(res);
       });
     }

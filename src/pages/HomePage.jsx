@@ -15,7 +15,9 @@ export default function HomePage() {
   const hiddenMedia = new Set(db.getHiddenIds().media || []);
   const customMedia = db.getMediaItems().filter(m => !hiddenMedia.has(m.id) && !hiddenMedia.has(m.youtubeId));
   const liveMedia = (ytLive?.mediaItems || []).filter(m => !hiddenMedia.has(m.id) && !hiddenMedia.has(m.youtubeId));
-  const mediaItems = liveMedia.length ? liveMedia : customMedia;
+  const liveIds = new Set(liveMedia.map(m => m.youtubeId || m.id));
+  const extraCustom = customMedia.filter(m => !liveIds.has(m.youtubeId || m.youtubeEmbedId || m.id));
+  const mediaItems = liveMedia.length ? [...extraCustom, ...liveMedia] : customMedia;
   const charts = db.getCharts();
   const liveYoutubeViews = ytLive?.channels?.group?.totalViewCount
     ? `${(ytLive.channels.group.totalViewCount / 1e9).toFixed(2)} B`
@@ -29,9 +31,23 @@ export default function HomePage() {
     ? `${meLive.melonDailyCharts.group.dailySongs[0].rank} ${meLive.melonDailyCharts.group.dailySongs[0].title}`
     : 'Melon Top 100';
 
-  const filteredMedia = mediaFilter === 'all'
-    ? mediaItems.filter(m => m.category === 'Music Video').slice(0, 6)
-    : mediaItems.filter(m => m.category.toLowerCase().includes(mediaFilter.toLowerCase())).slice(0, 6);
+  const filteredMedia = (() => {
+    if (mediaFilter !== 'all') {
+      return mediaItems
+        .filter(m => m.category.toLowerCase().includes(mediaFilter.toLowerCase()))
+        .slice(0, 9);
+    }
+    const cleanMvs = mediaItems.filter(
+      m => m.category === 'Music Video' && !/(teaser|behind the scenes|out now)/i.test(m.title || '')
+    );
+    const mustIncludeIds = ['aCRr5rASMGY', '2GJfWMYCWY0', 'CgCVZdcKcqY'];
+    const pinned = mustIncludeIds
+      .map(id => cleanMvs.find(m => m.youtubeId === id))
+      .filter(Boolean);
+    const pinnedSet = new Set(pinned.map(m => m.youtubeId));
+    const rest = cleanMvs.filter(m => !pinnedSet.has(m.youtubeId));
+    return [...pinned, ...rest].slice(0, 9);
+  })();
 
   return (
     <main id="home">

@@ -40,6 +40,9 @@ jobs:
       - name: Sync Archive
         run: node scripts/sync-archive.mjs
 
+      - name: Sync Magazines & Endorsements
+        run: node scripts/sync-magazines.mjs
+
       - name: Commit and push updated live data
         run: |
           git config --global user.name "github-actions[bot]"

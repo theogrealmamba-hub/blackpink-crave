@@ -19,6 +19,8 @@ import AboutPage from './pages/AboutPage.jsx';
 import ArchivePage from './pages/ArchivePage.jsx';
 import SubmitQueryPage from './pages/SubmitQueryPage.jsx';
 import TourMapPage from './pages/TourMapPage.jsx';
+import RecordsPage from './pages/RecordsPage.jsx';
+import MagazinesPage from './pages/MagazinesPage.jsx';
 
 import AdminLoginPage from './pages/admin/AdminLoginPage.jsx';
 import AdminDashboardPage from './pages/admin/AdminDashboardPage.jsx';
@@ -78,6 +80,8 @@ export default function App() {
             <Route path="/about" element={<AboutPage />} />
             <Route path="/archive" element={<ArchivePage />} />
             <Route path="/tour" element={<TourMapPage />} />
+            <Route path="/records" element={<RecordsPage />} />
+            <Route path="/magazines" element={<MagazinesPage />} />
             <Route path="/query" element={<SubmitQueryPage />} />
 
             <Route path="/admin" element={<Navigate to="/admin/dashboard" replace />} />
