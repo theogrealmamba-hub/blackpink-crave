@@ -265,12 +265,37 @@ export default function AdminDashboardPage() {
 
 function BannerTab({ session, isEditor, showMsg, reload }) {
   const active = db.getActiveAnnouncement() || db.getAllAnnouncements()[0] || {};
+  const [popupType, setPopupType] = useState(active.popupType || 'comeback');
   const [headline, setHeadline] = useState(active.headline || '');
   const [summary, setSummary] = useState(active.summary || '');
   const [spotifyEmbedId, setSpotifyEmbedId] = useState(active.spotifyUrl || active.spotifyEmbedId || '');
   const [appleMusicUrl, setAppleMusicUrl] = useState(active.appleMusicUrl || '');
   const [mvUrl, setMvUrl] = useState(active.mvUrl || '');
+  const [flashImage, setFlashImage] = useState(active.flashImage || '');
+  const [ctaLabel, setCtaLabel] = useState(active.ctaLabel || 'Play Quiz Now →');
+  const [ctaUrl, setCtaUrl] = useState(active.ctaUrl || '/quiz');
   const [status, setStatus] = useState(active.status || 'active');
+
+  const handleImageUpload = (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      const img = new Image();
+      img.onload = () => {
+        const maxW = 900;
+        const scale = Math.min(1, maxW / img.width);
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.round(img.width * scale);
+        canvas.height = Math.round(img.height * scale);
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+        setFlashImage(canvas.toDataURL('image/jpeg', 0.82));
+      };
+      img.src = reader.result;
+    };
+    reader.readAsDataURL(file);
+  };
 
   const handleSave = (e) => {
     e.preventDefault();
@@ -285,12 +310,16 @@ function BannerTab({ session, isEditor, showMsg, reload }) {
       db.saveAnnouncement(
         {
           ...active,
+          popupType,
           headline,
           summary,
           spotifyEmbedId: cleanSpotifyId,
           spotifyUrl: cleanSpotifyUrl,
           appleMusicUrl: cleanAppleUrl,
           mvUrl: cleanMvUrl,
+          flashImage: (flashImage || '').trim(),
+          ctaLabel: (ctaLabel || '').trim() || 'Open Feature →',
+          ctaUrl: (ctaUrl || '').trim() || '/quiz',
           primaryActionUrl: cleanMvUrl || active.primaryActionUrl,
           status,
           displayRules: {
@@ -302,7 +331,7 @@ function BannerTab({ session, isEditor, showMsg, reload }) {
         session
       );
       reload();
-      showMsg('Premiere pop-up updated & synced globally!');
+      showMsg('Home pop-up updated & synced!');
     } catch (err) {
       showMsg(err.message, true);
     }
@@ -310,36 +339,93 @@ function BannerTab({ session, isEditor, showMsg, reload }) {
 
   return (
     <form onSubmit={handleSave} style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
-      <h2 style={{ fontFamily: 'var(--serif)', fontSize: '24px', color: '#ffffff', margin: 0 }}>Premiere Pop-up (CRAVE FIRST)</h2>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '12px', flexWrap: 'wrap' }}>
+        <h2 style={{ fontFamily: 'var(--serif)', fontSize: '24px', color: '#ffffff', margin: 0 }}>Home Pop-up (CRAVE FIRST)</h2>
+        <div className="filter-tabs">
+          <button
+            type="button"
+            className={`filter-tab ${popupType === 'comeback' ? 'selected' : ''}`}
+            onClick={() => setPopupType('comeback')}
+          >
+            Comeback / Release
+          </button>
+          <button
+            type="button"
+            className={`filter-tab ${popupType === 'flash' ? 'selected' : ''}`}
+            onClick={() => setPopupType('flash')}
+          >
+            Flash News / Feature
+          </button>
+        </div>
+      </div>
+
       <div>
         <label style={labelStyle}>Headline</label>
-        <input style={inputStyle} value={headline} onChange={e => setHeadline(e.target.value)} required />
+        <input style={inputStyle} value={headline} onChange={e => setHeadline(e.target.value)} placeholder={popupType === 'flash' ? 'Play the BLACKPINK Quiz Arena!' : 'BLACKPINK — New Release'} required />
       </div>
       <div>
-        <label style={labelStyle}>Summary</label>
-        <input style={inputStyle} value={summary} onChange={e => setSummary(e.target.value)} />
+        <label style={labelStyle}>Summary / Message</label>
+        <input style={inputStyle} value={summary} onChange={e => setSummary(e.target.value)} placeholder={popupType === 'flash' ? 'Challenge friends in real time or climb the leaderboard across 3 levels.' : ''} />
       </div>
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '14px' }}>
-        <div>
-          <label style={labelStyle}>YouTube Video / MV URL</label>
-          <input style={inputStyle} value={mvUrl} onChange={e => setMvUrl(e.target.value)} placeholder="https://www.youtube.com/watch?v=..." />
+
+      {popupType === 'comeback' ? (
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '14px' }}>
+          <div>
+            <label style={labelStyle}>YouTube Video / MV URL</label>
+            <input style={inputStyle} value={mvUrl} onChange={e => setMvUrl(e.target.value)} placeholder="https://www.youtube.com/watch?v=..." />
+          </div>
+          <div>
+            <label style={labelStyle}>Spotify Track Link or ID</label>
+            <input style={inputStyle} value={spotifyEmbedId} onChange={e => setSpotifyEmbedId(e.target.value)} placeholder="https://open.spotify.com/track/..." />
+          </div>
+          <div>
+            <label style={labelStyle}>Apple Music Link</label>
+            <input style={inputStyle} value={appleMusicUrl} onChange={e => setAppleMusicUrl(e.target.value)} placeholder="https://music.apple.com/..." />
+          </div>
+          <div>
+            <label style={labelStyle}>Visibility</label>
+            <select style={inputStyle} value={status} onChange={e => setStatus(e.target.value)}>
+              <option value="active">Active (Pop-up on Home)</option>
+              <option value="archived">Hidden (Off)</option>
+            </select>
+          </div>
         </div>
-        <div>
-          <label style={labelStyle}>Spotify Track Link or ID</label>
-          <input style={inputStyle} value={spotifyEmbedId} onChange={e => setSpotifyEmbedId(e.target.value)} placeholder="https://open.spotify.com/track/..." />
+      ) : (
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '14px' }}>
+          <div>
+            <label style={labelStyle}>Upload Promo Image (or paste URL below)</label>
+            <input type="file" accept="image/*" onChange={handleImageUpload} style={{ ...inputStyle, padding: '8px' }} />
+          </div>
+          <div>
+            <label style={labelStyle}>Image URL (optional)</label>
+            <input style={inputStyle} value={flashImage} onChange={e => setFlashImage(e.target.value)} placeholder="https://... or /assets/..." />
+          </div>
+          <div>
+            <label style={labelStyle}>Button Label</label>
+            <input style={inputStyle} value={ctaLabel} onChange={e => setCtaLabel(e.target.value)} placeholder="Play Quiz Now →" />
+          </div>
+          <div>
+            <label style={labelStyle}>Button Link</label>
+            <input style={inputStyle} value={ctaUrl} onChange={e => setCtaUrl(e.target.value)} placeholder="/quiz or https://..." />
+          </div>
+          <div>
+            <label style={labelStyle}>Visibility</label>
+            <select style={inputStyle} value={status} onChange={e => setStatus(e.target.value)}>
+              <option value="active">Active (Pop-up on Home)</option>
+              <option value="archived">Hidden (Off)</option>
+            </select>
+          </div>
+          {flashImage && (
+            <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+              <img src={flashImage} alt="Preview" style={{ height: '54px', borderRadius: '6px', border: '1px solid #30262e' }} />
+              <button type="button" onClick={() => setFlashImage('')} style={{ fontSize: '11px', color: '#f87171', border: '1px solid #592626', padding: '4px 10px', borderRadius: '4px' }}>
+                Remove Image
+              </button>
+            </div>
+          )}
         </div>
-        <div>
-          <label style={labelStyle}>Apple Music Link</label>
-          <input style={inputStyle} value={appleMusicUrl} onChange={e => setAppleMusicUrl(e.target.value)} placeholder="https://music.apple.com/..." />
-        </div>
-        <div>
-          <label style={labelStyle}>Visibility</label>
-          <select style={inputStyle} value={status} onChange={e => setStatus(e.target.value)}>
-            <option value="active">Active (Pop-up on Home)</option>
-            <option value="archived">Hidden</option>
-          </select>
-        </div>
-      </div>
+      )}
+
       {isEditor && <button type="submit" className="button button-pink" style={{ alignSelf: 'flex-start' }}>Save Pop-up</button>}
     </form>
   );
