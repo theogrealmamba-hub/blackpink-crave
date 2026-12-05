@@ -234,13 +234,14 @@ export default function MagazinesPage() {
       {activeCover && (
         <div
           className="search-overlay open"
+          style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '20px' }}
           onClick={() => setActiveCover(null)}
           role="dialog"
           aria-modal="true"
         >
           <div
             className="search-panel"
-            style={{ maxWidth: '720px', padding: '24px' }}
+            style={{ maxWidth: '720px', width: '100%', padding: '24px', margin: 0, maxHeight: '90vh', overflowY: 'auto' }}
             onClick={e => e.stopPropagation()}
           >
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '14px' }}>

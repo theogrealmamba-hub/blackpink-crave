@@ -24,6 +24,7 @@ export default function Footer() {
           <Link to="/records">Records</Link>
           <Link to="/magazines">Magazines &amp; Brands</Link>
           <Link to="/tour">Tour Map</Link>
+          <Link to="/quiz">Quiz</Link>
           <Link to="/projects">Projects</Link>
           <Link to="/about">About</Link>
           <Link to="/admin">Admin</Link>

@@ -10,13 +10,14 @@ export function InstallGuideModal({ isOpen, onClose, ios }) {
   return (
     <div
       className="search-overlay open"
+      style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '20px' }}
       onClick={onClose}
       role="dialog"
       aria-modal="true"
     >
       <div
         className="search-panel"
-        style={{ maxWidth: '420px', padding: '24px 26px' }}
+        style={{ maxWidth: '420px', width: '100%', padding: '24px 26px', margin: 0, maxHeight: '90vh', overflowY: 'auto' }}
         onClick={(e) => e.stopPropagation()}
       >
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
