@@ -227,26 +227,41 @@ export default function QuizPage() {
   const [lbMode, setLbMode] = useState('all');
   const [leaderboard, setLeaderboard] = useState([]);
 
+  useEffect(() => {
+    window.scrollTo(0, 0);
+    document.documentElement.scrollTop = 0;
+  }, [stage]);
+
   const mvFrameQuestionsByLevel = useMemo(() => {
-    const cleanVideos = (ytLive?.mediaItems || []).filter(
-      m =>
-        (m.category === 'Music Video' || m.category === 'Dance Practice') &&
-        m.thumbnailUrl &&
-        !/(teaser|behind|out now|short)/i.test(m.title || '')
-    );
+    const seenIds = new Set();
+    const cleanVideos = (ytLive?.mediaItems || []).filter(m => {
+      if (!m?.thumbnailUrl || !m?.youtubeId || seenIds.has(m.youtubeId)) return false;
+      if (m.category !== 'Music Video' && m.category !== 'Dance Practice') return false;
+      const t = (m.title || '').trim();
+      if (/^JENNIE - DANCE PRACTICE VIDEO$/i.test(t)) return false;
+      if (/#|\bshorts?\b|teaser|behind|out now|official audio|\(audio\)|lyric video|recap|trailer|unboxing|christmas|q&a|special stage|\blive\b|victoria|coachella|zepeto|highlight clip|hits .* views|coming soon|jp ver|special video/i.test(t)) {
+        return false;
+      }
+      const isMV = m.category === 'Music Video' && /(\bM\/V\b|Music Video|Official Video|Official MV|Performance Video)/i.test(t);
+      const isDP = m.category === 'Dance Practice' && /(Dance Practice|Dance Performance|Choreography)/i.test(t);
+      if (!isMV && !isDP) return false;
+      seenIds.add(m.youtubeId);
+      return true;
+    });
     if (cleanVideos.length < 8) return { easy: [], medium: [], hard: [] };
 
     const makeFrameQs = (subset, levelId, blurMax) => {
       if (subset.length < 4) return [];
       return subset.slice(0, 20).map((mv, idx) => {
-        const distractors = seededShuffle(subset.filter(o => o.youtubeId !== mv.youtubeId), `${levelId}-${mv.youtubeId}`).slice(0, 3);
+        const distractors = seededShuffle(subset.filter(o => o.youtubeId !== mv.youtubeId && o.title !== mv.title), `${levelId}-${mv.youtubeId}`).slice(0, 3);
         const options = [mv.title, ...distractors.map(d => d.title)];
+        const isDance = mv.category === 'Dance Practice' || /dance practice|dance performance|choreography/i.test(mv.title || '');
         return {
           id: `mvframe-${levelId}-${idx}-${mv.youtubeId}`,
           level: levelId,
           blurMax,
-          category: mv.category === 'Dance Practice' ? 'Blurred Dance Practice' : 'Blurred MV Frame',
-          prompt: `Identify this ${mv.category} from the blurred frame:`,
+          category: isDance ? 'Blurred Dance Practice' : 'Blurred MV Frame',
+          prompt: `Identify this ${isDance ? 'Dance Practice' : 'Music Video'} from the blurred frame:`,
           imageUrl: mv.thumbnailUrl,
           options,
           answerIndex: 0,
@@ -255,8 +270,8 @@ export default function QuizPage() {
       });
     };
 
-    const mvsOnly = cleanVideos.filter(m => m.category === 'Music Video');
-    const dpAndOlder = cleanVideos.filter(m => m.category === 'Dance Practice' || Number((m.publishedAt || '2024').slice(0, 4)) <= 2021);
+    const mvsOnly = cleanVideos.filter(m => !/dance practice|dance performance|choreography/i.test(m.title || '') && m.category === 'Music Video');
+    const dpAndOlder = cleanVideos.filter(m => m.category === 'Dance Practice' || /dance practice|dance performance|choreography/i.test(m.title || '') || Number((m.publishedAt || '2024').slice(0, 4)) <= 2021);
 
     return {
       easy: makeFrameQs(mvsOnly.slice(0, 14), 'easy', 10),

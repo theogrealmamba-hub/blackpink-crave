@@ -66,10 +66,10 @@ export const QUIZ_QUESTIONS = [
     id: 'e4',
     level: 'easy',
     category: 'Lyrics & Songs',
-    prompt: 'Which song opens with the famous line: "BLACKPINK in your area"?',
-    options: ['Boombayah', 'Whistle', 'Forever Young', 'Playing With Fire'],
+    prompt: 'Which 2016 debut single opens with "BLACKPINK in your area" and "Been a bad girl, I know I am"?',
+    options: ['Boombayah', 'Whistle', 'Playing With Fire', 'Stay'],
     answerIndex: 0,
-    fact: 'Jennie\'s "BLACKPINK in your area" in "Boombayah" became the group\'s signature tagline.'
+    fact: 'Jennie\'s opening lines in "Boombayah" (2016) introduced BLACKPINK\'s signature tagline.'
   },
   {
     id: 'e5',
@@ -111,7 +111,7 @@ export const QUIZ_QUESTIONS = [
     id: 'm1',
     level: 'medium',
     category: 'Lyrics & Songs',
-    prompt: 'Which underrated "Kill This Love" B-side features the lyric: "I\'m gonna kick it, kick it, how I want it"?',
+    prompt: 'Which underrated "Kill This Love" B-side features the lyric: "I\'ll kick it how I wanna kick it, when I wanna kick it"?',
     options: ['Kick It', 'Don\'t Know What To Do', 'Hope Not', 'See U Later'],
     answerIndex: 0,
     fact: '"Kick It" is track #3 on the 2019 "Kill This Love" EP.'
@@ -120,7 +120,7 @@ export const QUIZ_QUESTIONS = [
     id: 'm2',
     level: 'medium',
     category: 'Lyrics & Songs',
-    prompt: 'Which "SQUARE UP" B-side has the lyric: "Goodbye, baby, don\'t look back, I\'m not gonna cry"?',
+    prompt: 'Which "SQUARE UP" B-side features the lyric: "Goodbye baby — Why you wanna go and do that, do that, why?"?',
     options: ['See U Later', 'Really', 'Forever Young', 'Stay'],
     answerIndex: 0,
     fact: '"See U Later" (2018) is one of BLACKPINK\'s sassiest breakup B-sides.'
@@ -129,7 +129,7 @@ export const QUIZ_QUESTIONS = [
     id: 'm3',
     level: 'medium',
     category: 'Lyrics & Songs',
-    prompt: 'Which track from "BORN PINK" opens with: "I don\'t wanna be someone else, just wanna be myself"?',
+    prompt: 'Which track from "BORN PINK" features the lyric: "Everybody tells me to play nice / Everybody judge, but looking twice"?',
     options: ['Tally', 'Yeah Yeah Yeah', 'The Happiest Girl', 'Typa Girl'],
     answerIndex: 0,
     fact: '"Tally" became a massive fan favorite on the BORN PINK World Tour.'
@@ -183,7 +183,7 @@ export const QUIZ_QUESTIONS = [
     id: 'h1',
     level: 'hard',
     category: 'Lyrics & Songs',
-    prompt: 'Which underrated "Kill This Love" ballad ends with: "I hope not, I hope not, even though I know..."?',
+    prompt: 'Which acoustic closing ballad on the "Kill This Love" EP translates to "meet someone better than me and be happy, just not enough to forget me"?',
     options: ['Hope Not (아니길)', 'Stay', 'You Never Know', 'The Happiest Girl'],
     answerIndex: 0,
     fact: '"Hope Not" (아니길) is the acoustic closing ballad of the 2019 "Kill This Love" EP.'
@@ -192,17 +192,17 @@ export const QUIZ_QUESTIONS = [
     id: 'h2',
     level: 'hard',
     category: 'Lyrics & Songs',
-    prompt: 'Which "THE ALBUM" deep cut contains the line: "Been a bad girl, I know I am, and I\'m so hot I need a fan"?',
+    prompt: 'Which "THE ALBUM" track contains the exact line: "We some bitches you can\'t manage"?',
     options: ['Pretty Savage', 'Crazy Over You', 'Love To Hate Me', 'Typa Girl'],
     answerIndex: 0,
-    fact: 'Lisa delivers that iconic line on "Pretty Savage" from "THE ALBUM" (2020).'
+    fact: 'Jennie and Lisa trade verses on "Pretty Savage" from "THE ALBUM" (2020).'
   },
   {
     id: 'h3',
     level: 'hard',
     category: 'Lyrics & Songs',
-    prompt: 'Finish this underrated "THE ALBUM" lyric from "Crazy Over You": "I went crazy over you, crazy over you — ___"',
-    options: ['Only you can set me free', 'Boy you got me losing sleep', 'Only thing I ever knew', 'Nothing else I\'d rather do'],
+    prompt: 'Finish this underrated "THE ALBUM" lyric from "Crazy Over You": "I went crazy over you — ___"',
+    options: ['Over you, only you', 'Only you can set me free', 'Boy you got me losing sleep', 'Nothing else I\'d rather do'],
     answerIndex: 0,
     fact: '"Crazy Over You" blends trap drums with Balkan-style woodwind riffs.'
   },
