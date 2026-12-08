@@ -1,24 +1,24 @@
 {
   "meta": {
-    "observedAt": "2026-12-08T00:56:47.117Z",
-    "kworbUpdatedDate": "2026-12-06",
+    "observedAt": "2026-12-08T22:45:18.132Z",
+    "kworbUpdatedDate": "2026-12-07",
     "status": "verified"
   },
   "summary": {
-    "totalSpotifyStreams": "18.12 B",
-    "dailyGainSpotify": "+3.98 M",
-    "monthlyListeners": "17,712,569"
+    "totalSpotifyStreams": "18.13 B",
+    "dailyGainSpotify": "+3.79 M",
+    "monthlyListeners": "17,758,187"
   },
   "spotifyDailyCharts": {
     "group": {
       "artistStats": {
-        "monthlyListeners": "17,712,569",
-        "listenersStatus": "39,240 Daily · #577 Global",
+        "monthlyListeners": "17,758,187",
+        "listenersStatus": "45,618 Daily · #575 Global",
         "totalFollowers": "35,310,315",
         "followersLabel": "Peak Monthly Listeners",
         "followersStatus": "Peak #131 Global",
-        "totalStreams": "18,124,826,952",
-        "streamsToday": "+3,975,555 Today"
+        "totalStreams": "18,128,620,926",
+        "streamsToday": "+3,793,974 Today"
       },
       "dailySongs": [
         {
@@ -26,200 +26,200 @@
           "title": "JUMP",
           "trackId": "5jQ3mnhNhs9VuEvmVKllWM",
           "spotifyUrl": "https://open.spotify.com/track/5jQ3mnhNhs9VuEvmVKllWM",
-          "totalStreams": "734,441,730 total streams",
-          "dailyStreams": "502,899"
+          "totalStreams": "734,895,170 total streams",
+          "dailyStreams": "453,440"
         },
         {
           "rank": "#2",
           "title": "As If It's Your Last",
           "trackId": "4ZxOuNHhpyOj4gv52MtQpT",
           "spotifyUrl": "https://open.spotify.com/track/4ZxOuNHhpyOj4gv52MtQpT",
-          "totalStreams": "836,066,080 total streams",
-          "dailyStreams": "243,013"
+          "totalStreams": "836,308,810 total streams",
+          "dailyStreams": "242,730"
         },
         {
           "rank": "#3",
-          "title": "Pink Venom",
-          "trackId": "5zwwW9Oq7ubSxoCGyW1nbY",
-          "spotifyUrl": "https://open.spotify.com/track/5zwwW9Oq7ubSxoCGyW1nbY",
-          "totalStreams": "1,053,276,117 total streams",
-          "dailyStreams": "215,554"
-        },
-        {
-          "rank": "#4",
           "title": "How You Like That",
           "trackId": "4SFknyjLcyTLJFPKD2m96o",
           "spotifyUrl": "https://open.spotify.com/track/4SFknyjLcyTLJFPKD2m96o",
-          "totalStreams": "1,310,231,624 total streams",
-          "dailyStreams": "210,909"
+          "totalStreams": "1,310,432,073 total streams",
+          "dailyStreams": "200,449"
+        },
+        {
+          "rank": "#4",
+          "title": "Pink Venom",
+          "trackId": "5zwwW9Oq7ubSxoCGyW1nbY",
+          "spotifyUrl": "https://open.spotify.com/track/5zwwW9Oq7ubSxoCGyW1nbY",
+          "totalStreams": "1,053,476,042 total streams",
+          "dailyStreams": "199,925"
         },
         {
           "rank": "#5",
           "title": "BOOMBAYAH",
           "trackId": "13MF2TYuyfITClL1R2ei6e",
           "spotifyUrl": "https://open.spotify.com/track/13MF2TYuyfITClL1R2ei6e",
-          "totalStreams": "743,320,935 total streams",
-          "dailyStreams": "190,446"
+          "totalStreams": "743,499,123 total streams",
+          "dailyStreams": "178,188"
         },
         {
           "rank": "#6",
           "title": "Shut Down",
           "trackId": "7gRFDGEzF9UkBV233yv2dc",
           "spotifyUrl": "https://open.spotify.com/track/7gRFDGEzF9UkBV233yv2dc",
-          "totalStreams": "927,218,741 total streams",
-          "dailyStreams": "180,452"
+          "totalStreams": "927,391,908 total streams",
+          "dailyStreams": "173,167"
         },
         {
           "rank": "#7",
           "title": "DDU-DU DDU-DU",
           "trackId": "4lQsB3ERTWSNaAN1IkuNRl",
           "spotifyUrl": "https://open.spotify.com/track/4lQsB3ERTWSNaAN1IkuNRl",
-          "totalStreams": "905,290,588 total streams",
-          "dailyStreams": "179,661"
+          "totalStreams": "905,457,347 total streams",
+          "dailyStreams": "166,759"
         },
         {
           "rank": "#8",
-          "title": "Kill This Love",
-          "trackId": "6hvczQ05jc1yGlp9zhb95V",
-          "spotifyUrl": "https://open.spotify.com/track/6hvczQ05jc1yGlp9zhb95V",
-          "totalStreams": "1,090,845,777 total streams",
-          "dailyStreams": "159,119"
-        },
-        {
-          "rank": "#9",
           "title": "Lovesick Girls",
           "trackId": "4Ws314Ylb27BVsvlZOy30C",
           "spotifyUrl": "https://open.spotify.com/track/4Ws314Ylb27BVsvlZOy30C",
-          "totalStreams": "778,009,688 total streams",
-          "dailyStreams": "157,563"
+          "totalStreams": "778,168,349 total streams",
+          "dailyStreams": "158,661"
         },
         {
-          "rank": "#10",
+          "rank": "#9",
           "title": "PLAYING WITH FIRE",
           "trackId": "7qmvLmX9tyaTiBAVNI6YEn",
           "spotifyUrl": "https://open.spotify.com/track/7qmvLmX9tyaTiBAVNI6YEn",
-          "totalStreams": "580,733,550 total streams",
-          "dailyStreams": "155,061"
+          "totalStreams": "580,891,013 total streams",
+          "dailyStreams": "157,463"
+        },
+        {
+          "rank": "#10",
+          "title": "Kill This Love",
+          "trackId": "6hvczQ05jc1yGlp9zhb95V",
+          "spotifyUrl": "https://open.spotify.com/track/6hvczQ05jc1yGlp9zhb95V",
+          "totalStreams": "1,090,993,140 total streams",
+          "dailyStreams": "147,363"
         },
         {
           "rank": "#11",
           "title": "GO",
           "trackId": "0mYa3o6tlUN5HRippmKmwH",
           "spotifyUrl": "https://open.spotify.com/track/0mYa3o6tlUN5HRippmKmwH",
-          "totalStreams": "115,145,640 total streams",
-          "dailyStreams": "140,777"
+          "totalStreams": "115,278,059 total streams",
+          "dailyStreams": "132,419"
         },
         {
           "rank": "#12",
           "title": "Pretty Savage",
           "trackId": "1XnpzbOGptRwfJhZgLbmSr",
           "spotifyUrl": "https://open.spotify.com/track/1XnpzbOGptRwfJhZgLbmSr",
-          "totalStreams": "607,000,053 total streams",
-          "dailyStreams": "124,660"
+          "totalStreams": "607,115,925 total streams",
+          "dailyStreams": "115,872"
         },
         {
           "rank": "#13",
           "title": "WHISTLE",
           "trackId": "6NEoeBLQbOMw92qMeLfI40",
           "spotifyUrl": "https://open.spotify.com/track/6NEoeBLQbOMw92qMeLfI40",
-          "totalStreams": "517,402,316 total streams",
-          "dailyStreams": "118,227"
+          "totalStreams": "517,515,979 total streams",
+          "dailyStreams": "113,663"
         },
         {
           "rank": "#14",
           "title": "Forever Young",
           "trackId": "6veFyjNycn6EaNCKhkPXUY",
           "spotifyUrl": "https://open.spotify.com/track/6veFyjNycn6EaNCKhkPXUY",
-          "totalStreams": "460,082,494 total streams",
-          "dailyStreams": "114,856"
+          "totalStreams": "460,193,498 total streams",
+          "dailyStreams": "111,004"
         },
         {
           "rank": "#15",
           "title": "Typa Girl",
           "trackId": "6ZMeStEX2VHPkrBQYiDF3h",
           "spotifyUrl": "https://open.spotify.com/track/6ZMeStEX2VHPkrBQYiDF3h",
-          "totalStreams": "493,452,171 total streams",
-          "dailyStreams": "83,845"
+          "totalStreams": "493,532,269 total streams",
+          "dailyStreams": "80,098"
         },
         {
           "rank": "#16",
           "title": "Ice Cream (with Selena Gomez)",
           "trackId": "4JUPEh2DVSXFGExu4Uxevz",
           "spotifyUrl": "https://open.spotify.com/track/4JUPEh2DVSXFGExu4Uxevz",
-          "totalStreams": "681,872,023 total streams",
-          "dailyStreams": "79,137"
+          "totalStreams": "681,948,158 total streams",
+          "dailyStreams": "76,135"
         },
         {
           "rank": "#17",
           "title": "Champion",
           "trackId": "3oraRy91vke1aof4tIrQfr",
           "spotifyUrl": "https://open.spotify.com/track/3oraRy91vke1aof4tIrQfr",
-          "totalStreams": "57,393,597 total streams",
-          "dailyStreams": "74,679"
+          "totalStreams": "57,464,478 total streams",
+          "dailyStreams": "70,881"
         },
         {
           "rank": "#18",
           "title": "Don't Know What To Do",
           "trackId": "38SKB7UfhL6Sd6Joxex5yK",
           "spotifyUrl": "https://open.spotify.com/track/38SKB7UfhL6Sd6Joxex5yK",
-          "totalStreams": "374,726,789 total streams",
-          "dailyStreams": "69,270"
+          "totalStreams": "374,795,896 total streams",
+          "dailyStreams": "69,107"
         },
         {
           "rank": "#19",
           "title": "STAY",
           "trackId": "3tP6QKbXvtrxiDI7QwKyUf",
           "spotifyUrl": "https://open.spotify.com/track/3tP6QKbXvtrxiDI7QwKyUf",
-          "totalStreams": "293,899,028 total streams",
-          "dailyStreams": "63,916"
+          "totalStreams": "293,966,669 total streams",
+          "dailyStreams": "67,641"
         },
         {
           "rank": "#20",
-          "title": "Me and my",
-          "trackId": "5MXcM263QvCTWriH3nVusc",
-          "spotifyUrl": "https://open.spotify.com/track/5MXcM263QvCTWriH3nVusc",
-          "totalStreams": "40,660,819 total streams",
-          "dailyStreams": "50,758"
-        },
-        {
-          "rank": "#21",
           "title": "Tally",
           "trackId": "6wXsbgTd5PDNEClVdmZU5z",
           "spotifyUrl": "https://open.spotify.com/track/6wXsbgTd5PDNEClVdmZU5z",
-          "totalStreams": "350,029,654 total streams",
-          "dailyStreams": "49,833"
+          "totalStreams": "350,080,706 total streams",
+          "dailyStreams": "51,052"
         },
         {
-          "rank": "#22",
+          "rank": "#21",
           "title": "Love To Hate Me",
           "trackId": "7iKDsPfLT0d5mu2htfMKBZ",
           "spotifyUrl": "https://open.spotify.com/track/7iKDsPfLT0d5mu2htfMKBZ",
-          "totalStreams": "298,964,573 total streams",
-          "dailyStreams": "49,393"
+          "totalStreams": "299,013,447 total streams",
+          "dailyStreams": "48,874"
+        },
+        {
+          "rank": "#22",
+          "title": "Me and my",
+          "trackId": "5MXcM263QvCTWriH3nVusc",
+          "spotifyUrl": "https://open.spotify.com/track/5MXcM263QvCTWriH3nVusc",
+          "totalStreams": "40,708,662 total streams",
+          "dailyStreams": "47,843"
         },
         {
           "rank": "#23",
           "title": "Hard to Love",
           "trackId": "1AigcD5jRDRZeSUwbDebgW",
           "spotifyUrl": "https://open.spotify.com/track/1AigcD5jRDRZeSUwbDebgW",
-          "totalStreams": "278,189,493 total streams",
-          "dailyStreams": "45,207"
+          "totalStreams": "278,233,863 total streams",
+          "dailyStreams": "44,370"
         },
         {
           "rank": "#24",
           "title": "Crazy Over You",
           "trackId": "7qq0EOPW4RRlqdvMBmdd73",
           "spotifyUrl": "https://open.spotify.com/track/7qq0EOPW4RRlqdvMBmdd73",
-          "totalStreams": "286,809,347 total streams",
-          "dailyStreams": "44,685"
+          "totalStreams": "286,852,801 total streams",
+          "dailyStreams": "43,454"
         },
         {
           "rank": "#25",
           "title": "See U Later",
           "trackId": "2REoTZjaB3jyAt5dgkV5GK",
           "spotifyUrl": "https://open.spotify.com/track/2REoTZjaB3jyAt5dgkV5GK",
-          "totalStreams": "177,420,077 total streams",
-          "dailyStreams": "40,645"
+          "totalStreams": "177,457,340 total streams",
+          "dailyStreams": "37,263"
         }
       ],
       "allSongs": [
@@ -234,14 +234,14 @@
           "spotifyUrl": "https://open.spotify.com/track/4ZxOuNHhpyOj4gv52MtQpT"
         },
         {
-          "title": "Pink Venom",
-          "trackId": "5zwwW9Oq7ubSxoCGyW1nbY",
-          "spotifyUrl": "https://open.spotify.com/track/5zwwW9Oq7ubSxoCGyW1nbY"
-        },
-        {
           "title": "How You Like That",
           "trackId": "4SFknyjLcyTLJFPKD2m96o",
           "spotifyUrl": "https://open.spotify.com/track/4SFknyjLcyTLJFPKD2m96o"
+        },
+        {
+          "title": "Pink Venom",
+          "trackId": "5zwwW9Oq7ubSxoCGyW1nbY",
+          "spotifyUrl": "https://open.spotify.com/track/5zwwW9Oq7ubSxoCGyW1nbY"
         },
         {
           "title": "BOOMBAYAH",
@@ -259,11 +259,6 @@
           "spotifyUrl": "https://open.spotify.com/track/4lQsB3ERTWSNaAN1IkuNRl"
         },
         {
-          "title": "Kill This Love",
-          "trackId": "6hvczQ05jc1yGlp9zhb95V",
-          "spotifyUrl": "https://open.spotify.com/track/6hvczQ05jc1yGlp9zhb95V"
-        },
-        {
           "title": "Lovesick Girls",
           "trackId": "4Ws314Ylb27BVsvlZOy30C",
           "spotifyUrl": "https://open.spotify.com/track/4Ws314Ylb27BVsvlZOy30C"
@@ -272,6 +267,11 @@
           "title": "PLAYING WITH FIRE",
           "trackId": "7qmvLmX9tyaTiBAVNI6YEn",
           "spotifyUrl": "https://open.spotify.com/track/7qmvLmX9tyaTiBAVNI6YEn"
+        },
+        {
+          "title": "Kill This Love",
+          "trackId": "6hvczQ05jc1yGlp9zhb95V",
+          "spotifyUrl": "https://open.spotify.com/track/6hvczQ05jc1yGlp9zhb95V"
         },
         {
           "title": "GO",
@@ -319,11 +319,6 @@
           "spotifyUrl": "https://open.spotify.com/track/3tP6QKbXvtrxiDI7QwKyUf"
         },
         {
-          "title": "Me and my",
-          "trackId": "5MXcM263QvCTWriH3nVusc",
-          "spotifyUrl": "https://open.spotify.com/track/5MXcM263QvCTWriH3nVusc"
-        },
-        {
           "title": "Tally",
           "trackId": "6wXsbgTd5PDNEClVdmZU5z",
           "spotifyUrl": "https://open.spotify.com/track/6wXsbgTd5PDNEClVdmZU5z"
@@ -332,6 +327,11 @@
           "title": "Love To Hate Me",
           "trackId": "7iKDsPfLT0d5mu2htfMKBZ",
           "spotifyUrl": "https://open.spotify.com/track/7iKDsPfLT0d5mu2htfMKBZ"
+        },
+        {
+          "title": "Me and my",
+          "trackId": "5MXcM263QvCTWriH3nVusc",
+          "spotifyUrl": "https://open.spotify.com/track/5MXcM263QvCTWriH3nVusc"
         },
         {
           "title": "Hard to Love",
@@ -349,19 +349,14 @@
           "spotifyUrl": "https://open.spotify.com/track/2REoTZjaB3jyAt5dgkV5GK"
         },
         {
-          "title": "Really",
-          "trackId": "2URMA0ap6SAI8wFmcY1yta",
-          "spotifyUrl": "https://open.spotify.com/track/2URMA0ap6SAI8wFmcY1yta"
-        },
-        {
           "title": "Kick It",
           "trackId": "4rsoLz7ZY1Ldz8dpm4Lqtg",
           "spotifyUrl": "https://open.spotify.com/track/4rsoLz7ZY1Ldz8dpm4Lqtg"
         },
         {
-          "title": "THE GIRLS - BLACKPINK THE GAME OST",
-          "trackId": "1mFpMoeZfkIqtqW2AfQ8ba",
-          "spotifyUrl": "https://open.spotify.com/track/1mFpMoeZfkIqtqW2AfQ8ba"
+          "title": "Really",
+          "trackId": "2URMA0ap6SAI8wFmcY1yta",
+          "spotifyUrl": "https://open.spotify.com/track/2URMA0ap6SAI8wFmcY1yta"
         },
         {
           "title": "Fxxxboy",
@@ -369,14 +364,19 @@
           "spotifyUrl": "https://open.spotify.com/track/7m0duH1vdTNxM2g8BLfR0F"
         },
         {
-          "title": "Ready For Love",
-          "trackId": "1Wwh6gmMeolwzbRzfZMY5b",
-          "spotifyUrl": "https://open.spotify.com/track/1Wwh6gmMeolwzbRzfZMY5b"
+          "title": "THE GIRLS - BLACKPINK THE GAME OST",
+          "trackId": "1mFpMoeZfkIqtqW2AfQ8ba",
+          "spotifyUrl": "https://open.spotify.com/track/1mFpMoeZfkIqtqW2AfQ8ba"
         },
         {
           "title": "The Happiest Girl",
           "trackId": "7AdGloF1UHKe1vAZPbqIXH",
           "spotifyUrl": "https://open.spotify.com/track/7AdGloF1UHKe1vAZPbqIXH"
+        },
+        {
+          "title": "Ready For Love",
+          "trackId": "1Wwh6gmMeolwzbRzfZMY5b",
+          "spotifyUrl": "https://open.spotify.com/track/1Wwh6gmMeolwzbRzfZMY5b"
         },
         {
           "title": "You Never Know",
@@ -389,14 +389,14 @@
           "spotifyUrl": "https://open.spotify.com/track/7iAgNZdotu40NwtoIWJHFe"
         },
         {
-          "title": "Yeah Yeah Yeah",
-          "trackId": "5y4WmuvFX1t3NdSId0MFOh",
-          "spotifyUrl": "https://open.spotify.com/track/5y4WmuvFX1t3NdSId0MFOh"
-        },
-        {
           "title": "Hope Not",
           "trackId": "3eZD5DZGibwxMAOaCMBg3k",
           "spotifyUrl": "https://open.spotify.com/track/3eZD5DZGibwxMAOaCMBg3k"
+        },
+        {
+          "title": "Yeah Yeah Yeah",
+          "trackId": "5y4WmuvFX1t3NdSId0MFOh",
+          "spotifyUrl": "https://open.spotify.com/track/5y4WmuvFX1t3NdSId0MFOh"
         },
         {
           "title": "AS IF IT’S YOUR LAST - Japanese Version",
@@ -439,14 +439,14 @@
           "spotifyUrl": "https://open.spotify.com/track/02h4inVwwNX1cMuGCDtsgV"
         },
         {
+          "title": "ラスト・クリスマス 〜 赤鼻のトナカイ - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
+          "trackId": "6149wOhItvVX0zoa1KK5hw",
+          "spotifyUrl": "https://open.spotify.com/track/6149wOhItvVX0zoa1KK5hw"
+        },
+        {
           "title": "DDU-DU DDU-DU - Live",
           "trackId": "437Wn1icOBdhQaVnpJpl0F",
           "spotifyUrl": "https://open.spotify.com/track/437Wn1icOBdhQaVnpJpl0F"
-        },
-        {
-          "title": "How You Like That - JP Ver.",
-          "trackId": "3822UZ47KvFXH7Gy8AFY4P",
-          "spotifyUrl": "https://open.spotify.com/track/3822UZ47KvFXH7Gy8AFY4P"
         },
         {
           "title": "REALLY - Japanese Version",
@@ -459,9 +459,9 @@
           "spotifyUrl": "https://open.spotify.com/track/7IS4NciwYPs1wMywOKx69z"
         },
         {
-          "title": "ラスト・クリスマス 〜 赤鼻のトナカイ - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-          "trackId": "6149wOhItvVX0zoa1KK5hw",
-          "spotifyUrl": "https://open.spotify.com/track/6149wOhItvVX0zoa1KK5hw"
+          "title": "How You Like That - JP Ver.",
+          "trackId": "3822UZ47KvFXH7Gy8AFY4P",
+          "spotifyUrl": "https://open.spotify.com/track/3822UZ47KvFXH7Gy8AFY4P"
         },
         {
           "title": "PLAYING WITH FIRE - Japanese Version",
@@ -484,24 +484,24 @@
           "spotifyUrl": "https://open.spotify.com/track/4AESxPBujvuBbCAfBuA2sq"
         },
         {
-          "title": "雪の華 / JISOO - LIVE BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-          "trackId": "1sIKkwYIffUw0vLU8RsWIR",
-          "spotifyUrl": "https://open.spotify.com/track/1sIKkwYIffUw0vLU8RsWIR"
-        },
-        {
           "title": "Pretty Savage - Live",
           "trackId": "3ua8wdqzl3SdgElppgcuf2",
           "spotifyUrl": "https://open.spotify.com/track/3ua8wdqzl3SdgElppgcuf2"
         },
         {
-          "title": "PLAYING WITH FIRE - Live",
-          "trackId": "7jKhvwWoXGmfc8Ehc4kFrt",
-          "spotifyUrl": "https://open.spotify.com/track/7jKhvwWoXGmfc8Ehc4kFrt"
-        },
-        {
           "title": "YOU & I + ONLY LOOK AT ME - Live",
           "trackId": "59DULbyccrhJJb3Ko2bXFz",
           "spotifyUrl": "https://open.spotify.com/track/59DULbyccrhJJb3Ko2bXFz"
+        },
+        {
+          "title": "雪の華 / JISOO - LIVE BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
+          "trackId": "1sIKkwYIffUw0vLU8RsWIR",
+          "spotifyUrl": "https://open.spotify.com/track/1sIKkwYIffUw0vLU8RsWIR"
+        },
+        {
+          "title": "PLAYING WITH FIRE - Live",
+          "trackId": "7jKhvwWoXGmfc8Ehc4kFrt",
+          "spotifyUrl": "https://open.spotify.com/track/7jKhvwWoXGmfc8Ehc4kFrt"
         },
         {
           "title": "DDU-DU DDU-DU - Live",
@@ -514,14 +514,14 @@
           "spotifyUrl": "https://open.spotify.com/track/3mpGXkkjhY8K5C9OsaCMBo"
         },
         {
-          "title": "Crazy Over You - Live",
-          "trackId": "20O6VxUyfLn6Zk8izFpMeu",
-          "spotifyUrl": "https://open.spotify.com/track/20O6VxUyfLn6Zk8izFpMeu"
-        },
-        {
           "title": "Love To Hate Me + You Never Know - Live",
           "trackId": "76F0GgW1qB7nED5CQeZSrX",
           "spotifyUrl": "https://open.spotify.com/track/76F0GgW1qB7nED5CQeZSrX"
+        },
+        {
+          "title": "Crazy Over You - Live",
+          "trackId": "20O6VxUyfLn6Zk8izFpMeu",
+          "spotifyUrl": "https://open.spotify.com/track/20O6VxUyfLn6Zk8izFpMeu"
         },
         {
           "title": "Don't Know What To Do - Live",
@@ -534,16 +534,6 @@
           "spotifyUrl": "https://open.spotify.com/track/5ROltcFSXdACTwRwOyJRzv"
         },
         {
-          "title": "BOOMBAYAH - Live",
-          "trackId": "1kUXkPQh6G8GLAIVIMgJwk",
-          "spotifyUrl": "https://open.spotify.com/track/1kUXkPQh6G8GLAIVIMgJwk"
-        },
-        {
-          "title": "Pretty Savage - JP Ver.",
-          "trackId": "3wKCldl6riuEKxXlvuxFJ2",
-          "spotifyUrl": "https://open.spotify.com/track/3wKCldl6riuEKxXlvuxFJ2"
-        },
-        {
           "title": "KICK IT - JP Ver.",
           "trackId": "6HHbjSWWGh6j9JcmLZ41Py",
           "spotifyUrl": "https://open.spotify.com/track/6HHbjSWWGh6j9JcmLZ41Py"
@@ -554,14 +544,24 @@
           "spotifyUrl": "https://open.spotify.com/track/04LWm93tY9nwdlI9EO54HP"
         },
         {
-          "title": "WHISTLE - Live",
-          "trackId": "5dUFWYt4BJfWlhC9CxWFGe",
-          "spotifyUrl": "https://open.spotify.com/track/5dUFWYt4BJfWlhC9CxWFGe"
+          "title": "BOOMBAYAH - Live",
+          "trackId": "1kUXkPQh6G8GLAIVIMgJwk",
+          "spotifyUrl": "https://open.spotify.com/track/1kUXkPQh6G8GLAIVIMgJwk"
+        },
+        {
+          "title": "Pretty Savage - JP Ver.",
+          "trackId": "3wKCldl6riuEKxXlvuxFJ2",
+          "spotifyUrl": "https://open.spotify.com/track/3wKCldl6riuEKxXlvuxFJ2"
         },
         {
           "title": "Forever Young - Live",
           "trackId": "3QCRpdVPsCK11k5zUMfc1l",
           "spotifyUrl": "https://open.spotify.com/track/3QCRpdVPsCK11k5zUMfc1l"
+        },
+        {
+          "title": "WHISTLE - Live",
+          "trackId": "5dUFWYt4BJfWlhC9CxWFGe",
+          "spotifyUrl": "https://open.spotify.com/track/5dUFWYt4BJfWlhC9CxWFGe"
         },
         {
           "title": "Forever Young - Live",
@@ -579,6 +579,11 @@
           "spotifyUrl": "https://open.spotify.com/track/38eKmp6QjELXKgLh0pePfG"
         },
         {
+          "title": "STAY - Live",
+          "trackId": "7ov2yk9ZbtJoOpcd7QoRwd",
+          "spotifyUrl": "https://open.spotify.com/track/7ov2yk9ZbtJoOpcd7QoRwd"
+        },
+        {
           "title": "Kill This Love - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
           "trackId": "60IHvjpylI1IZHVSZnQSKJ",
           "spotifyUrl": "https://open.spotify.com/track/60IHvjpylI1IZHVSZnQSKJ"
@@ -589,19 +594,14 @@
           "spotifyUrl": "https://open.spotify.com/track/40HHE2cHpWC3JajQytQUtD"
         },
         {
+          "title": "WHISTLE (Remix Version) - Live",
+          "trackId": "6w5egqwHmhrBJsw8soFcuU",
+          "spotifyUrl": "https://open.spotify.com/track/6w5egqwHmhrBJsw8soFcuU"
+        },
+        {
           "title": "BOOMBAYAH - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
           "trackId": "2u8Msh7gewUrmJ74K8HZNq",
           "spotifyUrl": "https://open.spotify.com/track/2u8Msh7gewUrmJ74K8HZNq"
-        },
-        {
-          "title": "PLAYING WITH FIRE - Live",
-          "trackId": "3fo1Z8nJX9gRHYPjb4mgJs",
-          "spotifyUrl": "https://open.spotify.com/track/3fo1Z8nJX9gRHYPjb4mgJs"
-        },
-        {
-          "title": "STAY - Live",
-          "trackId": "7ov2yk9ZbtJoOpcd7QoRwd",
-          "spotifyUrl": "https://open.spotify.com/track/7ov2yk9ZbtJoOpcd7QoRwd"
         },
         {
           "title": "HOPE NOT - JP Ver.",
@@ -609,9 +609,9 @@
           "spotifyUrl": "https://open.spotify.com/track/04xEHIAK4MsI7ZSN1hSDQN"
         },
         {
-          "title": "WHISTLE (Remix Version) - Live",
-          "trackId": "6w5egqwHmhrBJsw8soFcuU",
-          "spotifyUrl": "https://open.spotify.com/track/6w5egqwHmhrBJsw8soFcuU"
+          "title": "PLAYING WITH FIRE - Live",
+          "trackId": "3fo1Z8nJX9gRHYPjb4mgJs",
+          "spotifyUrl": "https://open.spotify.com/track/3fo1Z8nJX9gRHYPjb4mgJs"
         },
         {
           "title": "FOREVER YOUNG - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
@@ -619,14 +619,14 @@
           "spotifyUrl": "https://open.spotify.com/track/3F7VrA3ttl6i6Z4b2KJ9YR"
         },
         {
+          "title": "You Never Know - JP Ver.",
+          "trackId": "07RKTVjYGuNTDb00I84wiE",
+          "spotifyUrl": "https://open.spotify.com/track/07RKTVjYGuNTDb00I84wiE"
+        },
+        {
           "title": "As If It's Your Last - Live",
           "trackId": "3KcrCvutXhEEinowTrLfN4",
           "spotifyUrl": "https://open.spotify.com/track/3KcrCvutXhEEinowTrLfN4"
-        },
-        {
-          "title": "AS IF IT’S YOUR LAST - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-          "trackId": "1hPIpoUwxbXBp5fGMSDcXx",
-          "spotifyUrl": "https://open.spotify.com/track/1hPIpoUwxbXBp5fGMSDcXx"
         },
         {
           "title": "DDU-DU DDU-DU - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
@@ -634,14 +634,14 @@
           "spotifyUrl": "https://open.spotify.com/track/7fqjqOu4HKTN2yP6aV8lpQ"
         },
         {
-          "title": "You Never Know - JP Ver.",
-          "trackId": "07RKTVjYGuNTDb00I84wiE",
-          "spotifyUrl": "https://open.spotify.com/track/07RKTVjYGuNTDb00I84wiE"
+          "title": "DDU DDU-DU (Remix Version) - Live",
+          "trackId": "1b7PAugOHr8ZjD1Dbj8fON",
+          "spotifyUrl": "https://open.spotify.com/track/1b7PAugOHr8ZjD1Dbj8fON"
         },
         {
-          "title": "DDU-DU DDU-DU - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-          "trackId": "6PDvHZDWtGSVr8LXN3stsH",
-          "spotifyUrl": "https://open.spotify.com/track/6PDvHZDWtGSVr8LXN3stsH"
+          "title": "AS IF IT’S YOUR LAST - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
+          "trackId": "1hPIpoUwxbXBp5fGMSDcXx",
+          "spotifyUrl": "https://open.spotify.com/track/1hPIpoUwxbXBp5fGMSDcXx"
         },
         {
           "title": "WHISTLE - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
@@ -649,19 +649,9 @@
           "spotifyUrl": "https://open.spotify.com/track/3iC3qlIi0KqATuA86pRGcZ"
         },
         {
-          "title": "DDU DDU-DU (Remix Version) - Live",
-          "trackId": "1b7PAugOHr8ZjD1Dbj8fON",
-          "spotifyUrl": "https://open.spotify.com/track/1b7PAugOHr8ZjD1Dbj8fON"
-        },
-        {
           "title": "Really (Reggae Version) - Live",
           "trackId": "3mGle2Kpzw3E6G0g0T79QN",
           "spotifyUrl": "https://open.spotify.com/track/3mGle2Kpzw3E6G0g0T79QN"
-        },
-        {
-          "title": "STAY (Remix Version) - Live",
-          "trackId": "6zlLFk0ZjBkA80p6xcZ8Ac",
-          "spotifyUrl": "https://open.spotify.com/track/6zlLFk0ZjBkA80p6xcZ8Ac"
         },
         {
           "title": "WHISTLE - Acoustic Ver.　Japanese Version",
@@ -669,14 +659,24 @@
           "spotifyUrl": "https://open.spotify.com/track/2jjh53eV2QVGIRjGTawheD"
         },
         {
+          "title": "WHISTLE - Live",
+          "trackId": "2QG3xa5guVkZhqZtuZZKgz",
+          "spotifyUrl": "https://open.spotify.com/track/2QG3xa5guVkZhqZtuZZKgz"
+        },
+        {
+          "title": "STAY (Remix Version) - Live",
+          "trackId": "6zlLFk0ZjBkA80p6xcZ8Ac",
+          "spotifyUrl": "https://open.spotify.com/track/6zlLFk0ZjBkA80p6xcZ8Ac"
+        },
+        {
           "title": "See U Later - Live",
           "trackId": "0ZnRursj0XlLszToN6wNV2",
           "spotifyUrl": "https://open.spotify.com/track/0ZnRursj0XlLszToN6wNV2"
         },
         {
-          "title": "WHISTLE - Live",
-          "trackId": "2QG3xa5guVkZhqZtuZZKgz",
-          "spotifyUrl": "https://open.spotify.com/track/2QG3xa5guVkZhqZtuZZKgz"
+          "title": "DDU-DU DDU-DU - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
+          "trackId": "6PDvHZDWtGSVr8LXN3stsH",
+          "spotifyUrl": "https://open.spotify.com/track/6PDvHZDWtGSVr8LXN3stsH"
         },
         {
           "title": "STAY - Remix / JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
@@ -684,19 +684,14 @@
           "spotifyUrl": "https://open.spotify.com/track/7pt16OMGqeqivEeI1PzkfC"
         },
         {
-          "title": "Don’t Know What To Do - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-          "trackId": "3u6Knotm44XwggprlvmPtW",
-          "spotifyUrl": "https://open.spotify.com/track/3u6Knotm44XwggprlvmPtW"
-        },
-        {
-          "title": "REALLY - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-          "trackId": "5IKRga8drUYZ5IqON5xXbx",
-          "spotifyUrl": "https://open.spotify.com/track/5IKRga8drUYZ5IqON5xXbx"
-        },
-        {
           "title": "AS IF IT’S YOUR LAST - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
           "trackId": "4sB4UCnEu6UVC0dWtCqUAT",
           "spotifyUrl": "https://open.spotify.com/track/4sB4UCnEu6UVC0dWtCqUAT"
+        },
+        {
+          "title": "Don’t Know What To Do - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
+          "trackId": "3u6Knotm44XwggprlvmPtW",
+          "spotifyUrl": "https://open.spotify.com/track/3u6Knotm44XwggprlvmPtW"
         },
         {
           "title": "BOOMBAYAH - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
@@ -709,16 +704,6 @@
           "spotifyUrl": "https://open.spotify.com/track/614TWJTbiXsJCPxMpnKi0L"
         },
         {
-          "title": "FOREVER YOUNG - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-          "trackId": "32ssBfmhrG6qbEapVNwAOm",
-          "spotifyUrl": "https://open.spotify.com/track/32ssBfmhrG6qbEapVNwAOm"
-        },
-        {
-          "title": "STAY - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
-          "trackId": "5x9VzjchhXQfDBZcnO5xPM",
-          "spotifyUrl": "https://open.spotify.com/track/5x9VzjchhXQfDBZcnO5xPM"
-        },
-        {
           "title": "Kick It - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
           "trackId": "3oZWZlxfXuUbbUPndAfmRR",
           "spotifyUrl": "https://open.spotify.com/track/3oZWZlxfXuUbbUPndAfmRR"
@@ -729,19 +714,34 @@
           "spotifyUrl": "https://open.spotify.com/track/3QuzFJUtG9H4RoEv5J9mCP"
         },
         {
+          "title": "REALLY - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
+          "trackId": "5IKRga8drUYZ5IqON5xXbx",
+          "spotifyUrl": "https://open.spotify.com/track/5IKRga8drUYZ5IqON5xXbx"
+        },
+        {
+          "title": "FOREVER YOUNG - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
+          "trackId": "32ssBfmhrG6qbEapVNwAOm",
+          "spotifyUrl": "https://open.spotify.com/track/32ssBfmhrG6qbEapVNwAOm"
+        },
+        {
+          "title": "STAY - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
+          "trackId": "5x9VzjchhXQfDBZcnO5xPM",
+          "spotifyUrl": "https://open.spotify.com/track/5x9VzjchhXQfDBZcnO5xPM"
+        },
+        {
           "title": "REALLY - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
           "trackId": "7nWREW5AWOgLMmW6jKJUEz",
           "spotifyUrl": "https://open.spotify.com/track/7nWREW5AWOgLMmW6jKJUEz"
         },
         {
-          "title": "SEE U LATER - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
-          "trackId": "06WghRVH4Yyvu4mtDJ0bfU",
-          "spotifyUrl": "https://open.spotify.com/track/06WghRVH4Yyvu4mtDJ0bfU"
-        },
-        {
           "title": "PLAYING WITH FIRE - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
           "trackId": "6b5xktkZLF96lv5HrFucu4",
           "spotifyUrl": "https://open.spotify.com/track/6b5xktkZLF96lv5HrFucu4"
+        },
+        {
+          "title": "SEE U LATER - JP Ver./ BLACKPINK 2019-2020 WORLD TOUR IN YOUR AREA -TOKYO DOME-",
+          "trackId": "06WghRVH4Yyvu4mtDJ0bfU",
+          "spotifyUrl": "https://open.spotify.com/track/06WghRVH4Yyvu4mtDJ0bfU"
         },
         {
           "title": "SEE U LATER - BLACKPINK ARENA TOUR 2018 \"SPECIAL FINAL IN KYOCERA DOME OSAKA\"",
@@ -17103,14 +17103,14 @@
           }
         ]
       },
-      "lastUpdated": "2026-12-06",
+      "lastUpdated": "2026-12-07",
       "playlistId": "37i9dQZF1DX8kP0ioXjxIA",
       "spotifyArtistId": "41MozSoPIsD1dJM0CLPjZF"
     },
     "jisoo": {
       "artistStats": {
-        "monthlyListeners": "6,757,433",
-        "listenersStatus": "-54,231 Daily · #2177 Global",
+        "monthlyListeners": "6,705,343",
+        "listenersStatus": "-52,090 Daily · #2201 Global",
         "totalFollowers": "16,659,396",
         "followersLabel": "Peak Monthly Listeners",
         "followersStatus": "Peak #358 Global",
@@ -19152,13 +19152,13 @@
     },
     "jennie": {
       "artistStats": {
-        "monthlyListeners": "49,015,495",
-        "listenersStatus": "-68,603 Daily · #77 Global",
+        "monthlyListeners": "48,945,740",
+        "listenersStatus": "-69,755 Daily · #77 Global",
         "totalFollowers": "56,944,814",
         "followersLabel": "Peak Monthly Listeners",
         "followersStatus": "Peak #42 Global",
-        "totalStreams": "9,142,533,614",
-        "streamsToday": "+6,965,794 Today"
+        "totalStreams": "9,148,878,363",
+        "streamsToday": "+6,411,972 Today"
       },
       "dailySongs": [
         {
@@ -19166,200 +19166,200 @@
           "title": "like JENNIE",
           "trackId": "6nWWuodRc3aJS7aLrflaqF",
           "spotifyUrl": "https://open.spotify.com/track/6nWWuodRc3aJS7aLrflaqF",
-          "totalStreams": "993,817,225 total streams",
-          "dailyStreams": "645,043"
+          "totalStreams": "994,417,665 total streams",
+          "dailyStreams": "600,440"
         },
         {
           "rank": "#2",
-          "title": "Power Trip (from GTAVI: The Album)",
-          "trackId": "1cyE4XiRueT0ANCp3CuJOK",
-          "spotifyUrl": "https://open.spotify.com/track/1cyE4XiRueT0ANCp3CuJOK",
-          "totalStreams": "8,554,236 total streams",
-          "dailyStreams": "304,225"
-        },
-        {
-          "rank": "#3",
           "title": "Less than a Lover",
           "trackId": "0wufuctL2khYg953rfil7P",
           "spotifyUrl": "https://open.spotify.com/track/0wufuctL2khYg953rfil7P",
-          "totalStreams": "93,689,732 total streams",
-          "dailyStreams": "279,813"
+          "totalStreams": "93,953,739 total streams",
+          "dailyStreams": "264,007"
+        },
+        {
+          "rank": "#3",
+          "title": "Power Trip (from GTAVI: The Album)",
+          "trackId": "1cyE4XiRueT0ANCp3CuJOK",
+          "spotifyUrl": "https://open.spotify.com/track/1cyE4XiRueT0ANCp3CuJOK",
+          "totalStreams": "8,810,814 total streams",
+          "dailyStreams": "256,578"
         },
         {
           "rank": "#4",
           "title": "Mantra",
           "trackId": "1LxKNQwwe3rRiJEemeBpKE",
           "spotifyUrl": "https://open.spotify.com/track/1LxKNQwwe3rRiJEemeBpKE",
-          "totalStreams": "602,997,051 total streams",
-          "dailyStreams": "241,541"
+          "totalStreams": "603,220,940 total streams",
+          "dailyStreams": "223,889"
         },
         {
           "rank": "#5",
           "title": "Seoul City",
           "trackId": "4zUob9iYFS9TgAR0hgo5pR",
           "spotifyUrl": "https://open.spotify.com/track/4zUob9iYFS9TgAR0hgo5pR",
-          "totalStreams": "229,578,812 total streams",
-          "dailyStreams": "222,252"
+          "totalStreams": "229,796,783 total streams",
+          "dailyStreams": "217,971"
         },
         {
           "rank": "#6",
           "title": "ExtraL (feat. Doechii)",
           "trackId": "5tvGYulaLY9BuSk18WWAF4",
           "spotifyUrl": "https://open.spotify.com/track/5tvGYulaLY9BuSk18WWAF4",
-          "totalStreams": "366,974,034 total streams",
-          "dailyStreams": "202,267"
+          "totalStreams": "367,159,972 total streams",
+          "dailyStreams": "185,938"
         },
         {
           "rank": "#7",
           "title": "FALLEN ANGEL",
           "trackId": "75QkBCdRc5DGgcyPiVSg4b",
           "spotifyUrl": "https://open.spotify.com/track/75QkBCdRc5DGgcyPiVSg4b",
-          "totalStreams": "45,082,428 total streams",
-          "dailyStreams": "186,426"
+          "totalStreams": "45,261,051 total streams",
+          "dailyStreams": "178,623"
         },
         {
           "rank": "#8",
           "title": "SOLO",
           "trackId": "2wVDWtLKXunswWecARNILj",
           "spotifyUrl": "https://open.spotify.com/track/2wVDWtLKXunswWecARNILj",
-          "totalStreams": "810,239,799 total streams",
-          "dailyStreams": "138,935"
+          "totalStreams": "810,371,327 total streams",
+          "dailyStreams": "131,528"
         },
         {
           "rank": "#9",
           "title": "Handlebars (feat. Dua Lipa)",
           "trackId": "5eutB2O8MLQjPJmAlYvxXC",
           "spotifyUrl": "https://open.spotify.com/track/5eutB2O8MLQjPJmAlYvxXC",
-          "totalStreams": "238,533,305 total streams",
-          "dailyStreams": "131,342"
+          "totalStreams": "238,659,584 total streams",
+          "dailyStreams": "126,279"
         },
         {
           "rank": "#10",
           "title": "Love Hangover (feat. Dominic Fike)",
           "trackId": "4uQww16BydWb2aOOjkySPU",
           "spotifyUrl": "https://open.spotify.com/track/4uQww16BydWb2aOOjkySPU",
-          "totalStreams": "257,792,340 total streams",
-          "dailyStreams": "113,973"
+          "totalStreams": "257,900,831 total streams",
+          "dailyStreams": "108,491"
         },
         {
           "rank": "#11",
           "title": "HEAVEN",
           "trackId": "6uhCnqc4Tncn1vqkuGubPO",
           "spotifyUrl": "https://open.spotify.com/track/6uhCnqc4Tncn1vqkuGubPO",
-          "totalStreams": "30,591,401 total streams",
-          "dailyStreams": "107,914"
+          "totalStreams": "30,692,008 total streams",
+          "dailyStreams": "100,607"
         },
         {
           "rank": "#12",
           "title": "ZEN",
           "trackId": "5YDvvDYBSdKnilCCnBYfnA",
           "spotifyUrl": "https://open.spotify.com/track/5YDvvDYBSdKnilCCnBYfnA",
-          "totalStreams": "121,767,182 total streams",
-          "dailyStreams": "98,513"
+          "totalStreams": "121,860,636 total streams",
+          "dailyStreams": "93,454"
         },
         {
           "rank": "#13",
           "title": "You & Me",
           "trackId": "6gcuJpHu0Ey30D5WR76y98",
           "spotifyUrl": "https://open.spotify.com/track/6gcuJpHu0Ey30D5WR76y98",
-          "totalStreams": "363,243,052 total streams",
-          "dailyStreams": "91,495"
+          "totalStreams": "363,331,117 total streams",
+          "dailyStreams": "88,065"
         },
         {
           "rank": "#14",
           "title": "with the IE (way up)",
           "trackId": "4DyHBaYWktncfNGhu6vIaD",
           "spotifyUrl": "https://open.spotify.com/track/4DyHBaYWktncfNGhu6vIaD",
-          "totalStreams": "117,808,540 total streams",
-          "dailyStreams": "82,315"
+          "totalStreams": "117,885,882 total streams",
+          "dailyStreams": "77,342"
         },
         {
           "rank": "#15",
           "title": "like JENNIE - Extended Remix",
           "trackId": "1053UWA7fTbVLxBX8R9ClO",
           "spotifyUrl": "https://open.spotify.com/track/1053UWA7fTbVLxBX8R9ClO",
-          "totalStreams": "30,973,667 total streams",
-          "dailyStreams": "76,342"
+          "totalStreams": "31,044,618 total streams",
+          "dailyStreams": "70,951"
         },
         {
           "rank": "#16",
           "title": "start a war",
           "trackId": "1mRsNd8abTwQIvAaBEPJL9",
           "spotifyUrl": "https://open.spotify.com/track/1mRsNd8abTwQIvAaBEPJL9",
-          "totalStreams": "88,361,893 total streams",
-          "dailyStreams": "69,852"
+          "totalStreams": "88,427,236 total streams",
+          "dailyStreams": "65,343"
         },
         {
           "rank": "#17",
           "title": "Damn Right (feat. Childish Gambino & Kali Uchis)",
           "trackId": "6Rcx8vhVlMbUSpLyD7W0UX",
           "spotifyUrl": "https://open.spotify.com/track/6Rcx8vhVlMbUSpLyD7W0UX",
-          "totalStreams": "109,204,004 total streams",
-          "dailyStreams": "66,441"
+          "totalStreams": "109,266,386 total streams",
+          "dailyStreams": "62,382"
         },
         {
           "rank": "#18",
           "title": "Someone to Hold (from the Netflix Film \"Steps\")",
           "trackId": "41GdHxKlxBzXZde4io6tbz",
           "spotifyUrl": "https://open.spotify.com/track/41GdHxKlxBzXZde4io6tbz",
-          "totalStreams": "5,639,664 total streams",
-          "dailyStreams": "66,287"
+          "totalStreams": "5,698,746 total streams",
+          "dailyStreams": "59,082"
         },
         {
           "rank": "#19",
           "title": "Starlight",
           "trackId": "5iTZPU2pp9rzHeZrJ3hqRq",
           "spotifyUrl": "https://open.spotify.com/track/5iTZPU2pp9rzHeZrJ3hqRq",
-          "totalStreams": "52,674,247 total streams",
-          "dailyStreams": "37,874"
+          "totalStreams": "52,710,071 total streams",
+          "dailyStreams": "35,824"
         },
         {
           "rank": "#20",
           "title": "Filter",
           "trackId": "6ZTBPObroUwS2p3LDpmq1F",
           "spotifyUrl": "https://open.spotify.com/track/6ZTBPObroUwS2p3LDpmq1F",
-          "totalStreams": "54,145,582 total streams",
-          "dailyStreams": "37,782"
+          "totalStreams": "54,181,357 total streams",
+          "dailyStreams": "35,775"
         },
         {
           "rank": "#21",
           "title": "twin",
           "trackId": "6vUlAOoP5qqS3nPQmyc0Yc",
           "spotifyUrl": "https://open.spotify.com/track/6vUlAOoP5qqS3nPQmyc0Yc",
-          "totalStreams": "50,889,068 total streams",
-          "dailyStreams": "35,443"
+          "totalStreams": "50,921,834 total streams",
+          "dailyStreams": "32,766"
         },
         {
           "rank": "#22",
           "title": "You & Me (Coachella ver.)",
           "trackId": "0Vz146N2GxkVJw4kSGXrNi",
           "spotifyUrl": "https://open.spotify.com/track/0Vz146N2GxkVJw4kSGXrNi",
-          "totalStreams": "119,727,039 total streams",
-          "dailyStreams": "29,644"
+          "totalStreams": "119,754,809 total streams",
+          "dailyStreams": "27,770"
         },
         {
           "rank": "#23",
           "title": "F.T.S.",
           "trackId": "1iRIdATb1I276VdKK7JVAB",
           "spotifyUrl": "https://open.spotify.com/track/1iRIdATb1I276VdKK7JVAB",
-          "totalStreams": "37,747,977 total streams",
-          "dailyStreams": "24,409"
+          "totalStreams": "37,770,720 total streams",
+          "dailyStreams": "22,743"
         },
         {
           "rank": "#24",
           "title": "Intro : JANE with FKJ",
           "trackId": "0eWDLVMI5mB2x3WWOjL6uu",
           "spotifyUrl": "https://open.spotify.com/track/0eWDLVMI5mB2x3WWOjL6uu",
-          "totalStreams": "38,757,792 total streams",
-          "dailyStreams": "23,841"
+          "totalStreams": "38,779,873 total streams",
+          "dailyStreams": "22,081"
         },
         {
           "rank": "#25",
           "title": "like JENNIE - EDM Remix",
           "trackId": "7L0dopNg5r1I6OHcVpA47E",
           "spotifyUrl": "https://open.spotify.com/track/7L0dopNg5r1I6OHcVpA47E",
-          "totalStreams": "12,990,343 total streams",
-          "dailyStreams": "17,116"
+          "totalStreams": "13,005,900 total streams",
+          "dailyStreams": "15,557"
         }
       ],
       "allSongs": [
@@ -19369,14 +19369,14 @@
           "spotifyUrl": "https://open.spotify.com/track/6nWWuodRc3aJS7aLrflaqF"
         },
         {
-          "title": "Power Trip (from GTAVI: The Album)",
-          "trackId": "1cyE4XiRueT0ANCp3CuJOK",
-          "spotifyUrl": "https://open.spotify.com/track/1cyE4XiRueT0ANCp3CuJOK"
-        },
-        {
           "title": "Less than a Lover",
           "trackId": "0wufuctL2khYg953rfil7P",
           "spotifyUrl": "https://open.spotify.com/track/0wufuctL2khYg953rfil7P"
+        },
+        {
+          "title": "Power Trip (from GTAVI: The Album)",
+          "trackId": "1cyE4XiRueT0ANCp3CuJOK",
+          "spotifyUrl": "https://open.spotify.com/track/1cyE4XiRueT0ANCp3CuJOK"
         },
         {
           "title": "Mantra",
@@ -26123,19 +26123,19 @@
           }
         ]
       },
-      "lastUpdated": "2026-12-06",
+      "lastUpdated": "2026-12-07",
       "playlistId": "37i9dQZF1DWT43b6u5hZFk",
       "spotifyArtistId": "250b0Wlc5Vk0CoUsaCY84M"
     },
     "rose": {
       "artistStats": {
-        "monthlyListeners": "23,118,027",
-        "listenersStatus": "10,797 Daily · #376 Global",
+        "monthlyListeners": "23,123,140",
+        "listenersStatus": "5,113 Daily · #377 Global",
         "totalFollowers": "71,124,800",
         "followersLabel": "Peak Monthly Listeners",
         "followersStatus": "Peak #17 Global",
-        "totalStreams": "6,058,086,197",
-        "streamsToday": "+2,962,464 Today"
+        "totalStreams": "6,060,827,147",
+        "streamsToday": "+2,788,976 Today"
       },
       "dailySongs": [
         {
@@ -26143,136 +26143,136 @@
           "title": "APT.",
           "trackId": "4wJ5Qq0jBN4ajy7ouZIV1c",
           "spotifyUrl": "https://open.spotify.com/track/4wJ5Qq0jBN4ajy7ouZIV1c",
-          "totalStreams": "2,733,674,253 total streams",
-          "dailyStreams": "1,239,070"
+          "totalStreams": "2,734,753,422 total streams",
+          "dailyStreams": "1,079,169"
         },
         {
           "rank": "#2",
           "title": "toxic till the end",
           "trackId": "1z5ebC9238uGoBgzYyvGpQ",
           "spotifyUrl": "https://open.spotify.com/track/1z5ebC9238uGoBgzYyvGpQ",
-          "totalStreams": "505,970,389 total streams",
-          "dailyStreams": "304,825"
+          "totalStreams": "506,265,221 total streams",
+          "dailyStreams": "294,832"
         },
         {
           "rank": "#3",
           "title": "number one girl",
           "trackId": "1lcBt7LoEikqYmhUoa2cez",
           "spotifyUrl": "https://open.spotify.com/track/1lcBt7LoEikqYmhUoa2cez",
-          "totalStreams": "385,080,290 total streams",
-          "dailyStreams": "252,752"
+          "totalStreams": "385,335,512 total streams",
+          "dailyStreams": "255,222"
         },
         {
           "rank": "#4",
           "title": "new trick",
           "trackId": "5GKBPdWbW4RQtx9VkQ6xKO",
           "spotifyUrl": "https://open.spotify.com/track/5GKBPdWbW4RQtx9VkQ6xKO",
-          "totalStreams": "27,766,597 total streams",
-          "dailyStreams": "151,608"
+          "totalStreams": "27,906,523 total streams",
+          "dailyStreams": "139,926"
         },
         {
           "rank": "#5",
           "title": "Messy (From F1® The Movie)",
           "trackId": "6Wobsw9uZ0D0xkfOjxXSq9",
           "spotifyUrl": "https://open.spotify.com/track/6Wobsw9uZ0D0xkfOjxXSq9",
-          "totalStreams": "212,441,045 total streams",
-          "dailyStreams": "129,140"
+          "totalStreams": "212,564,896 total streams",
+          "dailyStreams": "123,851"
         },
         {
           "rank": "#6",
           "title": "stay a little longer",
           "trackId": "5OdI6v2L7Aez4cclpbojiZ",
           "spotifyUrl": "https://open.spotify.com/track/5OdI6v2L7Aez4cclpbojiZ",
-          "totalStreams": "122,690,331 total streams",
-          "dailyStreams": "98,911"
+          "totalStreams": "122,790,761 total streams",
+          "dailyStreams": "100,430"
         },
         {
           "rank": "#7",
-          "title": "On The Ground",
-          "trackId": "2pn8dNVSpYnAtlKFC8Q0DJ",
-          "spotifyUrl": "https://open.spotify.com/track/2pn8dNVSpYnAtlKFC8Q0DJ",
-          "totalStreams": "602,729,746 total streams",
-          "dailyStreams": "98,768"
-        },
-        {
-          "rank": "#8",
           "title": "Gone",
           "trackId": "2dHoVW9AxJVSRebPRyV2aA",
           "spotifyUrl": "https://open.spotify.com/track/2dHoVW9AxJVSRebPRyV2aA",
-          "totalStreams": "484,036,776 total streams",
-          "dailyStreams": "98,702"
+          "totalStreams": "484,135,857 total streams",
+          "dailyStreams": "99,081"
+        },
+        {
+          "rank": "#8",
+          "title": "On The Ground",
+          "trackId": "2pn8dNVSpYnAtlKFC8Q0DJ",
+          "spotifyUrl": "https://open.spotify.com/track/2pn8dNVSpYnAtlKFC8Q0DJ",
+          "totalStreams": "602,826,295 total streams",
+          "dailyStreams": "96,549"
         },
         {
           "rank": "#9",
-          "title": "3am",
-          "trackId": "3y4q6bBdbXsTIaPiwiiUfy",
-          "spotifyUrl": "https://open.spotify.com/track/3y4q6bBdbXsTIaPiwiiUfy",
-          "totalStreams": "106,291,552 total streams",
-          "dailyStreams": "81,998"
-        },
-        {
-          "rank": "#10",
-          "title": "drinks or coffee",
-          "trackId": "3fpWkbEZMP1BgOOfymwoaS",
-          "spotifyUrl": "https://open.spotify.com/track/3fpWkbEZMP1BgOOfymwoaS",
-          "totalStreams": "150,800,058 total streams",
-          "dailyStreams": "79,256"
-        },
-        {
-          "rank": "#11",
           "title": "two years",
           "trackId": "4HxGH28DitgAuuKpEVrLzN",
           "spotifyUrl": "https://open.spotify.com/track/4HxGH28DitgAuuKpEVrLzN",
-          "totalStreams": "103,038,724 total streams",
-          "dailyStreams": "74,193"
+          "totalStreams": "103,121,997 total streams",
+          "dailyStreams": "83,273"
+        },
+        {
+          "rank": "#10",
+          "title": "3am",
+          "trackId": "3y4q6bBdbXsTIaPiwiiUfy",
+          "spotifyUrl": "https://open.spotify.com/track/3y4q6bBdbXsTIaPiwiiUfy",
+          "totalStreams": "106,373,657 total streams",
+          "dailyStreams": "82,105"
+        },
+        {
+          "rank": "#11",
+          "title": "drinks or coffee",
+          "trackId": "3fpWkbEZMP1BgOOfymwoaS",
+          "spotifyUrl": "https://open.spotify.com/track/3fpWkbEZMP1BgOOfymwoaS",
+          "totalStreams": "150,881,056 total streams",
+          "dailyStreams": "80,998"
         },
         {
           "rank": "#12",
           "title": "gameboy",
           "trackId": "77n3jFGqPPxYrEGwrWylNv",
           "spotifyUrl": "https://open.spotify.com/track/77n3jFGqPPxYrEGwrWylNv",
-          "totalStreams": "98,448,406 total streams",
-          "dailyStreams": "54,160"
+          "totalStreams": "98,505,418 total streams",
+          "dailyStreams": "57,012"
         },
         {
           "rank": "#13",
           "title": "too bad for us",
           "trackId": "3tDF6qjNrabjnb23RB2rpa",
           "spotifyUrl": "https://open.spotify.com/track/3tDF6qjNrabjnb23RB2rpa",
-          "totalStreams": "63,275,671 total streams",
-          "dailyStreams": "38,414"
+          "totalStreams": "63,317,225 total streams",
+          "dailyStreams": "41,554"
         },
         {
           "rank": "#14",
           "title": "dance all night",
           "trackId": "50aQbgfdydBXABx2gATQHn",
           "spotifyUrl": "https://open.spotify.com/track/50aQbgfdydBXABx2gATQHn",
-          "totalStreams": "62,704,688 total streams",
-          "dailyStreams": "36,336"
+          "totalStreams": "62,742,319 total streams",
+          "dailyStreams": "37,631"
         },
         {
           "rank": "#15",
           "title": "call it the end",
           "trackId": "5a3tLTGA0HIDtrvnszXXBN",
           "spotifyUrl": "https://open.spotify.com/track/5a3tLTGA0HIDtrvnszXXBN",
-          "totalStreams": "51,699,304 total streams",
-          "dailyStreams": "31,847"
+          "totalStreams": "51,733,521 total streams",
+          "dailyStreams": "34,217"
         },
         {
           "rank": "#16",
           "title": "not the same",
           "trackId": "67siqMtQTGPpJZI4Dz8OpM",
           "spotifyUrl": "https://open.spotify.com/track/67siqMtQTGPpJZI4Dz8OpM",
-          "totalStreams": "49,931,433 total streams",
-          "dailyStreams": "28,225"
+          "totalStreams": "49,962,147 total streams",
+          "dailyStreams": "30,714"
         },
         {
           "rank": "#17",
           "title": "Gone - Live",
           "trackId": "5lnmMdUf1ifC0Oa8wsKuyW",
           "spotifyUrl": "https://open.spotify.com/track/5lnmMdUf1ifC0Oa8wsKuyW",
-          "totalStreams": "31,289,270 total streams",
-          "dailyStreams": "5,675"
+          "totalStreams": "31,294,823 total streams",
+          "dailyStreams": "5,553"
         }
       ],
       "allSongs": [
@@ -26307,14 +26307,19 @@
           "spotifyUrl": "https://open.spotify.com/track/5OdI6v2L7Aez4cclpbojiZ"
         },
         {
+          "title": "Gone",
+          "trackId": "2dHoVW9AxJVSRebPRyV2aA",
+          "spotifyUrl": "https://open.spotify.com/track/2dHoVW9AxJVSRebPRyV2aA"
+        },
+        {
           "title": "On The Ground",
           "trackId": "2pn8dNVSpYnAtlKFC8Q0DJ",
           "spotifyUrl": "https://open.spotify.com/track/2pn8dNVSpYnAtlKFC8Q0DJ"
         },
         {
-          "title": "Gone",
-          "trackId": "2dHoVW9AxJVSRebPRyV2aA",
-          "spotifyUrl": "https://open.spotify.com/track/2dHoVW9AxJVSRebPRyV2aA"
+          "title": "two years",
+          "trackId": "4HxGH28DitgAuuKpEVrLzN",
+          "spotifyUrl": "https://open.spotify.com/track/4HxGH28DitgAuuKpEVrLzN"
         },
         {
           "title": "3am",
@@ -26325,11 +26330,6 @@
           "title": "drinks or coffee",
           "trackId": "3fpWkbEZMP1BgOOfymwoaS",
           "spotifyUrl": "https://open.spotify.com/track/3fpWkbEZMP1BgOOfymwoaS"
-        },
-        {
-          "title": "two years",
-          "trackId": "4HxGH28DitgAuuKpEVrLzN",
-          "spotifyUrl": "https://open.spotify.com/track/4HxGH28DitgAuuKpEVrLzN"
         },
         {
           "title": "gameboy",
@@ -30092,19 +30092,19 @@
           }
         ]
       },
-      "lastUpdated": "2026-12-06",
+      "lastUpdated": "2026-12-07",
       "playlistId": "37i9dQZF1DZ06evO1Sq3v3",
       "spotifyArtistId": "3eVa5w3URK5duf6eyVDbu9"
     },
     "lisa": {
       "artistStats": {
-        "monthlyListeners": "17,856,568",
-        "listenersStatus": "-4,620 Daily · #570 Global",
+        "monthlyListeners": "17,878,705",
+        "listenersStatus": "22,137 Daily · #570 Global",
         "totalFollowers": "26,847,435",
         "followersLabel": "Peak Monthly Listeners",
         "followersStatus": "Peak #191 Global",
-        "totalStreams": "5,895,884,160",
-        "streamsToday": "+3,691,167 Today"
+        "totalStreams": "5,899,586,912",
+        "streamsToday": "+3,502,762 Today"
       },
       "dailySongs": [
         {
@@ -30112,200 +30112,200 @@
           "title": "SaWaDiKa",
           "trackId": "0UECk3l1544vRUzYoZO5gI",
           "spotifyUrl": "https://open.spotify.com/track/0UECk3l1544vRUzYoZO5gI",
-          "totalStreams": "138,180,410 total streams",
-          "dailyStreams": "941,190"
+          "totalStreams": "139,092,690 total streams",
+          "dailyStreams": "912,280"
         },
         {
           "rank": "#2",
           "title": "Tarantino",
           "trackId": "3bgnrHHwyYRtz3ykzAVImy",
           "spotifyUrl": "https://open.spotify.com/track/3bgnrHHwyYRtz3ykzAVImy",
-          "totalStreams": "36,730,198 total streams",
-          "dailyStreams": "358,018"
+          "totalStreams": "37,067,409 total streams",
+          "dailyStreams": "337,211"
         },
         {
           "rank": "#3",
           "title": "Rockstar",
           "trackId": "65ZihkVQO3KqPj7ZKxmcev",
           "spotifyUrl": "https://open.spotify.com/track/65ZihkVQO3KqPj7ZKxmcev",
-          "totalStreams": "660,270,803 total streams",
-          "dailyStreams": "260,427"
+          "totalStreams": "660,524,360 total streams",
+          "dailyStreams": "253,557"
         },
         {
           "rank": "#4",
           "title": "MONEY",
           "trackId": "7hU3IHwjX150XLoTVmjD0q",
           "spotifyUrl": "https://open.spotify.com/track/7hU3IHwjX150XLoTVmjD0q",
-          "totalStreams": "1,454,550,413 total streams",
-          "dailyStreams": "212,673"
+          "totalStreams": "1,454,752,737 total streams",
+          "dailyStreams": "202,324"
         },
         {
           "rank": "#5",
-          "title": "Leave With Me",
-          "trackId": "6SDT6lj8sVzFK0o8UI2Y2G",
-          "spotifyUrl": "https://open.spotify.com/track/6SDT6lj8sVzFK0o8UI2Y2G",
-          "totalStreams": "5,881,873 total streams",
-          "dailyStreams": "198,353"
-        },
-        {
-          "rank": "#6",
           "title": "Born Again (feat. Doja Cat & RAYE)",
           "trackId": "7KNmIjcmGJIBrhP2s5Vioe",
           "spotifyUrl": "https://open.spotify.com/track/7KNmIjcmGJIBrhP2s5Vioe",
-          "totalStreams": "409,874,075 total streams",
-          "dailyStreams": "188,688"
+          "totalStreams": "410,049,361 total streams",
+          "dailyStreams": "175,286"
+        },
+        {
+          "rank": "#6",
+          "title": "Leave With Me",
+          "trackId": "6SDT6lj8sVzFK0o8UI2Y2G",
+          "spotifyUrl": "https://open.spotify.com/track/6SDT6lj8sVzFK0o8UI2Y2G",
+          "totalStreams": "6,056,616 total streams",
+          "dailyStreams": "174,743"
         },
         {
           "rank": "#7",
           "title": "Dream",
           "trackId": "78w38QMvXYulFfP6AKFVdk",
           "spotifyUrl": "https://open.spotify.com/track/78w38QMvXYulFfP6AKFVdk",
-          "totalStreams": "115,803,996 total streams",
-          "dailyStreams": "126,794"
+          "totalStreams": "115,930,895 total streams",
+          "dailyStreams": "126,899"
         },
         {
           "rank": "#8",
           "title": "Moonlit Floor (Kiss Me)",
           "trackId": "3YfHR9NFs5dJP82s5Y0dum",
           "spotifyUrl": "https://open.spotify.com/track/3YfHR9NFs5dJP82s5Y0dum",
-          "totalStreams": "454,088,126 total streams",
-          "dailyStreams": "122,915"
+          "totalStreams": "454,203,374 total streams",
+          "dailyStreams": "115,248"
         },
         {
           "rank": "#9",
           "title": "New Woman (feat. ROSALÍA)",
           "trackId": "5UmfBGfRJgjZ8CdhgffabQ",
           "spotifyUrl": "https://open.spotify.com/track/5UmfBGfRJgjZ8CdhgffabQ",
-          "totalStreams": "433,227,712 total streams",
-          "dailyStreams": "119,944"
+          "totalStreams": "433,337,372 total streams",
+          "dailyStreams": "109,660"
         },
         {
           "rank": "#10",
           "title": "LALISA",
           "trackId": "7uQZVznj0uQOGC9KhV2Mg6",
           "spotifyUrl": "https://open.spotify.com/track/7uQZVznj0uQOGC9KhV2Mg6",
-          "totalStreams": "663,009,577 total streams",
-          "dailyStreams": "112,809"
+          "totalStreams": "663,115,285 total streams",
+          "dailyStreams": "105,708"
         },
         {
           "rank": "#11",
-          "title": "Sweat",
-          "trackId": "2dvKssoXPLt3RwTEGCIdGd",
-          "spotifyUrl": "https://open.spotify.com/track/2dvKssoXPLt3RwTEGCIdGd",
-          "totalStreams": "9,924,641 total streams",
-          "dailyStreams": "91,985"
-        },
-        {
-          "rank": "#12",
           "title": "Cut U Off",
           "trackId": "4NOZnyEKqujVEhHYobZfrk",
           "spotifyUrl": "https://open.spotify.com/track/4NOZnyEKqujVEhHYobZfrk",
-          "totalStreams": "10,275,480 total streams",
-          "dailyStreams": "90,569"
+          "totalStreams": "10,363,601 total streams",
+          "dailyStreams": "88,121"
+        },
+        {
+          "rank": "#12",
+          "title": "Sweat",
+          "trackId": "2dvKssoXPLt3RwTEGCIdGd",
+          "spotifyUrl": "https://open.spotify.com/track/2dvKssoXPLt3RwTEGCIdGd",
+          "totalStreams": "10,012,025 total streams",
+          "dailyStreams": "87,384"
         },
         {
           "rank": "#13",
           "title": "V12",
           "trackId": "5Uexd0lzW1yRLgjlUqi3Uc",
           "spotifyUrl": "https://open.spotify.com/track/5Uexd0lzW1yRLgjlUqi3Uc",
-          "totalStreams": "8,934,477 total streams",
-          "dailyStreams": "76,046"
+          "totalStreams": "9,006,190 total streams",
+          "dailyStreams": "71,713"
         },
         {
           "rank": "#14",
           "title": "Cobra",
           "trackId": "6esE3NNWOh6qiQSo4I62Lv",
           "spotifyUrl": "https://open.spotify.com/track/6esE3NNWOh6qiQSo4I62Lv",
-          "totalStreams": "8,370,964 total streams",
-          "dailyStreams": "70,066"
+          "totalStreams": "8,438,460 total streams",
+          "dailyStreams": "67,496"
         },
         {
           "rank": "#15",
           "title": "Goals",
           "trackId": "3hdGyxmW0eNskNwTwmXOIQ",
           "spotifyUrl": "https://open.spotify.com/track/3hdGyxmW0eNskNwTwmXOIQ",
-          "totalStreams": "50,661,398 total streams",
-          "dailyStreams": "61,103"
+          "totalStreams": "50,714,799 total streams",
+          "dailyStreams": "53,401"
         },
         {
           "rank": "#16",
           "title": "Moonlit Floor (Kiss Me) - Santa Baby Remix",
           "trackId": "2Dtev1Evm1XyyTRhb6UaD8",
           "spotifyUrl": "https://open.spotify.com/track/2Dtev1Evm1XyyTRhb6UaD8",
-          "totalStreams": "12,545,660 total streams",
-          "dailyStreams": "48,299"
+          "totalStreams": "12,595,713 total streams",
+          "dailyStreams": "50,053"
         },
         {
           "rank": "#17",
           "title": "FXCK UP THE WORLD (Vixi Solo Version)",
           "trackId": "6a3HxWNiBhr3tNYoqaCbLt",
           "spotifyUrl": "https://open.spotify.com/track/6a3HxWNiBhr3tNYoqaCbLt",
-          "totalStreams": "58,634,866 total streams",
-          "dailyStreams": "44,211"
+          "totalStreams": "58,677,749 total streams",
+          "dailyStreams": "42,883"
         },
         {
           "rank": "#18",
           "title": "FXCK UP THE WORLD (feat. Future)",
           "trackId": "4rBRRLgdB9DYJhqA9uVcWt",
           "spotifyUrl": "https://open.spotify.com/track/4rBRRLgdB9DYJhqA9uVcWt",
-          "totalStreams": "117,819,225 total streams",
-          "dailyStreams": "43,468"
+          "totalStreams": "117,860,338 total streams",
+          "dailyStreams": "41,113"
         },
         {
           "rank": "#19",
           "title": "Lifestyle",
           "trackId": "5cmP0BuMRba0q0pwN7eI6u",
           "spotifyUrl": "https://open.spotify.com/track/5cmP0BuMRba0q0pwN7eI6u",
-          "totalStreams": "57,314,060 total streams",
-          "dailyStreams": "43,358"
+          "totalStreams": "57,354,839 total streams",
+          "dailyStreams": "40,779"
         },
         {
           "rank": "#20",
           "title": "Chill",
           "trackId": "1QIUF20HdqMA0CJvkBOHNb",
           "spotifyUrl": "https://open.spotify.com/track/1QIUF20HdqMA0CJvkBOHNb",
-          "totalStreams": "82,671,643 total streams",
-          "dailyStreams": "42,651"
+          "totalStreams": "82,710,007 total streams",
+          "dailyStreams": "38,364"
         },
         {
           "rank": "#21",
           "title": "Elastigirl",
           "trackId": "5hv6DLR5Vr5dVk4ahNBoDU",
           "spotifyUrl": "https://open.spotify.com/track/5hv6DLR5Vr5dVk4ahNBoDU",
-          "totalStreams": "45,565,590 total streams",
-          "dailyStreams": "37,739"
+          "totalStreams": "45,600,839 total streams",
+          "dailyStreams": "35,249"
         },
         {
           "rank": "#22",
           "title": "When I'm With You (feat. Tyla)",
           "trackId": "4JxY3pNkxMKHjrPiOGQqcQ",
           "spotifyUrl": "https://open.spotify.com/track/4JxY3pNkxMKHjrPiOGQqcQ",
-          "totalStreams": "64,419,421 total streams",
-          "dailyStreams": "35,177"
+          "totalStreams": "64,452,905 total streams",
+          "dailyStreams": "33,484"
         },
         {
           "rank": "#23",
           "title": "Thunder",
           "trackId": "4d3buGFeBDfll8IpoMRCQn",
           "spotifyUrl": "https://open.spotify.com/track/4d3buGFeBDfll8IpoMRCQn",
-          "totalStreams": "44,851,170 total streams",
-          "dailyStreams": "31,949"
+          "totalStreams": "44,883,152 total streams",
+          "dailyStreams": "31,982"
         },
         {
           "rank": "#24",
           "title": "BADGRRRL",
           "trackId": "5TXztZ5uNjv2XtUupk3i7w",
           "spotifyUrl": "https://open.spotify.com/track/5TXztZ5uNjv2XtUupk3i7w",
-          "totalStreams": "23,582,789 total streams",
-          "dailyStreams": "17,891"
+          "totalStreams": "23,599,898 total streams",
+          "dailyStreams": "17,109"
         },
         {
           "rank": "#25",
           "title": "Rapunzel (feat. Megan Thee Stallion)",
           "trackId": "03qZDQKRYZdjhKsQ5G5H0t",
           "spotifyUrl": "https://open.spotify.com/track/03qZDQKRYZdjhKsQ5G5H0t",
-          "totalStreams": "26,995,680 total streams",
-          "dailyStreams": "16,619"
+          "totalStreams": "27,012,081 total streams",
+          "dailyStreams": "16,401"
         }
       ],
       "allSongs": [
@@ -30330,14 +30330,14 @@
           "spotifyUrl": "https://open.spotify.com/track/7hU3IHwjX150XLoTVmjD0q"
         },
         {
-          "title": "Leave With Me",
-          "trackId": "6SDT6lj8sVzFK0o8UI2Y2G",
-          "spotifyUrl": "https://open.spotify.com/track/6SDT6lj8sVzFK0o8UI2Y2G"
-        },
-        {
           "title": "Born Again (feat. Doja Cat & RAYE)",
           "trackId": "7KNmIjcmGJIBrhP2s5Vioe",
           "spotifyUrl": "https://open.spotify.com/track/7KNmIjcmGJIBrhP2s5Vioe"
+        },
+        {
+          "title": "Leave With Me",
+          "trackId": "6SDT6lj8sVzFK0o8UI2Y2G",
+          "spotifyUrl": "https://open.spotify.com/track/6SDT6lj8sVzFK0o8UI2Y2G"
         },
         {
           "title": "Dream",
@@ -30360,14 +30360,14 @@
           "spotifyUrl": "https://open.spotify.com/track/7uQZVznj0uQOGC9KhV2Mg6"
         },
         {
-          "title": "Sweat",
-          "trackId": "2dvKssoXPLt3RwTEGCIdGd",
-          "spotifyUrl": "https://open.spotify.com/track/2dvKssoXPLt3RwTEGCIdGd"
-        },
-        {
           "title": "Cut U Off",
           "trackId": "4NOZnyEKqujVEhHYobZfrk",
           "spotifyUrl": "https://open.spotify.com/track/4NOZnyEKqujVEhHYobZfrk"
+        },
+        {
+          "title": "Sweat",
+          "trackId": "2dvKssoXPLt3RwTEGCIdGd",
+          "spotifyUrl": "https://open.spotify.com/track/2dvKssoXPLt3RwTEGCIdGd"
         },
         {
           "title": "V12",
@@ -30455,14 +30455,14 @@
           "spotifyUrl": "https://open.spotify.com/track/5b9Y4mNT08ZyHIcpwA22UW"
         },
         {
-          "title": "Rockstar - Slowed Down",
-          "trackId": "3cRVqcndSoWFjf3QNTDoNx",
-          "spotifyUrl": "https://open.spotify.com/track/3cRVqcndSoWFjf3QNTDoNx"
-        },
-        {
           "title": "Rockstar - Instrumental",
           "trackId": "64Wx8rvZgTwXgoVrapW1mj",
           "spotifyUrl": "https://open.spotify.com/track/64Wx8rvZgTwXgoVrapW1mj"
+        },
+        {
+          "title": "Rockstar - Slowed Down",
+          "trackId": "3cRVqcndSoWFjf3QNTDoNx",
+          "spotifyUrl": "https://open.spotify.com/track/3cRVqcndSoWFjf3QNTDoNx"
         },
         {
           "title": "Rockstar - Sped Up",
@@ -30470,7 +30470,7 @@
           "spotifyUrl": "https://open.spotify.com/track/7grL80WBzT5yxhpTkXIvJe"
         },
         {
-          "title": "Christmas Came Early698,068\nBorn Again (feat. Doja Cat & RAYE) - Purple Disco Machine Extended Mix",
+          "title": "Christmas Came Early945,656\nBorn Again (feat. Doja Cat & RAYE) - Purple Disco Machine Extended Mix",
           "trackId": "391cyQGBom3dN2oCqE5r62",
           "spotifyUrl": "https://open.spotify.com/track/391cyQGBom3dN2oCqE5r62"
         },
@@ -36194,7 +36194,7 @@
           }
         ]
       },
-      "lastUpdated": "2026-12-06",
+      "lastUpdated": "2026-12-07",
       "playlistId": "37i9dQZF1DX6Qxp9oxHPEB",
       "spotifyArtistId": "5L1lO4eRHmJ7a0Q6csE5cT"
     }
