@@ -1,126 +1,126 @@
 {
   "meta": {
-    "observedAt": "2026-12-11T04:58:09.254Z",
-    "chartTime": "2026.12.11 13:00 KST",
+    "observedAt": "2026-12-12T04:44:18.324Z",
+    "chartTime": "2026.12.12 13:00 KST",
     "totalRowsScanned": 100,
     "matchedCount": 4,
     "status": "verified"
   },
   "melonDailyCharts": {
     "group": {
-      "chartTime": "2026.12.11 13:00 KST",
+      "chartTime": "2026.12.12 13:00 KST",
       "artistStats": {
-        "monthlyListeners": "#57",
-        "listenersStatus": "toxic till the end · 2026.12.11 13:00 KST",
+        "monthlyListeners": "#54",
+        "listenersStatus": "toxic till the end · 2026.12.12 13:00 KST",
         "totalFollowers": "4 Tracks",
         "followersLabel": "In Melon Top 100",
         "followersStatus": "South Korea Real-Time",
         "totalStreams": "Top 100 Chart",
-        "streamsToday": "2026.12.11 13:00 KST"
+        "streamsToday": "2026.12.12 13:00 KST"
       },
       "dailySongs": [
         {
-          "rank": "#57",
+          "rank": "#54",
           "title": "toxic till the end — 로제 (ROSÉ)",
           "url": "https://www.melon.com/song/detail.htm?songId=38300904",
           "totalStreams": "Album: rosie · South Korea Melon Top 100",
-          "dailyStreams": "#57 Peak"
+          "dailyStreams": "#54 Peak"
         },
         {
-          "rank": "#82",
+          "rank": "#80",
           "title": "뛰어(JUMP) — BLACKPINK",
           "url": "https://www.melon.com/song/detail.htm?songId=39298775",
           "totalStreams": "Album: 뛰어(JUMP) · South Korea Melon Top 100",
-          "dailyStreams": "#82 Peak"
+          "dailyStreams": "#80 Peak"
         },
         {
           "rank": "#91",
-          "title": "like JENNIE — 제니 (JENNIE)",
-          "url": "https://www.melon.com/song/detail.htm?songId=38629386",
-          "totalStreams": "Album: Ruby · South Korea Melon Top 100",
-          "dailyStreams": "#91 Peak"
-        },
-        {
-          "rank": "#97",
           "title": "APT. — 로제 (ROSÉ)",
           "url": "https://www.melon.com/song/detail.htm?songId=38120327",
           "totalStreams": "Album: APT. · South Korea Melon Top 100",
-          "dailyStreams": "#97 Peak"
+          "dailyStreams": "#91 Peak"
+        },
+        {
+          "rank": "#93",
+          "title": "like JENNIE — 제니 (JENNIE)",
+          "url": "https://www.melon.com/song/detail.htm?songId=38629386",
+          "totalStreams": "Album: Ruby · South Korea Melon Top 100",
+          "dailyStreams": "#93 Peak"
         }
       ]
     },
     "jisoo": {
-      "chartTime": "2026.12.11 13:00 KST",
+      "chartTime": "2026.12.12 13:00 KST",
       "artistStats": {
         "monthlyListeners": "Not in Top 100",
-        "listenersStatus": "2026.12.11 13:00 KST",
+        "listenersStatus": "2026.12.12 13:00 KST",
         "totalFollowers": "0 Tracks",
         "followersLabel": "In Melon Top 100",
         "followersStatus": "South Korea Real-Time",
         "totalStreams": "Top 100 Chart",
-        "streamsToday": "2026.12.11 13:00 KST"
+        "streamsToday": "2026.12.12 13:00 KST"
       },
       "dailySongs": []
     },
     "jennie": {
-      "chartTime": "2026.12.11 13:00 KST",
+      "chartTime": "2026.12.12 13:00 KST",
       "artistStats": {
-        "monthlyListeners": "#91",
-        "listenersStatus": "like JENNIE · 2026.12.11 13:00 KST",
+        "monthlyListeners": "#93",
+        "listenersStatus": "like JENNIE · 2026.12.12 13:00 KST",
         "totalFollowers": "1 Track",
         "followersLabel": "In Melon Top 100",
         "followersStatus": "South Korea Real-Time",
         "totalStreams": "Top 100 Chart",
-        "streamsToday": "2026.12.11 13:00 KST"
+        "streamsToday": "2026.12.12 13:00 KST"
       },
       "dailySongs": [
         {
-          "rank": "#91",
+          "rank": "#93",
           "title": "like JENNIE — 제니 (JENNIE)",
           "url": "https://www.melon.com/song/detail.htm?songId=38629386",
           "totalStreams": "Album: Ruby · South Korea Melon Top 100",
-          "dailyStreams": "#91 Peak"
+          "dailyStreams": "#93 Peak"
         }
       ]
     },
     "rose": {
-      "chartTime": "2026.12.11 13:00 KST",
+      "chartTime": "2026.12.12 13:00 KST",
       "artistStats": {
-        "monthlyListeners": "#57",
-        "listenersStatus": "toxic till the end · 2026.12.11 13:00 KST",
+        "monthlyListeners": "#54",
+        "listenersStatus": "toxic till the end · 2026.12.12 13:00 KST",
         "totalFollowers": "2 Tracks",
         "followersLabel": "In Melon Top 100",
         "followersStatus": "South Korea Real-Time",
         "totalStreams": "Top 100 Chart",
-        "streamsToday": "2026.12.11 13:00 KST"
+        "streamsToday": "2026.12.12 13:00 KST"
       },
       "dailySongs": [
         {
-          "rank": "#57",
+          "rank": "#54",
           "title": "toxic till the end — 로제 (ROSÉ)",
           "url": "https://www.melon.com/song/detail.htm?songId=38300904",
           "totalStreams": "Album: rosie · South Korea Melon Top 100",
-          "dailyStreams": "#57 Peak"
+          "dailyStreams": "#54 Peak"
         },
         {
-          "rank": "#97",
+          "rank": "#91",
           "title": "APT. — 로제 (ROSÉ)",
           "url": "https://www.melon.com/song/detail.htm?songId=38120327",
           "totalStreams": "Album: APT. · South Korea Melon Top 100",
-          "dailyStreams": "#97 Peak"
+          "dailyStreams": "#91 Peak"
         }
       ]
     },
     "lisa": {
-      "chartTime": "2026.12.11 13:00 KST",
+      "chartTime": "2026.12.12 13:00 KST",
       "artistStats": {
         "monthlyListeners": "Not in Top 100",
-        "listenersStatus": "2026.12.11 13:00 KST",
+        "listenersStatus": "2026.12.12 13:00 KST",
         "totalFollowers": "0 Tracks",
         "followersLabel": "In Melon Top 100",
         "followersStatus": "South Korea Real-Time",
         "totalStreams": "Top 100 Chart",
-        "streamsToday": "2026.12.11 13:00 KST"
+        "streamsToday": "2026.12.12 13:00 KST"
       },
       "dailySongs": []
     }
