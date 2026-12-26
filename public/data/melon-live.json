@@ -1,90 +1,90 @@
 {
   "meta": {
-    "observedAt": "2026-12-25T03:45:53.622Z",
-    "chartTime": "2026.12.25 12:00 KST",
+    "observedAt": "2026-12-26T03:43:51.813Z",
+    "chartTime": "2026.12.26 12:00 KST",
     "totalRowsScanned": 100,
     "matchedCount": 1,
     "status": "verified"
   },
   "melonDailyCharts": {
     "group": {
-      "chartTime": "2026.12.25 12:00 KST",
+      "chartTime": "2026.12.26 12:00 KST",
       "artistStats": {
-        "monthlyListeners": "#76",
-        "listenersStatus": "toxic till the end · 2026.12.25 12:00 KST",
+        "monthlyListeners": "#66",
+        "listenersStatus": "toxic till the end · 2026.12.26 12:00 KST",
         "totalFollowers": "1 Track",
         "followersLabel": "In Melon Top 100",
         "followersStatus": "South Korea Real-Time",
         "totalStreams": "Top 100 Chart",
-        "streamsToday": "2026.12.25 12:00 KST"
+        "streamsToday": "2026.12.26 12:00 KST"
       },
       "dailySongs": [
         {
-          "rank": "#76",
+          "rank": "#66",
           "title": "toxic till the end — 로제 (ROSÉ)",
           "url": "https://www.melon.com/song/detail.htm?songId=38300904",
           "totalStreams": "Album: rosie · South Korea Melon Top 100",
-          "dailyStreams": "#76 Peak"
+          "dailyStreams": "#66 Peak"
         }
       ]
     },
     "jisoo": {
-      "chartTime": "2026.12.25 12:00 KST",
+      "chartTime": "2026.12.26 12:00 KST",
       "artistStats": {
         "monthlyListeners": "Not in Top 100",
-        "listenersStatus": "2026.12.25 12:00 KST",
+        "listenersStatus": "2026.12.26 12:00 KST",
         "totalFollowers": "0 Tracks",
         "followersLabel": "In Melon Top 100",
         "followersStatus": "South Korea Real-Time",
         "totalStreams": "Top 100 Chart",
-        "streamsToday": "2026.12.25 12:00 KST"
+        "streamsToday": "2026.12.26 12:00 KST"
       },
       "dailySongs": []
     },
     "jennie": {
-      "chartTime": "2026.12.25 12:00 KST",
+      "chartTime": "2026.12.26 12:00 KST",
       "artistStats": {
         "monthlyListeners": "Not in Top 100",
-        "listenersStatus": "2026.12.25 12:00 KST",
+        "listenersStatus": "2026.12.26 12:00 KST",
         "totalFollowers": "0 Tracks",
         "followersLabel": "In Melon Top 100",
         "followersStatus": "South Korea Real-Time",
         "totalStreams": "Top 100 Chart",
-        "streamsToday": "2026.12.25 12:00 KST"
+        "streamsToday": "2026.12.26 12:00 KST"
       },
       "dailySongs": []
     },
     "rose": {
-      "chartTime": "2026.12.25 12:00 KST",
+      "chartTime": "2026.12.26 12:00 KST",
       "artistStats": {
-        "monthlyListeners": "#76",
-        "listenersStatus": "toxic till the end · 2026.12.25 12:00 KST",
+        "monthlyListeners": "#66",
+        "listenersStatus": "toxic till the end · 2026.12.26 12:00 KST",
         "totalFollowers": "1 Track",
         "followersLabel": "In Melon Top 100",
         "followersStatus": "South Korea Real-Time",
         "totalStreams": "Top 100 Chart",
-        "streamsToday": "2026.12.25 12:00 KST"
+        "streamsToday": "2026.12.26 12:00 KST"
       },
       "dailySongs": [
         {
-          "rank": "#76",
+          "rank": "#66",
           "title": "toxic till the end — 로제 (ROSÉ)",
           "url": "https://www.melon.com/song/detail.htm?songId=38300904",
           "totalStreams": "Album: rosie · South Korea Melon Top 100",
-          "dailyStreams": "#76 Peak"
+          "dailyStreams": "#66 Peak"
         }
       ]
     },
     "lisa": {
-      "chartTime": "2026.12.25 12:00 KST",
+      "chartTime": "2026.12.26 12:00 KST",
       "artistStats": {
         "monthlyListeners": "Not in Top 100",
-        "listenersStatus": "2026.12.25 12:00 KST",
+        "listenersStatus": "2026.12.26 12:00 KST",
         "totalFollowers": "0 Tracks",
         "followersLabel": "In Melon Top 100",
         "followersStatus": "South Korea Real-Time",
         "totalStreams": "Top 100 Chart",
-        "streamsToday": "2026.12.25 12:00 KST"
+        "streamsToday": "2026.12.26 12:00 KST"
       },
       "dailySongs": []
     }
