@@ -1,13 +1,13 @@
 {
   "meta": {
-    "observedAt": "2026-12-31T19:13:36.552Z",
-    "countriesCount": 86,
+    "observedAt": "2027-01-01T04:30:55.790Z",
+    "countriesCount": 85,
     "status": "verified"
   },
   "availableCountries": [
-    "Algeria",
     "Australia",
     "Austria",
+    "Azerbaijan",
     "Belgium",
     "Belize",
     "Bhutan",
@@ -17,20 +17,23 @@
     "Cambodia",
     "Canada",
     "Cape Verde",
+    "Chad",
     "Chile",
     "China",
+    "Cyprus",
     "Czech Republic",
     "Denmark",
     "Dominican Republic",
     "Ecuador",
     "Estonia",
-    "Fiji",
     "Finland",
     "France",
     "Gambia",
     "Germany",
     "Greece",
+    "Guinea-Bissau",
     "Hong Kong",
+    "Hungary",
     "Iceland",
     "India",
     "Indonesia",
@@ -47,7 +50,6 @@
     "Luxembourg",
     "Macau",
     "Malaysia",
-    "Maldives",
     "Malta",
     "Mauritius",
     "Mexico",
@@ -61,8 +63,7 @@
     "New Zealand",
     "Niger",
     "Norway",
-    "Papua New Guinea",
-    "Paraguay",
+    "Panama",
     "Philippines",
     "Poland",
     "Portugal",
@@ -81,9 +82,7 @@
     "Sweden",
     "Switzerland",
     "Taiwan",
-    "Tajikistan",
     "Thailand",
-    "Tunisia",
     "Turkey",
     "Ukraine",
     "United Arab Emirates",
@@ -95,75 +94,22 @@
   "appleMusicDailyCharts": {
     "group": {
       "artistStats": {
-        "monthlyListeners": "#27 Peak",
-        "listenersStatus": "Live in Myanmar",
-        "totalFollowers": "20 Placements",
+        "monthlyListeners": "#93 Peak",
+        "listenersStatus": "Live in Nepal",
+        "totalFollowers": "17 Placements",
         "followersLabel": "Apple Music Countries",
-        "followersStatus": "8 Apple Music · 63 iTunes",
-        "totalStreams": "19 Releases",
+        "followersStatus": "8 Apple Music · 52 iTunes",
+        "totalStreams": "20 Releases",
         "streamsToday": "Live Country-Wise"
       },
       "dailySongs": [
         {
           "rank": "#8",
           "numericRank": 8,
-          "title": "SQUARE TWO - EP (Album)",
-          "type": "Album",
-          "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #8 Thailand (NE) · #39 Brunei Darussalam (=) · #48 Cambodia (+2) · #61 Laos (=)",
-          "dailyStreams": "7 Countries",
-          "countries": [
-            {
-              "rank": 8,
-              "country": "Thailand",
-              "change": "(NE)",
-              "store": "iTunes"
-            },
-            {
-              "rank": 39,
-              "country": "Brunei Darussalam",
-              "change": "(=)",
-              "store": "iTunes"
-            },
-            {
-              "rank": 48,
-              "country": "Cambodia",
-              "change": "(+2)",
-              "store": "iTunes"
-            },
-            {
-              "rank": 61,
-              "country": "Laos",
-              "change": "(=)",
-              "store": "iTunes"
-            },
-            {
-              "rank": 63,
-              "country": "Macau",
-              "change": "(+2)",
-              "store": "iTunes"
-            },
-            {
-              "rank": 115,
-              "country": "Vietnam",
-              "change": "(-31)",
-              "store": "iTunes"
-            },
-            {
-              "rank": 186,
-              "country": "Hong Kong",
-              "change": "(-104)",
-              "store": "iTunes"
-            }
-          ]
-        },
-        {
-          "rank": "#8",
-          "numericRank": 8,
           "title": "KILL THIS LOVE - EP (Album)",
           "type": "Album",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #8 Laos (=) · #17 Cambodia (+1) · #36 Malaysia (-28) · #37 Brunei Darussalam (=)",
+          "totalStreams": "iTunes · #8 Laos (=) · #17 Cambodia (+1) · #37 Brunei Darussalam (=) · #39 Malaysia (-31)",
           "dailyStreams": "5 Countries",
           "countries": [
             {
@@ -179,19 +125,19 @@
               "store": "iTunes"
             },
             {
-              "rank": 36,
-              "country": "Malaysia",
-              "change": "(-28)",
-              "store": "iTunes"
-            },
-            {
               "rank": 37,
               "country": "Brunei Darussalam",
               "change": "(=)",
               "store": "iTunes"
             },
             {
-              "rank": 97,
+              "rank": 39,
+              "country": "Malaysia",
+              "change": "(-31)",
+              "store": "iTunes"
+            },
+            {
+              "rank": 96,
               "country": "Mongolia",
               "change": "(=)",
               "store": "iTunes"
@@ -199,160 +145,368 @@
           ]
         },
         {
-          "rank": "#22",
-          "numericRank": 22,
-          "title": "Shut Down",
-          "type": "Song",
+          "rank": "#15",
+          "numericRank": 15,
+          "title": "SQUARE TWO - EP (Album)",
+          "type": "Album",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #22 Nepal (+1) · #73 Laos (=)",
-          "dailyStreams": "2 Countries",
+          "totalStreams": "iTunes · #15 Thailand (NE) · #39 Brunei Darussalam (=) · #48 Cambodia (+1) · #61 Laos (=)",
+          "dailyStreams": "6 Countries",
           "countries": [
             {
-              "rank": 22,
-              "country": "Nepal",
+              "rank": 15,
+              "country": "Thailand",
+              "change": "(NE)",
+              "store": "iTunes"
+            },
+            {
+              "rank": 39,
+              "country": "Brunei Darussalam",
+              "change": "(=)",
+              "store": "iTunes"
+            },
+            {
+              "rank": 48,
+              "country": "Cambodia",
               "change": "(+1)",
               "store": "iTunes"
             },
             {
-              "rank": 73,
+              "rank": 61,
               "country": "Laos",
+              "change": "(=)",
+              "store": "iTunes"
+            },
+            {
+              "rank": 62,
+              "country": "Macau",
+              "change": "(-2)",
+              "store": "iTunes"
+            },
+            {
+              "rank": 123,
+              "country": "Vietnam",
+              "change": "(-32)",
+              "store": "iTunes"
+            }
+          ]
+        },
+        {
+          "rank": "#23",
+          "numericRank": 23,
+          "title": "Shut Down",
+          "type": "Song",
+          "platformBadge": "iTunes",
+          "totalStreams": "iTunes · #23 Nepal (-1) · #71 Laos (+2)",
+          "dailyStreams": "2 Countries",
+          "countries": [
+            {
+              "rank": 23,
+              "country": "Nepal",
+              "change": "(-1)",
+              "store": "iTunes"
+            },
+            {
+              "rank": 71,
+              "country": "Laos",
+              "change": "(+2)",
+              "store": "iTunes"
+            }
+          ]
+        },
+        {
+          "rank": "#38",
+          "numericRank": 38,
+          "title": "SQUARE UP - EP (Album)",
+          "type": "Album",
+          "platformBadge": "iTunes",
+          "totalStreams": "iTunes · #38 Cambodia (+1) · #51 Brunei Darussalam (=)",
+          "dailyStreams": "2 Countries",
+          "countries": [
+            {
+              "rank": 38,
+              "country": "Cambodia",
+              "change": "(+1)",
+              "store": "iTunes"
+            },
+            {
+              "rank": 51,
+              "country": "Brunei Darussalam",
               "change": "(=)",
               "store": "iTunes"
             }
           ]
         },
         {
-          "rank": "#27",
-          "numericRank": 27,
-          "title": "DEADLINE - EP (Album)",
-          "type": "Album",
-          "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #27 Myanmar (=)",
+          "rank": "#40",
+          "numericRank": 40,
+          "title": "Pink Venom",
+          "type": "Song",
+          "platformBadge": "iTunes",
+          "totalStreams": "iTunes · #40 Nepal (-1) · #43 Laos (+6) · #65 Cape Verde (-4)",
+          "dailyStreams": "3 Countries",
+          "countries": [
+            {
+              "rank": 40,
+              "country": "Nepal",
+              "change": "(-1)",
+              "store": "iTunes"
+            },
+            {
+              "rank": 43,
+              "country": "Laos",
+              "change": "(+6)",
+              "store": "iTunes"
+            },
+            {
+              "rank": 65,
+              "country": "Cape Verde",
+              "change": "(-4)",
+              "store": "iTunes"
+            }
+          ]
+        },
+        {
+          "rank": "#40",
+          "numericRank": 40,
+          "title": "Pink Venom",
+          "type": "Song",
+          "platformBadge": "iTunes",
+          "totalStreams": "iTunes · #40 Nepal (-1) · #43 Laos (+6) · #65 Cape Verde (-4)",
+          "dailyStreams": "3 Countries",
+          "countries": [
+            {
+              "rank": 40,
+              "country": "Nepal",
+              "change": "(-1)",
+              "store": "iTunes"
+            },
+            {
+              "rank": 43,
+              "country": "Laos",
+              "change": "(+6)",
+              "store": "iTunes"
+            },
+            {
+              "rank": 65,
+              "country": "Cape Verde",
+              "change": "(-4)",
+              "store": "iTunes"
+            }
+          ]
+        },
+        {
+          "rank": "#66",
+          "numericRank": 66,
+          "title": "Tally",
+          "type": "Song",
+          "platformBadge": "iTunes",
+          "totalStreams": "iTunes · #66 Dominican Republic (-36)",
           "dailyStreams": "1 Country",
           "countries": [
             {
-              "rank": 27,
-              "country": "Myanmar",
-              "change": "(=)",
+              "rank": 66,
+              "country": "Dominican Republic",
+              "change": "(-36)",
+              "store": "iTunes"
+            }
+          ]
+        },
+        {
+          "rank": "#73",
+          "numericRank": 73,
+          "title": "How You Like That",
+          "type": "Song",
+          "platformBadge": "iTunes",
+          "totalStreams": "iTunes · #73 Laos (+2)",
+          "dailyStreams": "1 Country",
+          "countries": [
+            {
+              "rank": 73,
+              "country": "Laos",
+              "change": "(+2)",
+              "store": "iTunes"
+            }
+          ]
+        },
+        {
+          "rank": "#93",
+          "numericRank": 93,
+          "title": "THE ALBUM (Album)",
+          "type": "Album",
+          "platformBadge": "Apple Music",
+          "totalStreams": "Apple Music · #93 Nepal (NE) · #153 Malaysia (+43) · #169 Cambodia (+1) · #179 Mongolia (NE)",
+          "dailyStreams": "4 Countries",
+          "countries": [
+            {
+              "rank": 93,
+              "country": "Nepal",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 153,
+              "country": "Malaysia",
+              "change": "(+43)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 169,
+              "country": "Cambodia",
+              "change": "(+1)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 179,
+              "country": "Mongolia",
+              "change": "(NE)",
               "store": "Apple Music"
             }
           ]
         },
         {
-          "rank": "#39",
-          "numericRank": 39,
-          "title": "Pink Venom",
-          "type": "Song",
-          "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #39 Nepal (+1) · #49 Laos (+1) · #65 Cape Verde (-4) · #182 Thailand (NE)",
+          "rank": "#93",
+          "numericRank": 93,
+          "title": "THE ALBUM (Album)",
+          "type": "Album",
+          "platformBadge": "Apple Music",
+          "totalStreams": "Apple Music · #93 Nepal (NE) · #153 Malaysia (+43) · #169 Cambodia (+1) · #179 Mongolia (NE)",
           "dailyStreams": "4 Countries",
           "countries": [
             {
-              "rank": 39,
+              "rank": 93,
               "country": "Nepal",
-              "change": "(+1)",
-              "store": "iTunes"
-            },
-            {
-              "rank": 49,
-              "country": "Laos",
-              "change": "(+1)",
-              "store": "iTunes"
-            },
-            {
-              "rank": 65,
-              "country": "Cape Verde",
-              "change": "(-4)",
-              "store": "iTunes"
-            },
-            {
-              "rank": 182,
-              "country": "Thailand",
               "change": "(NE)",
-              "store": "iTunes"
+              "store": "Apple Music"
+            },
+            {
+              "rank": 153,
+              "country": "Malaysia",
+              "change": "(+43)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 169,
+              "country": "Cambodia",
+              "change": "(+1)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 179,
+              "country": "Mongolia",
+              "change": "(NE)",
+              "store": "Apple Music"
             }
           ]
         },
         {
-          "rank": "#39",
-          "numericRank": 39,
-          "title": "Pink Venom",
+          "rank": "#136",
+          "numericRank": 136,
+          "title": "JUMP",
           "type": "Song",
-          "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #39 Nepal (+1) · #49 Laos (+1) · #65 Cape Verde (-4) · #182 Thailand (NE)",
-          "dailyStreams": "4 Countries",
+          "platformBadge": "Apple Music",
+          "totalStreams": "Apple Music · #136 Taiwan (+14) · #147 Singapore (-9)",
+          "dailyStreams": "2 Countries",
           "countries": [
             {
-              "rank": 39,
-              "country": "Nepal",
-              "change": "(+1)",
-              "store": "iTunes"
+              "rank": 136,
+              "country": "Taiwan",
+              "change": "(+14)",
+              "store": "Apple Music"
             },
             {
-              "rank": 49,
-              "country": "Laos",
-              "change": "(+1)",
-              "store": "iTunes"
-            },
-            {
-              "rank": 65,
-              "country": "Cape Verde",
-              "change": "(-4)",
-              "store": "iTunes"
-            },
-            {
-              "rank": 182,
-              "country": "Thailand",
-              "change": "(NE)",
-              "store": "iTunes"
+              "rank": 147,
+              "country": "Singapore",
+              "change": "(-9)",
+              "store": "Apple Music"
             }
           ]
         },
         {
-          "rank": "#45",
-          "numericRank": 45,
-          "title": "Tally",
+          "rank": "#136",
+          "numericRank": 136,
+          "title": "JUMP",
           "type": "Song",
-          "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #45 Dominican Republic (-20)",
+          "platformBadge": "Apple Music",
+          "totalStreams": "Apple Music · #136 Taiwan (+14) · #147 Singapore (-9)",
+          "dailyStreams": "2 Countries",
+          "countries": [
+            {
+              "rank": 136,
+              "country": "Taiwan",
+              "change": "(+14)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 147,
+              "country": "Singapore",
+              "change": "(-9)",
+              "store": "Apple Music"
+            }
+          ]
+        },
+        {
+          "rank": "#136",
+          "numericRank": 136,
+          "title": "DEADLINE - EP (Album)",
+          "type": "Album",
+          "platformBadge": "Apple Music",
+          "totalStreams": "Apple Music · #136 Myanmar (-109)",
           "dailyStreams": "1 Country",
           "countries": [
             {
-              "rank": 45,
-              "country": "Dominican Republic",
-              "change": "(-20)",
-              "store": "iTunes"
+              "rank": 136,
+              "country": "Myanmar",
+              "change": "(-109)",
+              "store": "Apple Music"
             }
           ]
         },
         {
-          "rank": "#75",
-          "numericRank": 75,
-          "title": "How You Like That",
+          "rank": "#145",
+          "numericRank": 145,
+          "title": "마지막처럼",
           "type": "Song",
-          "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #75 Laos (=)",
+          "platformBadge": "Apple Music",
+          "totalStreams": "Apple Music · #145 South Korea (+19)",
           "dailyStreams": "1 Country",
           "countries": [
             {
-              "rank": 75,
-              "country": "Laos",
-              "change": "(=)",
-              "store": "iTunes"
+              "rank": 145,
+              "country": "South Korea",
+              "change": "(+19)",
+              "store": "Apple Music"
             }
           ]
         },
         {
-          "rank": "#77",
-          "numericRank": 77,
+          "rank": "#145",
+          "numericRank": 145,
+          "title": "마지막처럼",
+          "type": "Song",
+          "platformBadge": "Apple Music",
+          "totalStreams": "Apple Music · #145 South Korea (+19)",
+          "dailyStreams": "1 Country",
+          "countries": [
+            {
+              "rank": 145,
+              "country": "South Korea",
+              "change": "(+19)",
+              "store": "Apple Music"
+            }
+          ]
+        },
+        {
+          "rank": "#147",
+          "numericRank": 147,
           "title": "As If It's Your Last",
           "type": "Song",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #77 Chile (NE)",
+          "totalStreams": "iTunes · #147 Chile (NE)",
           "dailyStreams": "1 Country",
           "countries": [
             {
-              "rank": 77,
+              "rank": 147,
               "country": "Chile",
               "change": "(NE)",
               "store": "iTunes"
@@ -360,178 +514,16 @@
           ]
         },
         {
-          "rank": "#93",
-          "numericRank": 93,
-          "title": "THE ALBUM (Album)",
-          "type": "Album",
-          "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #93 Nepal (NE) · #170 Cambodia (=) · #179 Mongolia (NE) · #196 Malaysia (=)",
-          "dailyStreams": "4 Countries",
-          "countries": [
-            {
-              "rank": 93,
-              "country": "Nepal",
-              "change": "(NE)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 170,
-              "country": "Cambodia",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 179,
-              "country": "Mongolia",
-              "change": "(NE)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 196,
-              "country": "Malaysia",
-              "change": "(=)",
-              "store": "Apple Music"
-            }
-          ]
-        },
-        {
-          "rank": "#93",
-          "numericRank": 93,
-          "title": "THE ALBUM (Album)",
-          "type": "Album",
-          "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #93 Nepal (NE) · #170 Cambodia (=) · #179 Mongolia (NE) · #196 Malaysia (=)",
-          "dailyStreams": "4 Countries",
-          "countries": [
-            {
-              "rank": 93,
-              "country": "Nepal",
-              "change": "(NE)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 170,
-              "country": "Cambodia",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 179,
-              "country": "Mongolia",
-              "change": "(NE)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 196,
-              "country": "Malaysia",
-              "change": "(=)",
-              "store": "Apple Music"
-            }
-          ]
-        },
-        {
-          "rank": "#107",
-          "numericRank": 107,
-          "title": "DDU-DU DDU-DU",
+          "rank": "#147",
+          "numericRank": 147,
+          "title": "Kill This Love",
           "type": "Song",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #107 Thailand (NE)",
+          "totalStreams": "iTunes · #147 Vietnam (NE)",
           "dailyStreams": "1 Country",
           "countries": [
-            {
-              "rank": 107,
-              "country": "Thailand",
-              "change": "(NE)",
-              "store": "iTunes"
-            }
-          ]
-        },
-        {
-          "rank": "#107",
-          "numericRank": 107,
-          "title": "DDU-DU DDU-DU",
-          "type": "Song",
-          "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #107 Thailand (NE)",
-          "dailyStreams": "1 Country",
-          "countries": [
-            {
-              "rank": 107,
-              "country": "Thailand",
-              "change": "(NE)",
-              "store": "iTunes"
-            }
-          ]
-        },
-        {
-          "rank": "#136",
-          "numericRank": 136,
-          "title": "JUMP",
-          "type": "Song",
-          "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #136 Taiwan (+14) · #147 Singapore (-9) · #149 Myanmar (=)",
-          "dailyStreams": "3 Countries",
-          "countries": [
-            {
-              "rank": 136,
-              "country": "Taiwan",
-              "change": "(+14)",
-              "store": "Apple Music"
-            },
             {
               "rank": 147,
-              "country": "Singapore",
-              "change": "(-9)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 149,
-              "country": "Myanmar",
-              "change": "(=)",
-              "store": "Apple Music"
-            }
-          ]
-        },
-        {
-          "rank": "#136",
-          "numericRank": 136,
-          "title": "JUMP",
-          "type": "Song",
-          "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #136 Taiwan (+14) · #147 Singapore (-9) · #149 Myanmar (=)",
-          "dailyStreams": "3 Countries",
-          "countries": [
-            {
-              "rank": 136,
-              "country": "Taiwan",
-              "change": "(+14)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 147,
-              "country": "Singapore",
-              "change": "(-9)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 149,
-              "country": "Myanmar",
-              "change": "(=)",
-              "store": "Apple Music"
-            }
-          ]
-        },
-        {
-          "rank": "#140",
-          "numericRank": 140,
-          "title": "Pretty Savage",
-          "type": "Song",
-          "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #140 Vietnam (NE)",
-          "dailyStreams": "1 Country",
-          "countries": [
-            {
-              "rank": 140,
               "country": "Vietnam",
               "change": "(NE)",
               "store": "iTunes"
@@ -539,64 +531,58 @@
           ]
         },
         {
-          "rank": "#142",
-          "numericRank": 142,
+          "rank": "#163",
+          "numericRank": 163,
+          "title": "DDU-DU DDU-DU",
+          "type": "Song",
+          "platformBadge": "iTunes",
+          "totalStreams": "iTunes · #163 Thailand (NE)",
+          "dailyStreams": "1 Country",
+          "countries": [
+            {
+              "rank": 163,
+              "country": "Thailand",
+              "change": "(NE)",
+              "store": "iTunes"
+            }
+          ]
+        },
+        {
+          "rank": "#178",
+          "numericRank": 178,
+          "title": "Pretty Savage",
+          "type": "Song",
+          "platformBadge": "iTunes",
+          "totalStreams": "iTunes · #178 Vietnam (NE)",
+          "dailyStreams": "1 Country",
+          "countries": [
+            {
+              "rank": 178,
+              "country": "Vietnam",
+              "change": "(NE)",
+              "store": "iTunes"
+            }
+          ]
+        },
+        {
+          "rank": "#183",
+          "numericRank": 183,
           "title": "BORN PINK (Album)",
           "type": "Album",
           "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #142 Cambodia (=) · #186 Vietnam (NE) · #190 Malaysia (=)",
-          "dailyStreams": "3 Countries",
+          "totalStreams": "Apple Music · #183 Malaysia (+7) · #186 Vietnam (NE)",
+          "dailyStreams": "2 Countries",
           "countries": [
             {
-              "rank": 142,
-              "country": "Cambodia",
-              "change": "(=)",
+              "rank": 183,
+              "country": "Malaysia",
+              "change": "(+7)",
               "store": "Apple Music"
             },
             {
               "rank": 186,
               "country": "Vietnam",
               "change": "(NE)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 190,
-              "country": "Malaysia",
-              "change": "(=)",
-              "store": "Apple Music"
-            }
-          ]
-        },
-        {
-          "rank": "#164",
-          "numericRank": 164,
-          "title": "마지막처럼",
-          "type": "Song",
-          "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #164 South Korea (=)",
-          "dailyStreams": "1 Country",
-          "countries": [
-            {
-              "rank": 164,
-              "country": "South Korea",
-              "change": "(=)",
-              "store": "Apple Music"
-            }
-          ]
-        },
-        {
-          "rank": "#198",
-          "numericRank": 198,
-          "title": "SQUARE UP - EP (Album)",
-          "type": "Album",
-          "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #198 Cambodia (=)",
-          "dailyStreams": "1 Country",
-          "countries": [
-            {
-              "rank": 198,
-              "country": "Cambodia",
-              "change": "(=)",
               "store": "Apple Music"
             }
           ]
@@ -615,16 +601,16 @@
       },
       "dailySongs": [
         {
-          "rank": "#41",
-          "numericRank": 41,
+          "rank": "#71",
+          "numericRank": 71,
           "title": "CLICK",
           "type": "Song",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #41 Singapore (NE)",
+          "totalStreams": "iTunes · #71 Singapore (NE)",
           "dailyStreams": "1 Country",
           "countries": [
             {
-              "rank": 41,
+              "rank": 71,
               "country": "Singapore",
               "change": "(NE)",
               "store": "iTunes"
@@ -632,16 +618,33 @@
           ]
         },
         {
-          "rank": "#41",
-          "numericRank": 41,
-          "title": "CLICK",
-          "type": "Song",
+          "rank": "#71",
+          "numericRank": 71,
+          "title": "AMORTAGE - EP (Album)",
+          "type": "Album",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #41 Singapore (NE)",
+          "totalStreams": "iTunes · #71 Taiwan (NE)",
           "dailyStreams": "1 Country",
           "countries": [
             {
-              "rank": 41,
+              "rank": 71,
+              "country": "Taiwan",
+              "change": "(NE)",
+              "store": "iTunes"
+            }
+          ]
+        },
+        {
+          "rank": "#71",
+          "numericRank": 71,
+          "title": "CLICK",
+          "type": "Song",
+          "platformBadge": "iTunes",
+          "totalStreams": "iTunes · #71 Singapore (NE)",
+          "dailyStreams": "1 Country",
+          "countries": [
+            {
+              "rank": 71,
               "country": "Singapore",
               "change": "(NE)",
               "store": "iTunes"
@@ -649,16 +652,16 @@
           ]
         },
         {
-          "rank": "#47",
-          "numericRank": 47,
+          "rank": "#71",
+          "numericRank": 71,
           "title": "AMORTAGE - EP (Album)",
           "type": "Album",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #47 Taiwan (NE)",
+          "totalStreams": "iTunes · #71 Taiwan (NE)",
           "dailyStreams": "1 Country",
           "countries": [
             {
-              "rank": 47,
+              "rank": 71,
               "country": "Taiwan",
               "change": "(NE)",
               "store": "iTunes"
@@ -666,34 +669,17 @@
           ]
         },
         {
-          "rank": "#47",
-          "numericRank": 47,
-          "title": "AMORTAGE - EP (Album)",
-          "type": "Album",
-          "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #47 Taiwan (NE)",
-          "dailyStreams": "1 Country",
-          "countries": [
-            {
-              "rank": 47,
-              "country": "Taiwan",
-              "change": "(NE)",
-              "store": "iTunes"
-            }
-          ]
-        },
-        {
-          "rank": "#183",
-          "numericRank": 183,
+          "rank": "#77",
+          "numericRank": 77,
           "title": "ADDICTED",
           "type": "Song",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #183 Indonesia (NE) · #194 Singapore (NE)",
+          "totalStreams": "iTunes · #77 Hong Kong (NE) · #194 Singapore (NE)",
           "dailyStreams": "2 Countries",
           "countries": [
             {
-              "rank": 183,
-              "country": "Indonesia",
+              "rank": 77,
+              "country": "Hong Kong",
               "change": "(NE)",
               "store": "iTunes"
             },
@@ -706,17 +692,17 @@
           ]
         },
         {
-          "rank": "#183",
-          "numericRank": 183,
+          "rank": "#77",
+          "numericRank": 77,
           "title": "ADDICTED",
           "type": "Song",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #183 Indonesia (NE) · #194 Singapore (NE)",
+          "totalStreams": "iTunes · #77 Hong Kong (NE) · #194 Singapore (NE)",
           "dailyStreams": "2 Countries",
           "countries": [
             {
-              "rank": 183,
-              "country": "Indonesia",
+              "rank": 77,
+              "country": "Hong Kong",
               "change": "(NE)",
               "store": "iTunes"
             },
@@ -766,309 +752,23 @@
     },
     "jennie": {
       "artistStats": {
-        "monthlyListeners": "#6 Peak",
-        "listenersStatus": "Live in Myanmar",
-        "totalFollowers": "184 Placements",
+        "monthlyListeners": "#12 Peak",
+        "listenersStatus": "Live in Canada",
+        "totalFollowers": "197 Placements",
         "followersLabel": "Apple Music Countries",
-        "followersStatus": "15 Apple Music · 102 iTunes",
+        "followersStatus": "15 Apple Music · 108 iTunes",
         "totalStreams": "18 Releases",
         "streamsToday": "Live Country-Wise"
       },
       "dailySongs": [
         {
-          "rank": "#6",
-          "numericRank": 6,
-          "title": "Ruby (Album)",
-          "type": "Album",
-          "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #6 Myanmar (=) · #16 Cambodia (=) · #17 Nepal (NE) · #31 Thailand (-6)",
-          "dailyStreams": "22 Countries",
-          "countries": [
-            {
-              "rank": 6,
-              "country": "Myanmar",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 16,
-              "country": "Cambodia",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 17,
-              "country": "Nepal",
-              "change": "(NE)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 31,
-              "country": "Thailand",
-              "change": "(-6)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 34,
-              "country": "Mongolia",
-              "change": "(+2)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 36,
-              "country": "Philippines",
-              "change": "(+6)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 37,
-              "country": "Hong Kong",
-              "change": "(+16)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 39,
-              "country": "Bhutan",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 39,
-              "country": "Vietnam",
-              "change": "(+3)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 42,
-              "country": "Macau",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 43,
-              "country": "Malaysia",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 44,
-              "country": "Kyrgyzstan",
-              "change": "(+66)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 47,
-              "country": "Singapore",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 47,
-              "country": "Taiwan",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 48,
-              "country": "Kazakhstan",
-              "change": "(+2)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 69,
-              "country": "China",
-              "change": "(+4)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 72,
-              "country": "Indonesia",
-              "change": "(+8)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 81,
-              "country": "Laos",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 85,
-              "country": "Turkey",
-              "change": "(+6)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 108,
-              "country": "Saudi Arabia",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 152,
-              "country": "Paraguay",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 158,
-              "country": "Qatar",
-              "change": "(-16)",
-              "store": "Apple Music"
-            }
-          ]
-        },
-        {
-          "rank": "#6",
-          "numericRank": 6,
-          "title": "Ruby (Album)",
-          "type": "Album",
-          "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #6 Myanmar (=) · #16 Cambodia (=) · #17 Nepal (NE) · #31 Thailand (-6)",
-          "dailyStreams": "22 Countries",
-          "countries": [
-            {
-              "rank": 6,
-              "country": "Myanmar",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 16,
-              "country": "Cambodia",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 17,
-              "country": "Nepal",
-              "change": "(NE)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 31,
-              "country": "Thailand",
-              "change": "(-6)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 34,
-              "country": "Mongolia",
-              "change": "(+2)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 36,
-              "country": "Philippines",
-              "change": "(+6)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 37,
-              "country": "Hong Kong",
-              "change": "(+16)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 39,
-              "country": "Bhutan",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 39,
-              "country": "Vietnam",
-              "change": "(+3)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 42,
-              "country": "Macau",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 43,
-              "country": "Malaysia",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 44,
-              "country": "Kyrgyzstan",
-              "change": "(+66)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 47,
-              "country": "Singapore",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 47,
-              "country": "Taiwan",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 48,
-              "country": "Kazakhstan",
-              "change": "(+2)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 69,
-              "country": "China",
-              "change": "(+4)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 72,
-              "country": "Indonesia",
-              "change": "(+8)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 81,
-              "country": "Laos",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 85,
-              "country": "Turkey",
-              "change": "(+6)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 108,
-              "country": "Saudi Arabia",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 152,
-              "country": "Paraguay",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 158,
-              "country": "Qatar",
-              "change": "(-16)",
-              "store": "Apple Music"
-            }
-          ]
-        },
-        {
           "rank": "#12",
           "numericRank": 12,
           "title": "Dracula",
           "type": "Song",
           "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #12 Canada (RE) · #17 Australia (RE) · #18 Iceland (RE) · #21 Australia (+16)",
-          "dailyStreams": "36 Countries",
+          "totalStreams": "Apple Music · #12 Canada (RE) · #17 Australia (RE) · #18 Iceland (RE) · #20 Australia (+11)",
+          "dailyStreams": "41 Countries",
           "countries": [
             {
               "rank": 12,
@@ -1089,15 +789,9 @@
               "store": "Apple Music"
             },
             {
-              "rank": 21,
+              "rank": 20,
               "country": "Australia",
-              "change": "(+16)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 23,
-              "country": "New Zealand",
-              "change": "(+52)",
+              "change": "(+11)",
               "store": "Apple Music"
             },
             {
@@ -1116,6 +810,12 @@
               "rank": 24,
               "country": "United States",
               "change": "(RE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 25,
+              "country": "New Zealand",
+              "change": "(+28)",
               "store": "Apple Music"
             },
             {
@@ -1191,6 +891,18 @@
               "store": "Apple Music"
             },
             {
+              "rank": 77,
+              "country": "United Kingdom",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 82,
+              "country": "Iceland",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
               "rank": 88,
               "country": "Cambodia",
               "change": "(+27)",
@@ -1203,15 +915,15 @@
               "store": "Apple Music"
             },
             {
-              "rank": 119,
+              "rank": 93,
               "country": "France",
-              "change": "(+11)",
+              "change": "(+39)",
               "store": "Apple Music"
             },
             {
-              "rank": 127,
-              "country": "Germany",
-              "change": "(+18)",
+              "rank": 95,
+              "country": "Switzerland",
+              "change": "(+38)",
               "store": "Apple Music"
             },
             {
@@ -1227,21 +939,9 @@
               "store": "Apple Music"
             },
             {
-              "rank": 133,
-              "country": "Switzerland",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
               "rank": 135,
               "country": "Ukraine",
               "change": "(-4)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 139,
-              "country": "Fiji",
-              "change": "(=)",
               "store": "Apple Music"
             },
             {
@@ -1251,9 +951,33 @@
               "store": "Apple Music"
             },
             {
-              "rank": 145,
+              "rank": 149,
+              "country": "Austria",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 149,
+              "country": "Sweden",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 160,
               "country": "Kyrgyzstan",
-              "change": "(=)",
+              "change": "(-15)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 164,
+              "country": "Germany",
+              "change": "(-43)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 166,
+              "country": "Norway",
+              "change": "(NE)",
               "store": "Apple Music"
             },
             {
@@ -1263,14 +987,20 @@
               "store": "Apple Music"
             },
             {
-              "rank": 173,
+              "rank": 170,
               "country": "Vietnam",
-              "change": "(=)",
+              "change": "(+3)",
               "store": "Apple Music"
             },
             {
-              "rank": 180,
-              "country": "United Kingdom",
+              "rank": 178,
+              "country": "Ireland",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 187,
+              "country": "Sri Lanka",
               "change": "(NE)",
               "store": "Apple Music"
             },
@@ -1294,8 +1024,8 @@
           "title": "Dracula",
           "type": "Song",
           "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #12 Canada (RE) · #17 Australia (RE) · #18 Iceland (RE) · #21 Australia (+16)",
-          "dailyStreams": "36 Countries",
+          "totalStreams": "Apple Music · #12 Canada (RE) · #17 Australia (RE) · #18 Iceland (RE) · #20 Australia (+11)",
+          "dailyStreams": "41 Countries",
           "countries": [
             {
               "rank": 12,
@@ -1316,15 +1046,9 @@
               "store": "Apple Music"
             },
             {
-              "rank": 21,
+              "rank": 20,
               "country": "Australia",
-              "change": "(+16)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 23,
-              "country": "New Zealand",
-              "change": "(+52)",
+              "change": "(+11)",
               "store": "Apple Music"
             },
             {
@@ -1343,6 +1067,12 @@
               "rank": 24,
               "country": "United States",
               "change": "(RE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 25,
+              "country": "New Zealand",
+              "change": "(+28)",
               "store": "Apple Music"
             },
             {
@@ -1418,6 +1148,18 @@
               "store": "Apple Music"
             },
             {
+              "rank": 77,
+              "country": "United Kingdom",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 82,
+              "country": "Iceland",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
               "rank": 88,
               "country": "Cambodia",
               "change": "(+27)",
@@ -1430,15 +1172,15 @@
               "store": "Apple Music"
             },
             {
-              "rank": 119,
+              "rank": 93,
               "country": "France",
-              "change": "(+11)",
+              "change": "(+39)",
               "store": "Apple Music"
             },
             {
-              "rank": 127,
-              "country": "Germany",
-              "change": "(+18)",
+              "rank": 95,
+              "country": "Switzerland",
+              "change": "(+38)",
               "store": "Apple Music"
             },
             {
@@ -1454,21 +1196,9 @@
               "store": "Apple Music"
             },
             {
-              "rank": 133,
-              "country": "Switzerland",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
               "rank": 135,
               "country": "Ukraine",
               "change": "(-4)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 139,
-              "country": "Fiji",
-              "change": "(=)",
               "store": "Apple Music"
             },
             {
@@ -1478,9 +1208,33 @@
               "store": "Apple Music"
             },
             {
-              "rank": 145,
+              "rank": 149,
+              "country": "Austria",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 149,
+              "country": "Sweden",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 160,
               "country": "Kyrgyzstan",
-              "change": "(=)",
+              "change": "(-15)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 164,
+              "country": "Germany",
+              "change": "(-43)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 166,
+              "country": "Norway",
+              "change": "(NE)",
               "store": "Apple Music"
             },
             {
@@ -1490,14 +1244,20 @@
               "store": "Apple Music"
             },
             {
-              "rank": 173,
+              "rank": 170,
               "country": "Vietnam",
-              "change": "(=)",
+              "change": "(+3)",
               "store": "Apple Music"
             },
             {
-              "rank": 180,
-              "country": "United Kingdom",
+              "rank": 178,
+              "country": "Ireland",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 187,
+              "country": "Sri Lanka",
               "change": "(NE)",
               "store": "Apple Music"
             },
@@ -1512,39 +1272,39 @@
               "country": "Poland",
               "change": "(NE)",
               "store": "Apple Music"
-            }
-          ]
-        },
-        {
-          "rank": "#12",
-          "numericRank": 12,
-          "title": "Damn Right",
-          "type": "Song",
-          "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #12 Cambodia (-4)",
-          "dailyStreams": "1 Country",
-          "countries": [
-            {
-              "rank": 12,
-              "country": "Cambodia",
-              "change": "(-4)",
-              "store": "iTunes"
             }
           ]
         },
         {
           "rank": "#13",
           "numericRank": 13,
-          "title": "Someone to Hold",
+          "title": "Damn Right",
           "type": "Song",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #13 Cambodia (-4) · #81 Singapore (+12)",
-          "dailyStreams": "2 Countries",
+          "totalStreams": "iTunes · #13 Cambodia (-5)",
+          "dailyStreams": "1 Country",
           "countries": [
             {
               "rank": 13,
               "country": "Cambodia",
-              "change": "(-4)",
+              "change": "(-5)",
+              "store": "iTunes"
+            }
+          ]
+        },
+        {
+          "rank": "#14",
+          "numericRank": 14,
+          "title": "Someone to Hold",
+          "type": "Song",
+          "platformBadge": "iTunes",
+          "totalStreams": "iTunes · #14 Cambodia (-5) · #81 Singapore (+12)",
+          "dailyStreams": "2 Countries",
+          "countries": [
+            {
+              "rank": 14,
+              "country": "Cambodia",
+              "change": "(-5)",
               "store": "iTunes"
             },
             {
@@ -1552,6 +1312,292 @@
               "country": "Singapore",
               "change": "(+12)",
               "store": "iTunes"
+            }
+          ]
+        },
+        {
+          "rank": "#15",
+          "numericRank": 15,
+          "title": "Ruby (Album)",
+          "type": "Album",
+          "platformBadge": "Apple Music",
+          "totalStreams": "Apple Music · #15 Cambodia (+1) · #17 Nepal (NE) · #31 Thailand (-6) · #34 Mongolia (+2)",
+          "dailyStreams": "22 Countries",
+          "countries": [
+            {
+              "rank": 15,
+              "country": "Cambodia",
+              "change": "(+1)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 17,
+              "country": "Nepal",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 31,
+              "country": "Thailand",
+              "change": "(-6)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 34,
+              "country": "Mongolia",
+              "change": "(+2)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 36,
+              "country": "Malaysia",
+              "change": "(+7)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 36,
+              "country": "Philippines",
+              "change": "(+6)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 37,
+              "country": "Hong Kong",
+              "change": "(+16)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 39,
+              "country": "Vietnam",
+              "change": "(+3)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 40,
+              "country": "Taiwan",
+              "change": "(+7)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 41,
+              "country": "Bhutan",
+              "change": "(-2)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 43,
+              "country": "Macau",
+              "change": "(-1)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 44,
+              "country": "Kyrgyzstan",
+              "change": "(+66)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 48,
+              "country": "Kazakhstan",
+              "change": "(+2)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 53,
+              "country": "Singapore",
+              "change": "(-6)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 65,
+              "country": "Laos",
+              "change": "(+16)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 69,
+              "country": "China",
+              "change": "(+4)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 72,
+              "country": "Indonesia",
+              "change": "(+8)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 85,
+              "country": "Turkey",
+              "change": "(+6)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 91,
+              "country": "Myanmar",
+              "change": "(-85)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 141,
+              "country": "Saudi Arabia",
+              "change": "(-33)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 158,
+              "country": "Qatar",
+              "change": "(-16)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 163,
+              "country": "Azerbaijan",
+              "change": "(NE)",
+              "store": "Apple Music"
+            }
+          ]
+        },
+        {
+          "rank": "#15",
+          "numericRank": 15,
+          "title": "Ruby (Album)",
+          "type": "Album",
+          "platformBadge": "Apple Music",
+          "totalStreams": "Apple Music · #15 Cambodia (+1) · #17 Nepal (NE) · #31 Thailand (-6) · #34 Mongolia (+2)",
+          "dailyStreams": "22 Countries",
+          "countries": [
+            {
+              "rank": 15,
+              "country": "Cambodia",
+              "change": "(+1)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 17,
+              "country": "Nepal",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 31,
+              "country": "Thailand",
+              "change": "(-6)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 34,
+              "country": "Mongolia",
+              "change": "(+2)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 36,
+              "country": "Malaysia",
+              "change": "(+7)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 36,
+              "country": "Philippines",
+              "change": "(+6)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 37,
+              "country": "Hong Kong",
+              "change": "(+16)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 39,
+              "country": "Vietnam",
+              "change": "(+3)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 40,
+              "country": "Taiwan",
+              "change": "(+7)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 41,
+              "country": "Bhutan",
+              "change": "(-2)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 43,
+              "country": "Macau",
+              "change": "(-1)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 44,
+              "country": "Kyrgyzstan",
+              "change": "(+66)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 48,
+              "country": "Kazakhstan",
+              "change": "(+2)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 53,
+              "country": "Singapore",
+              "change": "(-6)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 65,
+              "country": "Laos",
+              "change": "(+16)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 69,
+              "country": "China",
+              "change": "(+4)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 72,
+              "country": "Indonesia",
+              "change": "(+8)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 85,
+              "country": "Turkey",
+              "change": "(+6)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 91,
+              "country": "Myanmar",
+              "change": "(-85)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 141,
+              "country": "Saudi Arabia",
+              "change": "(-33)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 158,
+              "country": "Qatar",
+              "change": "(-16)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 163,
+              "country": "Azerbaijan",
+              "change": "(NE)",
+              "store": "Apple Music"
             }
           ]
         },
@@ -1578,7 +1624,7 @@
           "title": "One Of The Girls",
           "type": "Song",
           "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #20 Cambodia (+14) · #30 Laos (-3) · #41 Mongolia (-5) · #65 Malaysia (-1)",
+          "totalStreams": "Apple Music · #20 Cambodia (+14) · #30 Laos (-3) · #41 Mongolia (-5) · #41 Myanmar (NE)",
           "dailyStreams": "20 Countries",
           "countries": [
             {
@@ -1600,6 +1646,18 @@
               "store": "Apple Music"
             },
             {
+              "rank": 41,
+              "country": "Myanmar",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 57,
+              "country": "Kyrgyzstan",
+              "change": "(+25)",
+              "store": "Apple Music"
+            },
+            {
               "rank": 65,
               "country": "Malaysia",
               "change": "(-1)",
@@ -1609,12 +1667,6 @@
               "rank": 73,
               "country": "Mauritius",
               "change": "(-9)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 82,
-              "country": "Kyrgyzstan",
-              "change": "(=)",
               "store": "Apple Music"
             },
             {
@@ -1630,21 +1682,9 @@
               "store": "Apple Music"
             },
             {
-              "rank": 89,
+              "rank": 97,
               "country": "Vietnam",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 102,
-              "country": "Maldives",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 110,
-              "country": "Tajikistan",
-              "change": "(=)",
+              "change": "(-8)",
               "store": "Apple Music"
             },
             {
@@ -1654,9 +1694,9 @@
               "store": "Apple Music"
             },
             {
-              "rank": 139,
-              "country": "Estonia",
-              "change": "(=)",
+              "rank": 138,
+              "country": "Guinea-Bissau",
+              "change": "(NE)",
               "store": "Apple Music"
             },
             {
@@ -1666,9 +1706,21 @@
               "store": "Apple Music"
             },
             {
+              "rank": 143,
+              "country": "St. Vincent and The Grenadines",
+              "change": "(+27)",
+              "store": "Apple Music"
+            },
+            {
               "rank": 152,
               "country": "Indonesia",
               "change": "(+11)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 153,
+              "country": "Chad",
+              "change": "(NE)",
               "store": "Apple Music"
             },
             {
@@ -1684,21 +1736,15 @@
               "store": "Apple Music"
             },
             {
-              "rank": 170,
-              "country": "St. Vincent and The Grenadines",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 173,
-              "country": "Cape Verde",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 174,
+              "rank": 169,
               "country": "Sri Lanka",
-              "change": "(=)",
+              "change": "(+5)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 196,
+              "country": "Cape Verde",
+              "change": "(-23)",
               "store": "Apple Music"
             }
           ]
@@ -1709,7 +1755,7 @@
           "title": "One Of The Girls",
           "type": "Song",
           "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #20 Cambodia (+14) · #30 Laos (-3) · #41 Mongolia (-5) · #65 Malaysia (-1)",
+          "totalStreams": "Apple Music · #20 Cambodia (+14) · #30 Laos (-3) · #41 Mongolia (-5) · #41 Myanmar (NE)",
           "dailyStreams": "20 Countries",
           "countries": [
             {
@@ -1731,6 +1777,18 @@
               "store": "Apple Music"
             },
             {
+              "rank": 41,
+              "country": "Myanmar",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 57,
+              "country": "Kyrgyzstan",
+              "change": "(+25)",
+              "store": "Apple Music"
+            },
+            {
               "rank": 65,
               "country": "Malaysia",
               "change": "(-1)",
@@ -1740,12 +1798,6 @@
               "rank": 73,
               "country": "Mauritius",
               "change": "(-9)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 82,
-              "country": "Kyrgyzstan",
-              "change": "(=)",
               "store": "Apple Music"
             },
             {
@@ -1761,21 +1813,9 @@
               "store": "Apple Music"
             },
             {
-              "rank": 89,
+              "rank": 97,
               "country": "Vietnam",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 102,
-              "country": "Maldives",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 110,
-              "country": "Tajikistan",
-              "change": "(=)",
+              "change": "(-8)",
               "store": "Apple Music"
             },
             {
@@ -1785,9 +1825,9 @@
               "store": "Apple Music"
             },
             {
-              "rank": 139,
-              "country": "Estonia",
-              "change": "(=)",
+              "rank": 138,
+              "country": "Guinea-Bissau",
+              "change": "(NE)",
               "store": "Apple Music"
             },
             {
@@ -1797,9 +1837,21 @@
               "store": "Apple Music"
             },
             {
+              "rank": 143,
+              "country": "St. Vincent and The Grenadines",
+              "change": "(+27)",
+              "store": "Apple Music"
+            },
+            {
               "rank": 152,
               "country": "Indonesia",
               "change": "(+11)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 153,
+              "country": "Chad",
+              "change": "(NE)",
               "store": "Apple Music"
             },
             {
@@ -1815,21 +1867,15 @@
               "store": "Apple Music"
             },
             {
-              "rank": 170,
-              "country": "St. Vincent and The Grenadines",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 173,
-              "country": "Cape Verde",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 174,
+              "rank": 169,
               "country": "Sri Lanka",
-              "change": "(=)",
+              "change": "(+5)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 196,
+              "country": "Cape Verde",
+              "change": "(-23)",
               "store": "Apple Music"
             }
           ]
@@ -1841,7 +1887,7 @@
           "type": "Song",
           "platformBadge": "Apple Music",
           "totalStreams": "Apple Music · #47 Cambodia (=) · #61 Bhutan (NE) · #71 Taiwan (-9) · #101 Macau (-9)",
-          "dailyStreams": "7 Countries",
+          "dailyStreams": "8 Countries",
           "countries": [
             {
               "rank": 47,
@@ -1874,15 +1920,21 @@
               "store": "Apple Music"
             },
             {
-              "rank": 175,
+              "rank": 155,
               "country": "Myanmar",
-              "change": "(=)",
+              "change": "(+20)",
               "store": "Apple Music"
             },
             {
               "rank": 184,
               "country": "Singapore",
               "change": "(-22)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 195,
+              "country": "Hong Kong",
+              "change": "(NE)",
               "store": "Apple Music"
             }
           ]
@@ -1894,7 +1946,7 @@
           "type": "Song",
           "platformBadge": "Apple Music",
           "totalStreams": "Apple Music · #47 Cambodia (=) · #61 Bhutan (NE) · #71 Taiwan (-9) · #101 Macau (-9)",
-          "dailyStreams": "7 Countries",
+          "dailyStreams": "8 Countries",
           "countries": [
             {
               "rank": 47,
@@ -1927,15 +1979,21 @@
               "store": "Apple Music"
             },
             {
-              "rank": 175,
+              "rank": 155,
               "country": "Myanmar",
-              "change": "(=)",
+              "change": "(+20)",
               "store": "Apple Music"
             },
             {
               "rank": 184,
               "country": "Singapore",
               "change": "(-22)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 195,
+              "country": "Hong Kong",
+              "change": "(NE)",
               "store": "Apple Music"
             }
           ]
@@ -1958,18 +2016,18 @@
           ]
         },
         {
-          "rank": "#64",
-          "numericRank": 64,
+          "rank": "#69",
+          "numericRank": 69,
           "title": "with the IE",
           "type": "Song",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #64 Moldova (-17)",
+          "totalStreams": "iTunes · #69 Moldova (-18)",
           "dailyStreams": "1 Country",
           "countries": [
             {
-              "rank": 64,
+              "rank": 69,
               "country": "Moldova",
-              "change": "(-17)",
+              "change": "(-18)",
               "store": "iTunes"
             }
           ]
@@ -1980,7 +2038,7 @@
           "title": "like JENNIE",
           "type": "Song",
           "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #78 Cambodia (+14) · #134 Singapore (-3) · #138 Myanmar (=) · #154 Macau (+34)",
+          "totalStreams": "Apple Music · #78 Cambodia (+14) · #134 Singapore (-3) · #154 Macau (+34) · #157 Taiwan (-5)",
           "dailyStreams": "6 Countries",
           "countries": [
             {
@@ -1993,12 +2051,6 @@
               "rank": 134,
               "country": "Singapore",
               "change": "(-3)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 138,
-              "country": "Myanmar",
-              "change": "(=)",
               "store": "Apple Music"
             },
             {
@@ -2018,6 +2070,47 @@
               "country": "Malaysia",
               "change": "(-6)",
               "store": "Apple Music"
+            },
+            {
+              "rank": 198,
+              "country": "Myanmar",
+              "change": "(-60)",
+              "store": "Apple Music"
+            }
+          ]
+        },
+        {
+          "rank": "#103",
+          "numericRank": 103,
+          "title": "Fallen Angel - EP (Album)",
+          "type": "Album",
+          "platformBadge": "Apple Music",
+          "totalStreams": "Apple Music · #103 Bhutan (NE) · #105 Macau (+41) · #110 Cambodia (-6) · #127 Mongolia (NE)",
+          "dailyStreams": "4 Countries",
+          "countries": [
+            {
+              "rank": 103,
+              "country": "Bhutan",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 105,
+              "country": "Macau",
+              "change": "(+41)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 110,
+              "country": "Cambodia",
+              "change": "(-6)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 127,
+              "country": "Mongolia",
+              "change": "(NE)",
+              "store": "Apple Music"
             }
           ]
         },
@@ -2034,35 +2127,6 @@
               "rank": 104,
               "country": "Bhutan",
               "change": "(NE)",
-              "store": "Apple Music"
-            }
-          ]
-        },
-        {
-          "rank": "#104",
-          "numericRank": 104,
-          "title": "Fallen Angel - EP (Album)",
-          "type": "Album",
-          "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #104 Cambodia (=) · #127 Mongolia (NE) · #146 Macau (=)",
-          "dailyStreams": "3 Countries",
-          "countries": [
-            {
-              "rank": 104,
-              "country": "Cambodia",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 127,
-              "country": "Mongolia",
-              "change": "(NE)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 146,
-              "country": "Macau",
-              "change": "(=)",
               "store": "Apple Music"
             }
           ]
@@ -2105,9 +2169,9 @@
     },
     "rose": {
       "artistStats": {
-        "monthlyListeners": "#19 Peak",
-        "listenersStatus": "Live in Taiwan",
-        "totalFollowers": "103 Placements",
+        "monthlyListeners": "#14 Peak",
+        "listenersStatus": "Live in Jamaica",
+        "totalFollowers": "105 Placements",
         "followersLabel": "Apple Music Countries",
         "followersStatus": "9 Apple Music · 69 iTunes",
         "totalStreams": "10 Releases",
@@ -2115,24 +2179,76 @@
       },
       "dailySongs": [
         {
-          "rank": "#19",
-          "numericRank": 19,
+          "rank": "#14",
+          "numericRank": 14,
+          "title": "number one girl",
+          "type": "Song",
+          "platformBadge": "Apple Music",
+          "totalStreams": "Apple Music · #14 Jamaica (NE) · #150 Cambodia (+35)",
+          "dailyStreams": "2 Countries",
+          "countries": [
+            {
+              "rank": 14,
+              "country": "Jamaica",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 150,
+              "country": "Cambodia",
+              "change": "(+35)",
+              "store": "Apple Music"
+            }
+          ]
+        },
+        {
+          "rank": "#14",
+          "numericRank": 14,
+          "title": "number one girl",
+          "type": "Song",
+          "platformBadge": "Apple Music",
+          "totalStreams": "Apple Music · #14 Jamaica (NE) · #150 Cambodia (+35)",
+          "dailyStreams": "2 Countries",
+          "countries": [
+            {
+              "rank": 14,
+              "country": "Jamaica",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 150,
+              "country": "Cambodia",
+              "change": "(+35)",
+              "store": "Apple Music"
+            }
+          ]
+        },
+        {
+          "rank": "#17",
+          "numericRank": 17,
           "title": "rosie (Album)",
           "type": "Album",
           "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #19 Taiwan (=) · #24 Cambodia (=) · #27 Hong Kong (-7) · #29 Malaysia (=)",
-          "dailyStreams": "18 Countries",
+          "totalStreams": "Apple Music · #17 Cambodia (+7) · #18 Laos (+37) · #24 Taiwan (-5) · #27 Hong Kong (-7)",
+          "dailyStreams": "17 Countries",
           "countries": [
             {
-              "rank": 19,
-              "country": "Taiwan",
-              "change": "(=)",
+              "rank": 17,
+              "country": "Cambodia",
+              "change": "(+7)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 18,
+              "country": "Laos",
+              "change": "(+37)",
               "store": "Apple Music"
             },
             {
               "rank": 24,
-              "country": "Cambodia",
-              "change": "(=)",
+              "country": "Taiwan",
+              "change": "(-5)",
               "store": "Apple Music"
             },
             {
@@ -2142,9 +2258,15 @@
               "store": "Apple Music"
             },
             {
-              "rank": 29,
+              "rank": 27,
+              "country": "Myanmar",
+              "change": "(+133)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 33,
               "country": "Malaysia",
-              "change": "(=)",
+              "change": "(-4)",
               "store": "Apple Music"
             },
             {
@@ -2154,27 +2276,15 @@
               "store": "Apple Music"
             },
             {
-              "rank": 53,
-              "country": "Bhutan",
-              "change": "(=)",
+              "rank": 42,
+              "country": "Macau",
+              "change": "(+65)",
               "store": "Apple Music"
             },
             {
-              "rank": 55,
+              "rank": 57,
               "country": "Brunei Darussalam",
-              "change": "(+26)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 55,
-              "country": "Laos",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 58,
-              "country": "Singapore",
-              "change": "(=)",
+              "change": "(-17)",
               "store": "Apple Music"
             },
             {
@@ -2190,15 +2300,15 @@
               "store": "Apple Music"
             },
             {
-              "rank": 106,
-              "country": "China",
-              "change": "(-16)",
+              "rank": 80,
+              "country": "Singapore",
+              "change": "(-22)",
               "store": "Apple Music"
             },
             {
-              "rank": 107,
-              "country": "Macau",
-              "change": "(=)",
+              "rank": 106,
+              "country": "China",
+              "change": "(-16)",
               "store": "Apple Music"
             },
             {
@@ -2211,12 +2321,6 @@
               "rank": 149,
               "country": "Philippines",
               "change": "(-13)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 160,
-              "country": "Myanmar",
-              "change": "(=)",
               "store": "Apple Music"
             },
             {
@@ -2234,24 +2338,30 @@
           ]
         },
         {
-          "rank": "#19",
-          "numericRank": 19,
+          "rank": "#17",
+          "numericRank": 17,
           "title": "rosie (Album)",
           "type": "Album",
           "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #19 Taiwan (=) · #24 Cambodia (=) · #27 Hong Kong (-7) · #29 Malaysia (=)",
-          "dailyStreams": "18 Countries",
+          "totalStreams": "Apple Music · #17 Cambodia (+7) · #18 Laos (+37) · #24 Taiwan (-5) · #27 Hong Kong (-7)",
+          "dailyStreams": "17 Countries",
           "countries": [
             {
-              "rank": 19,
-              "country": "Taiwan",
-              "change": "(=)",
+              "rank": 17,
+              "country": "Cambodia",
+              "change": "(+7)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 18,
+              "country": "Laos",
+              "change": "(+37)",
               "store": "Apple Music"
             },
             {
               "rank": 24,
-              "country": "Cambodia",
-              "change": "(=)",
+              "country": "Taiwan",
+              "change": "(-5)",
               "store": "Apple Music"
             },
             {
@@ -2261,9 +2371,15 @@
               "store": "Apple Music"
             },
             {
-              "rank": 29,
+              "rank": 27,
+              "country": "Myanmar",
+              "change": "(+133)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 33,
               "country": "Malaysia",
-              "change": "(=)",
+              "change": "(-4)",
               "store": "Apple Music"
             },
             {
@@ -2273,27 +2389,15 @@
               "store": "Apple Music"
             },
             {
-              "rank": 53,
-              "country": "Bhutan",
-              "change": "(=)",
+              "rank": 42,
+              "country": "Macau",
+              "change": "(+65)",
               "store": "Apple Music"
             },
             {
-              "rank": 55,
+              "rank": 57,
               "country": "Brunei Darussalam",
-              "change": "(+26)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 55,
-              "country": "Laos",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 58,
-              "country": "Singapore",
-              "change": "(=)",
+              "change": "(-17)",
               "store": "Apple Music"
             },
             {
@@ -2309,15 +2413,15 @@
               "store": "Apple Music"
             },
             {
-              "rank": 106,
-              "country": "China",
-              "change": "(-16)",
+              "rank": 80,
+              "country": "Singapore",
+              "change": "(-22)",
               "store": "Apple Music"
             },
             {
-              "rank": 107,
-              "country": "Macau",
-              "change": "(=)",
+              "rank": 106,
+              "country": "China",
+              "change": "(-16)",
               "store": "Apple Music"
             },
             {
@@ -2330,12 +2434,6 @@
               "rank": 149,
               "country": "Philippines",
               "change": "(-13)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 160,
-              "country": "Myanmar",
-              "change": "(=)",
               "store": "Apple Music"
             },
             {
@@ -2358,8 +2456,8 @@
           "title": "APT.",
           "type": "Song",
           "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #21 Singapore (=) · #29 Australia (+41) · #33 New Zealand (+33) · #45 Myanmar (=)",
-          "dailyStreams": "28 Countries",
+          "totalStreams": "Apple Music · #21 Singapore (=) · #22 United Kingdom (+64) · #31 Australia (+37) · #33 New Zealand (+22)",
+          "dailyStreams": "29 Countries",
           "countries": [
             {
               "rank": 21,
@@ -2368,21 +2466,33 @@
               "store": "Apple Music"
             },
             {
-              "rank": 29,
+              "rank": 22,
+              "country": "United Kingdom",
+              "change": "(+64)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 31,
               "country": "Australia",
-              "change": "(+41)",
+              "change": "(+37)",
               "store": "Apple Music"
             },
             {
               "rank": 33,
               "country": "New Zealand",
-              "change": "(+33)",
+              "change": "(+22)",
               "store": "Apple Music"
             },
             {
-              "rank": 45,
-              "country": "Myanmar",
-              "change": "(=)",
+              "rank": 40,
+              "country": "Netherlands",
+              "change": "(+54)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 49,
+              "country": "Switzerland",
+              "change": "(+51)",
               "store": "Apple Music"
             },
             {
@@ -2392,15 +2502,33 @@
               "store": "Apple Music"
             },
             {
+              "rank": 54,
+              "country": "Sweden",
+              "change": "(+55)",
+              "store": "Apple Music"
+            },
+            {
               "rank": 55,
               "country": "Taiwan",
               "change": "(-8)",
               "store": "Apple Music"
             },
             {
-              "rank": 64,
-              "country": "United Kingdom",
-              "change": "(+42)",
+              "rank": 66,
+              "country": "Denmark",
+              "change": "(+134)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 67,
+              "country": "Norway",
+              "change": "(+78)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 77,
+              "country": "Hong Kong",
+              "change": "(+7)",
               "store": "Apple Music"
             },
             {
@@ -2410,21 +2538,9 @@
               "store": "Apple Music"
             },
             {
-              "rank": 84,
-              "country": "Hong Kong",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
               "rank": 86,
               "country": "Macau",
               "change": "(-9)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 88,
-              "country": "Netherlands",
-              "change": "(+21)",
               "store": "Apple Music"
             },
             {
@@ -2434,27 +2550,9 @@
               "store": "Apple Music"
             },
             {
-              "rank": 100,
-              "country": "Switzerland",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 109,
-              "country": "Sweden",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
               "rank": 119,
               "country": "Poland",
               "change": "(NE)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 121,
-              "country": "Germany",
-              "change": "(+32)",
               "store": "Apple Music"
             },
             {
@@ -2465,14 +2563,20 @@
             },
             {
               "rank": 131,
-              "country": "Algeria",
+              "country": "Ireland",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 132,
+              "country": "Germany",
               "change": "(=)",
               "store": "Apple Music"
             },
             {
-              "rank": 141,
-              "country": "Norway",
-              "change": "(+34)",
+              "rank": 149,
+              "country": "Belgium",
+              "change": "(+18)",
               "store": "Apple Music"
             },
             {
@@ -2483,26 +2587,26 @@
             },
             {
               "rank": 153,
-              "country": "Papua New Guinea",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 167,
-              "country": "Belgium",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 169,
               "country": "Austria",
-              "change": "(=)",
+              "change": "(+16)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 160,
+              "country": "Myanmar",
+              "change": "(-115)",
               "store": "Apple Music"
             },
             {
               "rank": 169,
               "country": "Cambodia",
               "change": "(-14)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 185,
+              "country": "Cyprus",
+              "change": "(NE)",
               "store": "Apple Music"
             },
             {
@@ -2518,9 +2622,9 @@
               "store": "Apple Music"
             },
             {
-              "rank": 200,
-              "country": "Denmark",
-              "change": "(=)",
+              "rank": 198,
+              "country": "Brazil",
+              "change": "(NE)",
               "store": "Apple Music"
             },
             {
@@ -2537,8 +2641,8 @@
           "title": "APT.",
           "type": "Song",
           "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #21 Singapore (=) · #29 Australia (+41) · #33 New Zealand (+33) · #45 Myanmar (=)",
-          "dailyStreams": "28 Countries",
+          "totalStreams": "Apple Music · #21 Singapore (=) · #22 United Kingdom (+64) · #31 Australia (+37) · #33 New Zealand (+22)",
+          "dailyStreams": "29 Countries",
           "countries": [
             {
               "rank": 21,
@@ -2547,21 +2651,33 @@
               "store": "Apple Music"
             },
             {
-              "rank": 29,
+              "rank": 22,
+              "country": "United Kingdom",
+              "change": "(+64)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 31,
               "country": "Australia",
-              "change": "(+41)",
+              "change": "(+37)",
               "store": "Apple Music"
             },
             {
               "rank": 33,
               "country": "New Zealand",
-              "change": "(+33)",
+              "change": "(+22)",
               "store": "Apple Music"
             },
             {
-              "rank": 45,
-              "country": "Myanmar",
-              "change": "(=)",
+              "rank": 40,
+              "country": "Netherlands",
+              "change": "(+54)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 49,
+              "country": "Switzerland",
+              "change": "(+51)",
               "store": "Apple Music"
             },
             {
@@ -2571,15 +2687,33 @@
               "store": "Apple Music"
             },
             {
+              "rank": 54,
+              "country": "Sweden",
+              "change": "(+55)",
+              "store": "Apple Music"
+            },
+            {
               "rank": 55,
               "country": "Taiwan",
               "change": "(-8)",
               "store": "Apple Music"
             },
             {
-              "rank": 64,
-              "country": "United Kingdom",
-              "change": "(+42)",
+              "rank": 66,
+              "country": "Denmark",
+              "change": "(+134)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 67,
+              "country": "Norway",
+              "change": "(+78)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 77,
+              "country": "Hong Kong",
+              "change": "(+7)",
               "store": "Apple Music"
             },
             {
@@ -2589,21 +2723,9 @@
               "store": "Apple Music"
             },
             {
-              "rank": 84,
-              "country": "Hong Kong",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
               "rank": 86,
               "country": "Macau",
               "change": "(-9)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 88,
-              "country": "Netherlands",
-              "change": "(+21)",
               "store": "Apple Music"
             },
             {
@@ -2613,27 +2735,9 @@
               "store": "Apple Music"
             },
             {
-              "rank": 100,
-              "country": "Switzerland",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 109,
-              "country": "Sweden",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
               "rank": 119,
               "country": "Poland",
               "change": "(NE)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 121,
-              "country": "Germany",
-              "change": "(+32)",
               "store": "Apple Music"
             },
             {
@@ -2644,14 +2748,20 @@
             },
             {
               "rank": 131,
-              "country": "Algeria",
+              "country": "Ireland",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 132,
+              "country": "Germany",
               "change": "(=)",
               "store": "Apple Music"
             },
             {
-              "rank": 141,
-              "country": "Norway",
-              "change": "(+34)",
+              "rank": 149,
+              "country": "Belgium",
+              "change": "(+18)",
               "store": "Apple Music"
             },
             {
@@ -2662,26 +2772,26 @@
             },
             {
               "rank": 153,
-              "country": "Papua New Guinea",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 167,
-              "country": "Belgium",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 169,
               "country": "Austria",
-              "change": "(=)",
+              "change": "(+16)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 160,
+              "country": "Myanmar",
+              "change": "(-115)",
               "store": "Apple Music"
             },
             {
               "rank": 169,
               "country": "Cambodia",
               "change": "(-14)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 185,
+              "country": "Cyprus",
+              "change": "(NE)",
               "store": "Apple Music"
             },
             {
@@ -2697,9 +2807,9 @@
               "store": "Apple Music"
             },
             {
-              "rank": 200,
-              "country": "Denmark",
-              "change": "(=)",
+              "rank": 198,
+              "country": "Brazil",
+              "change": "(NE)",
               "store": "Apple Music"
             },
             {
@@ -2711,35 +2821,18 @@
           ]
         },
         {
-          "rank": "#40",
-          "numericRank": 40,
-          "title": "too bad for us",
-          "type": "Song",
-          "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #40 Micronesia (=)",
-          "dailyStreams": "1 Country",
-          "countries": [
-            {
-              "rank": 40,
-              "country": "Micronesia",
-              "change": "(=)",
-              "store": "Apple Music"
-            }
-          ]
-        },
-        {
-          "rank": "#61",
-          "numericRank": 61,
+          "rank": "#57",
+          "numericRank": 57,
           "title": "On The Ground",
           "type": "Song",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #61 Laos (+1)",
+          "totalStreams": "iTunes · #57 Laos (+4)",
           "dailyStreams": "1 Country",
           "countries": [
             {
-              "rank": 61,
+              "rank": 57,
               "country": "Laos",
-              "change": "(+1)",
+              "change": "(+4)",
               "store": "iTunes"
             }
           ]
@@ -2750,7 +2843,7 @@
           "title": "toxic till the end",
           "type": "Song",
           "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #92 Taiwan (-7) · #152 Cambodia (+39) · #181 Macau (NE) · #183 Hong Kong (=)",
+          "totalStreams": "Apple Music · #92 Taiwan (-7) · #152 Cambodia (+39) · #176 Hong Kong (+7) · #181 Macau (NE)",
           "dailyStreams": "4 Countries",
           "countries": [
             {
@@ -2766,15 +2859,15 @@
               "store": "Apple Music"
             },
             {
-              "rank": 181,
-              "country": "Macau",
-              "change": "(NE)",
+              "rank": 176,
+              "country": "Hong Kong",
+              "change": "(+7)",
               "store": "Apple Music"
             },
             {
-              "rank": 183,
-              "country": "Hong Kong",
-              "change": "(=)",
+              "rank": 181,
+              "country": "Macau",
+              "change": "(NE)",
               "store": "Apple Music"
             }
           ]
@@ -2785,7 +2878,7 @@
           "title": "toxic till the end",
           "type": "Song",
           "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #92 Taiwan (-7) · #152 Cambodia (+39) · #181 Macau (NE) · #183 Hong Kong (=)",
+          "totalStreams": "Apple Music · #92 Taiwan (-7) · #152 Cambodia (+39) · #176 Hong Kong (+7) · #181 Macau (NE)",
           "dailyStreams": "4 Countries",
           "countries": [
             {
@@ -2801,49 +2894,32 @@
               "store": "Apple Music"
             },
             {
+              "rank": 176,
+              "country": "Hong Kong",
+              "change": "(+7)",
+              "store": "Apple Music"
+            },
+            {
               "rank": 181,
               "country": "Macau",
               "change": "(NE)",
               "store": "Apple Music"
-            },
-            {
-              "rank": 183,
-              "country": "Hong Kong",
-              "change": "(=)",
-              "store": "Apple Music"
             }
           ]
         },
         {
-          "rank": "#150",
-          "numericRank": 150,
-          "title": "number one girl",
+          "rank": "#164",
+          "numericRank": 164,
+          "title": "too bad for us",
           "type": "Song",
           "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #150 Cambodia (+35)",
+          "totalStreams": "Apple Music · #164 Micronesia (-124)",
           "dailyStreams": "1 Country",
           "countries": [
             {
-              "rank": 150,
-              "country": "Cambodia",
-              "change": "(+35)",
-              "store": "Apple Music"
-            }
-          ]
-        },
-        {
-          "rank": "#150",
-          "numericRank": 150,
-          "title": "number one girl",
-          "type": "Song",
-          "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #150 Cambodia (+35)",
-          "dailyStreams": "1 Country",
-          "countries": [
-            {
-              "rank": 150,
-              "country": "Cambodia",
-              "change": "(+35)",
+              "rank": 164,
+              "country": "Micronesia",
+              "change": "(-124)",
               "store": "Apple Music"
             }
           ]
@@ -2854,9 +2930,9 @@
       "artistStats": {
         "monthlyListeners": "#3 Peak",
         "listenersStatus": "Live in Malaysia",
-        "totalFollowers": "50 Placements",
+        "totalFollowers": "63 Placements",
         "followersLabel": "Apple Music Countries",
-        "followersStatus": "9 Apple Music · 73 iTunes",
+        "followersStatus": "10 Apple Music · 60 iTunes",
         "totalStreams": "21 Releases",
         "streamsToday": "Live Country-Wise"
       },
@@ -2867,24 +2943,12 @@
           "title": "SaWaDiKa",
           "type": "Song",
           "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #3 Malaysia (NE) · #16 Tunisia (=) · #69 Brunei Darussalam (NE) · #82 Norway (RE)",
+          "totalStreams": "Apple Music · #3 Malaysia (NE) · #82 Norway (RE) · #84 Netherlands (RE) · #86 Australia (RE)",
           "dailyStreams": "10 Countries",
           "countries": [
             {
               "rank": 3,
               "country": "Malaysia",
-              "change": "(NE)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 16,
-              "country": "Tunisia",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 69,
-              "country": "Brunei Darussalam",
               "change": "(NE)",
               "store": "Apple Music"
             },
@@ -2916,6 +2980,18 @@
               "rank": 95,
               "country": "Sweden",
               "change": "(RE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 96,
+              "country": "Brunei Darussalam",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 98,
+              "country": "Myanmar",
+              "change": "(NE)",
               "store": "Apple Music"
             },
             {
@@ -2938,24 +3014,12 @@
           "title": "SaWaDiKa",
           "type": "Song",
           "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #3 Malaysia (NE) · #16 Tunisia (=) · #69 Brunei Darussalam (NE) · #82 Norway (RE)",
+          "totalStreams": "Apple Music · #3 Malaysia (NE) · #82 Norway (RE) · #84 Netherlands (RE) · #86 Australia (RE)",
           "dailyStreams": "10 Countries",
           "countries": [
             {
               "rank": 3,
               "country": "Malaysia",
-              "change": "(NE)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 16,
-              "country": "Tunisia",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 69,
-              "country": "Brunei Darussalam",
               "change": "(NE)",
               "store": "Apple Music"
             },
@@ -2987,6 +3051,18 @@
               "rank": 95,
               "country": "Sweden",
               "change": "(RE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 96,
+              "country": "Brunei Darussalam",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 98,
+              "country": "Myanmar",
+              "change": "(NE)",
               "store": "Apple Music"
             },
             {
@@ -3009,13 +3085,37 @@
           "title": "Tarantino",
           "type": "Song",
           "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #4 Malaysia (NE) · #188 Thailand (-32)",
-          "dailyStreams": "2 Countries",
+          "totalStreams": "Apple Music · #4 Malaysia (NE) · #20 Poland (+1) · #94 Australia (NE) · #110 Singapore (+10)",
+          "dailyStreams": "6 Countries",
           "countries": [
             {
               "rank": 4,
               "country": "Malaysia",
               "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 20,
+              "country": "Poland",
+              "change": "(+1)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 94,
+              "country": "Australia",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 110,
+              "country": "Singapore",
+              "change": "(+10)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 185,
+              "country": "Thailand",
+              "change": "(-5)",
               "store": "Apple Music"
             },
             {
@@ -3032,13 +3132,37 @@
           "title": "Tarantino",
           "type": "Song",
           "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #4 Malaysia (NE) · #188 Thailand (-32)",
-          "dailyStreams": "2 Countries",
+          "totalStreams": "Apple Music · #4 Malaysia (NE) · #20 Poland (+1) · #94 Australia (NE) · #110 Singapore (+10)",
+          "dailyStreams": "6 Countries",
           "countries": [
             {
               "rank": 4,
               "country": "Malaysia",
               "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 20,
+              "country": "Poland",
+              "change": "(+1)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 94,
+              "country": "Australia",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 110,
+              "country": "Singapore",
+              "change": "(+10)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 185,
+              "country": "Thailand",
+              "change": "(-5)",
               "store": "Apple Music"
             },
             {
@@ -3055,7 +3179,7 @@
           "title": "Rockstar",
           "type": "Song",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #8 Malaysia (NE) · #30 Laos (+2)",
+          "totalStreams": "iTunes · #8 Malaysia (NE) · #23 Laos (+6)",
           "dailyStreams": "2 Countries",
           "countries": [
             {
@@ -3065,9 +3189,9 @@
               "store": "iTunes"
             },
             {
-              "rank": 30,
+              "rank": 23,
               "country": "Laos",
-              "change": "(+2)",
+              "change": "(+6)",
               "store": "iTunes"
             }
           ]
@@ -3078,7 +3202,7 @@
           "title": "LALISA",
           "type": "Song",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #11 Micronesia (=) · #22 Laos (+2) · #32 Malaysia (+18) · #55 Niger (=)",
+          "totalStreams": "iTunes · #11 Micronesia (=) · #17 Laos (+5) · #32 Malaysia (+18) · #55 Niger (=)",
           "dailyStreams": "5 Countries",
           "countries": [
             {
@@ -3088,9 +3212,9 @@
               "store": "iTunes"
             },
             {
-              "rank": 22,
+              "rank": 17,
               "country": "Laos",
-              "change": "(+2)",
+              "change": "(+5)",
               "store": "iTunes"
             },
             {
@@ -3114,12 +3238,35 @@
           ]
         },
         {
+          "rank": "#14",
+          "numericRank": 14,
+          "title": "New Woman",
+          "type": "Song",
+          "platformBadge": "Apple Music",
+          "totalStreams": "Apple Music · #14 Malaysia (-2) · #101 Suriname (NE)",
+          "dailyStreams": "2 Countries",
+          "countries": [
+            {
+              "rank": 14,
+              "country": "Malaysia",
+              "change": "(-2)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 101,
+              "country": "Suriname",
+              "change": "(NE)",
+              "store": "Apple Music"
+            }
+          ]
+        },
+        {
           "rank": "#15",
           "numericRank": 15,
           "title": "Moonlit Floor",
           "type": "Song",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #15 Malaysia (-1) · #33 Laos (+1) · #132 Thailand (NE) · #162 Malaysia (+12)",
+          "totalStreams": "iTunes · #15 Malaysia (-1) · #27 Laos (+4) · #162 Malaysia (+12) · #191 Thailand (NE)",
           "dailyStreams": "4 Countries",
           "countries": [
             {
@@ -3129,15 +3276,9 @@
               "store": "iTunes"
             },
             {
-              "rank": 33,
+              "rank": 27,
               "country": "Laos",
-              "change": "(+1)",
-              "store": "iTunes"
-            },
-            {
-              "rank": 132,
-              "country": "Thailand",
-              "change": "(NE)",
+              "change": "(+4)",
               "store": "iTunes"
             },
             {
@@ -3145,51 +3286,34 @@
               "country": "Malaysia",
               "change": "(+12)",
               "store": "iTunes"
-            }
-          ]
-        },
-        {
-          "rank": "#20",
-          "numericRank": 20,
-          "title": "Dream",
-          "type": "Song",
-          "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #20 Jamaica (NE) · #74 Thailand (-46) · #82 Malaysia (-66)",
-          "dailyStreams": "3 Countries",
-          "countries": [
+            },
             {
-              "rank": 20,
-              "country": "Jamaica",
+              "rank": 191,
+              "country": "Thailand",
               "change": "(NE)",
               "store": "iTunes"
-            },
-            {
-              "rank": 74,
-              "country": "Thailand",
-              "change": "(-46)",
-              "store": "iTunes"
-            },
-            {
-              "rank": 82,
-              "country": "Malaysia",
-              "change": "(-66)",
-              "store": "iTunes"
             }
           ]
         },
         {
-          "rank": "#20",
-          "numericRank": 20,
+          "rank": "#15",
+          "numericRank": 15,
           "title": "MONEY",
           "type": "Song",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #20 Laos (+2) · #65 Malaysia (-14)",
-          "dailyStreams": "2 Countries",
+          "totalStreams": "iTunes · #15 Laos (+5) · #31 Hungary (NE) · #65 Malaysia (-14)",
+          "dailyStreams": "3 Countries",
           "countries": [
             {
-              "rank": 20,
+              "rank": 15,
               "country": "Laos",
-              "change": "(+2)",
+              "change": "(+5)",
+              "store": "iTunes"
+            },
+            {
+              "rank": 31,
+              "country": "Hungary",
+              "change": "(NE)",
               "store": "iTunes"
             },
             {
@@ -3201,159 +3325,218 @@
           ]
         },
         {
-          "rank": "#21",
-          "numericRank": 21,
-          "title": "PRESS PLAY (Album)",
-          "type": "Album",
-          "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #21 Thailand (-3) · #60 Myanmar (=) · #64 Laos (=) · #92 Mongolia (+38)",
-          "dailyStreams": "8 Countries",
-          "countries": [
-            {
-              "rank": 21,
-              "country": "Thailand",
-              "change": "(-3)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 60,
-              "country": "Myanmar",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 64,
-              "country": "Laos",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 92,
-              "country": "Mongolia",
-              "change": "(+38)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 107,
-              "country": "Libya",
-              "change": "(NE)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 131,
-              "country": "Nepal",
-              "change": "(NE)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 156,
-              "country": "Vietnam",
-              "change": "(NE)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 195,
-              "country": "Turkey",
-              "change": "(-17)",
-              "store": "Apple Music"
-            }
-          ]
-        },
-        {
-          "rank": "#21",
-          "numericRank": 21,
-          "title": "PRESS PLAY (Album)",
-          "type": "Album",
-          "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #21 Thailand (-3) · #60 Myanmar (=) · #64 Laos (=) · #92 Mongolia (+38)",
-          "dailyStreams": "8 Countries",
-          "countries": [
-            {
-              "rank": 21,
-              "country": "Thailand",
-              "change": "(-3)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 60,
-              "country": "Myanmar",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 64,
-              "country": "Laos",
-              "change": "(=)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 92,
-              "country": "Mongolia",
-              "change": "(+38)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 107,
-              "country": "Libya",
-              "change": "(NE)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 131,
-              "country": "Nepal",
-              "change": "(NE)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 156,
-              "country": "Vietnam",
-              "change": "(NE)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 195,
-              "country": "Turkey",
-              "change": "(-17)",
-              "store": "Apple Music"
-            }
-          ]
-        },
-        {
-          "rank": "#26",
-          "numericRank": 26,
-          "title": "SG",
+          "rank": "#20",
+          "numericRank": 20,
+          "title": "Dream",
           "type": "Song",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #26 Laos (+2) · #29 Nepal (+1)",
-          "dailyStreams": "2 Countries",
-          "countries": [
-            {
-              "rank": 26,
-              "country": "Laos",
-              "change": "(+2)",
-              "store": "iTunes"
-            },
-            {
-              "rank": 29,
-              "country": "Nepal",
-              "change": "(+1)",
-              "store": "iTunes"
-            }
-          ]
-        },
-        {
-          "rank": "#40",
-          "numericRank": 40,
-          "title": "Leave With Me",
-          "type": "Song",
-          "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #40 Thailand (+1) · #93 Malaysia (NE) · #127 Hong Kong (NE) · #145 Thailand (-19)",
+          "totalStreams": "iTunes · #20 Jamaica (NE) · #82 Malaysia (-66) · #92 Hong Kong (NE) · #101 Thailand (-65)",
           "dailyStreams": "4 Countries",
           "countries": [
             {
-              "rank": 40,
+              "rank": 20,
+              "country": "Jamaica",
+              "change": "(NE)",
+              "store": "iTunes"
+            },
+            {
+              "rank": 82,
+              "country": "Malaysia",
+              "change": "(-66)",
+              "store": "iTunes"
+            },
+            {
+              "rank": 92,
+              "country": "Hong Kong",
+              "change": "(NE)",
+              "store": "iTunes"
+            },
+            {
+              "rank": 101,
               "country": "Thailand",
-              "change": "(+1)",
+              "change": "(-65)",
+              "store": "iTunes"
+            }
+          ]
+        },
+        {
+          "rank": "#21",
+          "numericRank": 21,
+          "title": "PRESS PLAY (Album)",
+          "type": "Album",
+          "platformBadge": "Apple Music",
+          "totalStreams": "Apple Music · #21 Thailand (-3) · #57 Myanmar (+3) · #62 Laos (+2) · #92 Mongolia (+38)",
+          "dailyStreams": "10 Countries",
+          "countries": [
+            {
+              "rank": 21,
+              "country": "Thailand",
+              "change": "(-3)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 57,
+              "country": "Myanmar",
+              "change": "(+3)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 62,
+              "country": "Laos",
+              "change": "(+2)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 92,
+              "country": "Mongolia",
+              "change": "(+38)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 107,
+              "country": "Libya",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 131,
+              "country": "Nepal",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 156,
+              "country": "Vietnam",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 187,
+              "country": "Malaysia",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 189,
+              "country": "Cambodia",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 195,
+              "country": "Turkey",
+              "change": "(-17)",
+              "store": "Apple Music"
+            }
+          ]
+        },
+        {
+          "rank": "#21",
+          "numericRank": 21,
+          "title": "SG",
+          "type": "Song",
+          "platformBadge": "iTunes",
+          "totalStreams": "iTunes · #21 Laos (+5) · #30 Nepal (-1)",
+          "dailyStreams": "2 Countries",
+          "countries": [
+            {
+              "rank": 21,
+              "country": "Laos",
+              "change": "(+5)",
+              "store": "iTunes"
+            },
+            {
+              "rank": 30,
+              "country": "Nepal",
+              "change": "(-1)",
+              "store": "iTunes"
+            }
+          ]
+        },
+        {
+          "rank": "#21",
+          "numericRank": 21,
+          "title": "PRESS PLAY (Album)",
+          "type": "Album",
+          "platformBadge": "Apple Music",
+          "totalStreams": "Apple Music · #21 Thailand (-3) · #57 Myanmar (+3) · #62 Laos (+2) · #92 Mongolia (+38)",
+          "dailyStreams": "10 Countries",
+          "countries": [
+            {
+              "rank": 21,
+              "country": "Thailand",
+              "change": "(-3)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 57,
+              "country": "Myanmar",
+              "change": "(+3)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 62,
+              "country": "Laos",
+              "change": "(+2)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 92,
+              "country": "Mongolia",
+              "change": "(+38)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 107,
+              "country": "Libya",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 131,
+              "country": "Nepal",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 156,
+              "country": "Vietnam",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 187,
+              "country": "Malaysia",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 189,
+              "country": "Cambodia",
+              "change": "(NE)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 195,
+              "country": "Turkey",
+              "change": "(-17)",
+              "store": "Apple Music"
+            }
+          ]
+        },
+        {
+          "rank": "#54",
+          "numericRank": 54,
+          "title": "Leave With Me",
+          "type": "Song",
+          "platformBadge": "iTunes",
+          "totalStreams": "iTunes · #54 Thailand (+4) · #93 Malaysia (NE) · #145 Thailand (-19) · #191 Hong Kong (NE)",
+          "dailyStreams": "4 Countries",
+          "countries": [
+            {
+              "rank": 54,
+              "country": "Thailand",
+              "change": "(+4)",
               "store": "iTunes"
             },
             {
@@ -3363,15 +3546,15 @@
               "store": "iTunes"
             },
             {
-              "rank": 127,
-              "country": "Hong Kong",
-              "change": "(NE)",
-              "store": "iTunes"
-            },
-            {
               "rank": 145,
               "country": "Thailand",
               "change": "(-19)",
+              "store": "iTunes"
+            },
+            {
+              "rank": 191,
+              "country": "Hong Kong",
+              "change": "(NE)",
               "store": "iTunes"
             }
           ]
@@ -3382,8 +3565,8 @@
           "title": "Alter Ego (Album)",
           "type": "Album",
           "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #54 Nepal (NE) · #84 Thailand (-15) · #111 Qatar (NE) · #168 Laos (=)",
-          "dailyStreams": "6 Countries",
+          "totalStreams": "Apple Music · #54 Nepal (NE) · #84 Thailand (-15) · #111 Qatar (NE) · #175 Cambodia (NE)",
+          "dailyStreams": "7 Countries",
           "countries": [
             {
               "rank": 54,
@@ -3404,15 +3587,21 @@
               "store": "Apple Music"
             },
             {
-              "rank": 168,
-              "country": "Laos",
-              "change": "(=)",
+              "rank": 175,
+              "country": "Cambodia",
+              "change": "(NE)",
               "store": "Apple Music"
             },
             {
-              "rank": 174,
+              "rank": 175,
+              "country": "Laos",
+              "change": "(-7)",
+              "store": "Apple Music"
+            },
+            {
+              "rank": 177,
               "country": "Bhutan",
-              "change": "(=)",
+              "change": "(-3)",
               "store": "Apple Music"
             },
             {
@@ -3424,131 +3613,102 @@
           ]
         },
         {
-          "rank": "#115",
-          "numericRank": 115,
+          "rank": "#141",
+          "numericRank": 141,
           "title": "LANDSPACE (Album)",
           "type": "Album",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #115 Thailand (-68)",
+          "totalStreams": "iTunes · #141 Thailand (-78)",
           "dailyStreams": "1 Country",
           "countries": [
             {
-              "rank": 115,
+              "rank": 141,
               "country": "Thailand",
-              "change": "(-68)",
+              "change": "(-78)",
               "store": "iTunes"
             }
           ]
         },
         {
-          "rank": "#126",
-          "numericRank": 126,
+          "rank": "#154",
+          "numericRank": 154,
           "title": "crossing field - EP (Album)",
           "type": "Album",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #126 Thailand (-73)",
+          "totalStreams": "iTunes · #154 Thailand (-79)",
           "dailyStreams": "1 Country",
           "countries": [
             {
-              "rank": 126,
+              "rank": 154,
               "country": "Thailand",
-              "change": "(-73)",
+              "change": "(-79)",
               "store": "iTunes"
             }
           ]
         },
         {
-          "rank": "#145",
-          "numericRank": 145,
+          "rank": "#166",
+          "numericRank": 166,
+          "title": "Christmas Came Early",
+          "type": "Song",
+          "platformBadge": "Apple Music",
+          "totalStreams": "Apple Music · #166 Thailand (-52)",
+          "dailyStreams": "1 Country",
+          "countries": [
+            {
+              "rank": 166,
+              "country": "Thailand",
+              "change": "(-52)",
+              "store": "Apple Music"
+            }
+          ]
+        },
+        {
+          "rank": "#166",
+          "numericRank": 166,
+          "title": "Christmas Came Early",
+          "type": "Song",
+          "platformBadge": "Apple Music",
+          "totalStreams": "Apple Music · #166 Thailand (-52)",
+          "dailyStreams": "1 Country",
+          "countries": [
+            {
+              "rank": 166,
+              "country": "Thailand",
+              "change": "(-52)",
+              "store": "Apple Music"
+            }
+          ]
+        },
+        {
+          "rank": "#188",
+          "numericRank": 188,
           "title": "誰我為",
           "type": "Song",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #145 Japan (+9)",
+          "totalStreams": "iTunes · #188 Japan (-36)",
           "dailyStreams": "1 Country",
           "countries": [
             {
-              "rank": 145,
+              "rank": 188,
               "country": "Japan",
-              "change": "(+9)",
+              "change": "(-36)",
               "store": "iTunes"
             }
           ]
         },
         {
-          "rank": "#166",
-          "numericRank": 166,
-          "title": "Christmas Came Early",
-          "type": "Song",
-          "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #166 Thailand (-52) · #183 Austria (=)",
-          "dailyStreams": "2 Countries",
-          "countries": [
-            {
-              "rank": 166,
-              "country": "Thailand",
-              "change": "(-52)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 183,
-              "country": "Austria",
-              "change": "(=)",
-              "store": "Apple Music"
-            }
-          ]
-        },
-        {
-          "rank": "#166",
-          "numericRank": 166,
-          "title": "Christmas Came Early",
-          "type": "Song",
-          "platformBadge": "Apple Music",
-          "totalStreams": "Apple Music · #166 Thailand (-52) · #183 Austria (=)",
-          "dailyStreams": "2 Countries",
-          "countries": [
-            {
-              "rank": 166,
-              "country": "Thailand",
-              "change": "(-52)",
-              "store": "Apple Music"
-            },
-            {
-              "rank": 183,
-              "country": "Austria",
-              "change": "(=)",
-              "store": "Apple Music"
-            }
-          ]
-        },
-        {
-          "rank": "#179",
-          "numericRank": 179,
+          "rank": "#197",
+          "numericRank": 197,
           "title": "LiSA BEST -LOUD- (Album)",
           "type": "Album",
           "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #179 Hong Kong (-105)",
+          "totalStreams": "iTunes · #197 Japan (NE)",
           "dailyStreams": "1 Country",
           "countries": [
             {
-              "rank": 179,
-              "country": "Hong Kong",
-              "change": "(-105)",
-              "store": "iTunes"
-            }
-          ]
-        },
-        {
-          "rank": "#186",
-          "numericRank": 186,
-          "title": "Sweat",
-          "type": "Song",
-          "platformBadge": "iTunes",
-          "totalStreams": "iTunes · #186 Thailand (NE)",
-          "dailyStreams": "1 Country",
-          "countries": [
-            {
-              "rank": 186,
-              "country": "Thailand",
+              "rank": 197,
+              "country": "Japan",
               "change": "(NE)",
               "store": "iTunes"
             }
